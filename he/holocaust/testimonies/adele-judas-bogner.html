@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>אדל ג'ודס לבית בוגנר - עדויות - הארכיון ההיסטורי היהודי של אנטוורפן</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/style.css">
+    <script src="../../../js/nav.js" defer></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <style>
+        .testimony-page-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .testimony-page-header {
+            margin-bottom: 1.75rem;
+        }
+
+        .testimony-page-header h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--color-gold);
+            margin-bottom: 0.4rem;
+        }
+
+        .testimony-page-subtitle {
+            color: var(--color-text-muted);
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        .video-player-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            background-color: #000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            margin-bottom: 2.25rem;
+        }
+
+        .video-player-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .testimony-facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 1rem;
+            background: var(--color-slate);
+            border: 1px solid #3a3a3a;
+            border-inline-start: 4px solid var(--color-gold);
+            border-radius: 6px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .testimony-fact-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .testimony-fact-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-gold);
+            font-weight: 600;
+        }
+
+        .testimony-fact-value {
+            font-size: 0.98rem;
+            color: var(--color-text-main);
+        }
+
+        .testimony-info-section {
+            color: var(--color-text-main);
+            line-height: 1.75;
+            font-size: 1.05rem;
+        }
+
+        .testimony-info-section h2 {
+            font-family: var(--font-serif);
+            color: var(--color-gold);
+            font-size: 1.7rem;
+            margin-top: 2rem;
+            margin-bottom: 0.9rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--color-slate);
+        }
+
+        .testimony-info-section h2:first-child {
+            margin-top: 0;
+        }
+
+        .testimony-info-section p {
+            margin-bottom: 1.15rem;
+        }
+
+        .testimony-sources {
+            margin-top: 2rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--color-slate);
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+        }
+
+        .testimony-sources a {
+            color: var(--color-gold);
+            text-decoration: underline;
+        }
+
+        .testimony-back-nav {
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <header class="main-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <a href="../../index.html">אנטוורפן היהודית<br><span class="subtitle">הארכיון ההיסטורי</span></a>
+                </div>
+                <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../../index.html">בית</a></li>
+                        <li><a href="../../history.html">היסטוריה מלאה</a></li>
+                        <li><a href="../holocaust.html" class="active">השואה</a></li>
+                        <li><a href="../../articles.html">מאמרים</a></li>
+                        <li><a href="../../rabbis.html">רבנים</a></li>
+                        <li><a href="../../synagogues.html">בתי כנסת</a></li>
+                        <li><a href="../../chazanim.html">חזנים</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <div class="container" style="padding: 2rem 1rem;">
+                <div class="testimony-page-wrapper">
+                    <!-- Breadcrumb Navigation -->
+                    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item"><a href="../../index.html" class="breadcrumb-link">בַּיִת</a></li>
+                            <li class="breadcrumb-item"><a href="../holocaust.html" class="breadcrumb-link">השואה</a></li>
+                            <li class="breadcrumb-item"><a href="../testimonies.html" class="breadcrumb-link">עדויות</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">אדל ג'ודס לבית בוגנר</li>
+                        </ol>
+                    </nav>
+
+                    <div class="testimony-page-header">
+                        <h1>אדל ג'ודס לבית בוגנר</h1>
+                        <p class="testimony-page-subtitle">עדות וידאו של ניצולת שואה &bull; נולדה באנטוורפן, 1936 &bull; ראיון מאת לס גלסמן (Les Glassman)</p>
+                    </div>
+
+                    <!-- Video Player -->
+                    <div class="video-player-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/XC8VfEjxZk8"
+                            title="אדל ג'ודס לבית בוגנר - עדות ניצולת שואה"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <!-- Key Details -->
+                    <div class="testimony-facts-grid">
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">מראיין</span>
+                            <span class="testimony-fact-value">לס גלסמן (Les Glassman)</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">תאריך לידה</span>
+                            <span class="testimony-fact-value">9 בנובמבר 1936 — אנטוורפן, בלגיה</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">הורים</span>
+                            <span class="testimony-fact-value">שמחה וגיטל ריקה (לבית מת) בוגנר</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">מקלט בזמן המלחמה</span>
+                            <span class="testimony-fact-value">דרום צרפת (גורס, ריבסאלט, ברנס) ושווייץ (אוז"ה / O.S.E.)</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">לאחר המלחמה</span>
+                            <span class="testimony-fact-value">איחוד משפחות בבלגיה (1946); הגירה לארצות הברית (1958)</span>
+                        </div>
+                    </div>
+
+                    <!-- Biography & Context Under Video -->
+                    <article class="testimony-info-section">
+                        <h2>רקע וסיפור ההישרדות בתקופת השואה</h2>
+                        <p>
+                            אדל בוגנר (לימים אדל ג'ודס) נולדה באנטוורפן ב-9 בנובמבר 1936 לשמחה ולגיטל ריקה (לבית מת) בוגנר, אחות צעירה לשני אחים בוגרים, הני ומקס. בעקבות הפלישה הגרמנית לבלגיה במאי 1940 נמלטה המשפחה מאנטוורפן בתקווה להגיע לחוף מבטחים בשווייץ, אך בני המשפחה נעצרו ונכלאו במחנות מעצר וריכוז בצרפת, ובהם גורס, ריבסאלט וברנס.
+                        </p>
+                        <p>
+                            ביוני 1943 הצליח ארגון ההצלה היהודי המחתרתי לילדים <em>אוז"ה</em> (<em>Œuvre de Secours aux Enfants</em>) להבריח את אדל ואת אחיה ואחותה מעבר לגבול לשווייץ. את שלוש השנים הבאות היא עשתה בבתי ילדים בשווייץ, כולל בית ילדים בהיידן, כשהיא מנותקת מהוריה.
+                        </p>
+                        <p>
+                            לאחר השחרור נודע לילדים ביוני 1946 באמצעות הצלב האדום כי שני הוריהם שרדו את המחנות. משפחת בוגנר התאחדה מחדש בבלגיה, שם גדלה אדל בקהילה שלאחר המלחמה, עד שהיגרה לארצות הברית בשנת 1958 ונישאה בניו יורק בשנת 1959 לקורט ג'ודס, אף הוא ניצול שואה.
+                        </p>
+
+                        <div class="testimony-sources">
+                            <strong>מקור:</strong> פרטים ביוגרפיים המתועדים בארכיון
+                            <a href="https://collections.ushmm.org/" target="_blank" rel="noopener noreferrer">מוזיאון השואה האמריקאי (USHMM)</a>.
+                        </div>
+                    </article>
+
+                    <div class="testimony-back-nav">
+                        <a href="../testimonies.html" class="btn">חזרה לעדויות &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>&copy; 2026 אנטוורפן היהודית הארכיון ההיסטורי. כל הזכויות שמורות.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="../../../js/scroll-top.js"></script>
+</body>
+
+</html>

@@ -123,6 +123,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Holocaust Section
         { title: "The Holocaust", url: "holocaust/holocaust.html", type: "Page", titleNl: "De Holocaust", titleFr: "La Shoah", titleHe: "השואה" },
         { title: "Testimonies", url: "holocaust/testimonies.html", type: "Page", titleNl: "Getuigenissen", titleFr: "Témoignages", titleHe: "עדויות" },
+        { title: "Adele Judas, née Bogner (Testimony)", url: "holocaust/testimonies/adele-judas-bogner.html", type: "Person", titleNl: "Adele Judas, née Bogner (Getuigenis)", titleFr: "Adele Judas, née Bogner (Témoignage)", titleHe: "אדל ג'ודס לבית בוגנר (עדות)" },
+        { title: "Anika Woolfson, née Ringer (Testimony)", url: "holocaust/testimonies/anika-woolfson.html", type: "Person", titleNl: "Anika Woolfson, née Ringer (Getuigenis)", titleFr: "Anika Woolfson, née Ringer (Témoignage)", titleHe: "אניקה וולפסון לבית רינגר (עדות)" },
+        { title: "Rachel Strenger, née Ringer (Testimony)", url: "holocaust/testimonies/rachel-strenger.html", type: "Person", titleNl: "Rachel Strenger, née Ringer (Getuigenis)", titleFr: "Rachel Strenger, née Ringer (Témoignage)", titleHe: "רחל שטרנגר לבית רינגר (עדות)" },
         { title: "Righteous Among the Nations", url: "holocaust/righteous.html", type: "Article", titleNl: "Rechtvaardigen onder de Volkeren", titleFr: "Justes parmi les nations", titleHe: "חסידי אומות העולם" },
         { title: "Memorials & Monuments", url: "holocaust/memorials.html", type: "Article", titleNl: "Gedenktekens & Monumenten", titleFr: "Mémoriaux & Monuments", titleHe: "אנדרטאות ומונומנטים" },
         { title: "Names Database", url: "holocaust/names.html", type: "Research", titleNl: "Namen Database", titleFr: "Base de données des noms", titleHe: "מאגר שמות" },
@@ -135,6 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { title: "The 1980 Antwerp Attack on Jewish Children", url: "articles/1980-terrorist-attack.html", type: "Article", titleNl: "De Antwerpse aanval op Joodse kinderen in 1980", titleFr: "L'attaque d'Anvers contre des enfants juifs en 1980", titleHe: "הפיגוע באנטוורפן ב-1980 על ילדים יהודים" },
         { title: "1981 Antwerp Synagogue Bombing", url: "articles/1981-synagogue-bombing.html", type: "Article", titleNl: "1981 Bombardement op de Antwerpse synagoge", titleFr: "Attentat à la bombe contre la synagogue d'Anvers en 1981", titleHe: "1981 הפצצת בית הכנסת באנטוורפן" },
         { title: "45 Years Later: 1981 Synagogue Bombing Memorial", url: "articles/1981-bombing-45-years-memorial.html", type: "Article", titleNl: "45 jaar later: Herdenking bomaanslag synagoge 1981", titleFr: "45 ans plus tard : Commémoration de l'attentat de 1981 contre la synagogue", titleHe: "45 שנה אחרי: אזכרה לפיגוע בבית הכנסת ב-1981" },
+        { title: "Daisy Lieberman: Memories of a Jewish Childhood in Antwerp", url: "articles/daisy-lieberman-childhood-antwerp.html", type: "Article", titleNl: "Daisy Lieberman: Herinneringen aan een Joodse jeugd in Antwerpen", titleFr: "Daisy Lieberman : Souvenirs d'une enfance juive à Anvers", titleHe: "דייזי ליברמן: זיכרונות מילדות יהודית באנטוורפן" },
 
         // Orphanages & Homes
         { title: "Home de la Glacière (Orphanage)", url: "holocaust/home-de-la-glaciere.html", type: "Article", titleNl: "Home de la Glacière (Weeshuis)", titleFr: "Home de la Glacière (Orphelinat)", titleHe: "בית הילדים בבריסל (Home de la Glacière)" },
@@ -214,7 +218,6 @@ document.addEventListener('DOMContentLoaded', () => {
         // Chazanim
         { title: "Benjamin Muller", url: "chazanim/benjamin-muller.html", type: "Person", titleHe: "בנימין מילר" },
         { title: "Yossi Muller", url: "chazanim/yossi-muller.html", type: "Person", titleHe: "יוסי מילר" },
-        { title: "Benzion Moskovitz", url: "chazanim/benzion-moskovitz.html", type: "Person", titleHe: "בנציון מוסקוביץ" },
         { title: "Abraham Jelenko", url: "chazanim/abraham-jelenko.html", type: "Person", titleHe: "אברהם ילנקו" },
         { title: "Simon Davidovic", url: "chazanim/simon-davidovic.html", type: "Person", titleHe: "שמעון דוידוביץ" },
         { title: "Uscher Felder", url: "chazanim/uscher-felder.html", type: "Person", titleHe: "אשר פלדר" },

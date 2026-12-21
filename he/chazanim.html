@@ -34,14 +34,80 @@
         }
         .chazan-item {
             background: var(--color-slate);
-            border-left: 4px solid var(--color-gold);
+            border-inline-start: 4px solid var(--color-gold);
             border-radius: 4px;
             padding: 1.5rem;
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 1.5rem;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
             transition: transform 0.2s ease, background-color 0.2s ease;
         }
-        .chazan-item:hover {
+        .chazan-item:hover,
+        .chazan-item:focus-visible {
             transform: translateX(4px);
             background-color: #383838;
+        }
+        .chazan-item:focus-visible {
+            outline: 2px solid var(--color-gold);
+            outline-offset: 2px;
+        }
+        [dir="rtl"] .chazan-item:hover,
+        [dir="rtl"] .chazan-item:focus-visible {
+            transform: translateX(-4px);
+        }
+        .chazan-image-frame {
+            width: 130px;
+            height: 130px;
+            flex-shrink: 0;
+            border-radius: 4px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            background: rgba(0, 0, 0, 0.28);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(197, 160, 89, 0.45);
+            transition: border-color 0.2s ease;
+        }
+        .chazan-item:hover .chazan-image-frame {
+            border-color: var(--color-gold);
+        }
+        .chazan-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+        .chazan-image-frame.is-empty {
+            border-style: dashed;
+        }
+        .chazan-image-frame svg {
+            width: 44px;
+            height: 44px;
+            opacity: 0.55;
+        }
+        .chazan-body {
+            flex: 1;
+            min-width: 0;
+        }
+        @media (max-width: 600px) {
+            .chazan-item {
+                padding: 1rem;
+                gap: 1rem;
+            }
+            .chazan-image-frame {
+                width: 88px;
+                height: 88px;
+            }
+            .chazan-image-frame svg {
+                width: 32px;
+                height: 32px;
+            }
         }
         .chazan-header {
             display: flex;
@@ -56,6 +122,7 @@
             font-size: 1.6rem;
             color: var(--color-gold);
             margin: 0;
+            transition: color 0.2s ease;
         }
         .chazan-meta {
             font-size: 1rem;
@@ -74,18 +141,81 @@
             font-size: 1rem;
             line-height: 1.6;
         }
-        .chazan-name a {
-            color: var(--color-gold);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-        .chazan-name a:hover {
+        .chazan-item:hover .chazan-name,
+        .chazan-item:focus-visible .chazan-name {
             color: var(--color-gold-hover);
             text-decoration: underline;
         }
+        .chazan-suggest-box {
+            background: rgba(197, 160, 89, 0.08);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            border-inline-start: 4px solid var(--color-gold);
+            border-radius: 0;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .chazan-suggest-form {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem 1rem;
+        }
+        .chazan-suggest-prompt {
+            color: var(--color-gold);
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+            flex: 1 1 240px;
+        }
+        .chazan-suggest-input {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            border-radius: 0;
+            color: var(--color-text-main);
+            padding: 0.65rem 0.9rem;
+            font-size: 0.95rem;
+            font-family: inherit;
+            flex: 1 1 200px;
+            min-width: 0;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .chazan-suggest-input:focus {
+            outline: none;
+            border-color: var(--color-gold);
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .chazan-suggest-input::placeholder {
+            color: var(--color-text-muted);
+        }
+        .chazan-suggest-submit {
+            background-color: var(--color-gold);
+            color: var(--color-charcoal);
+            border: 1px solid var(--color-gold);
+            border-radius: 0;
+            padding: 0.65rem 1.4rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            flex: 0 0 auto;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .chazan-suggest-submit:hover {
+            background-color: transparent;
+            color: var(--color-gold);
+        }
+        .chazan-suggest-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .chazan-suggest-status {
+            margin-top: 0.65rem;
+            font-size: 0.92rem;
+            font-weight: 500;
+            display: none;
+        }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1477536065325780"
-         crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -132,94 +262,209 @@
                     </p>
                 </div>
 
-                <div
-                    style="background: rgba(197, 160, 89, 0.1); border-left: 4px solid var(--color-gold); padding: 1.5rem; margin-bottom: 2rem; border-radius: 4px;">
-                    <p style="color: var(--color-text-main); margin: 0; font-size: 1rem;">
-                        <strong>פֶּתֶק:</strong> חלק זה נמצא כעת בשלב הראשוני שלו. מידע עשוי להיות
-                        לא שלם או חסר. אנו עובדים באופן פעיל על הרחבת הארכיון שלנו.
-                        <a href="contribute.html" style="color: var(--color-gold); text-decoration: underline;">כל עזרה
-                            או תרומות</a> יתקבל בהערכה רבה!
-                    </p>
+                <div class="chazan-suggest-box">
+                    <form id="chazan-suggest-form" class="chazan-suggest-form" action="https://formspree.io/f/myejkead" method="POST">
+                        <p class="chazan-suggest-prompt">האם יש חזן שכדאי להוסיף?</p>
+                        <input
+                            type="text"
+                            id="suggest-chazan-name"
+                            name="chazzan_name"
+                            class="chazan-suggest-input"
+                            placeholder="שם החזן *"
+                            aria-label="שם החזן (חובה)"
+                            required
+                        >
+                        <input
+                            type="text"
+                            id="suggest-your-name"
+                            name="your_name"
+                            class="chazan-suggest-input"
+                            placeholder="שמך (אופציונלי)"
+                            aria-label="שמך (אופציונלי)"
+                        >
+                        <button type="submit" id="chazan-suggest-submit" class="chazan-suggest-submit">שליחה</button>
+                    </form>
+                    <div id="chazan-suggest-status" class="chazan-suggest-status" role="status" aria-live="polite"></div>
                 </div>
 
-                                <div class="chazanim-list">
+                <div class="chazanim-list">
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/benjamin-muller.html">בנימין מולר</a></h3>
-                            <span class="chazan-meta">שלהי המאה ה-20 – המאה ה-21</span>
+                    <a href="chazanim/benjamin-muller.html" class="chazan-item">
+                        <div class="chazan-image-frame">
+                            <img src="../images/Benjamin%20Muller%20profile.jpg" alt="בנימין מולר">
                         </div>
-                        <div class="chazan-details">חזן ראשי בבית הכנסת הגדול (ואן דן נסטליי) / שומרי הדס</div>
-                        <p class="chazan-desc">
-                            בנימין מולר שימש כחזן הראשי של בית הכנסת הגדול "רומי גולדמונץ" ברחוב ואן דן נסטליי. הוא נודע בקול הטנור האופראי העוצמתי שלו ובידע העמוק שלו בנוסח התפילה המסורתי, והיה דמות מובילה במורשת החזנות של אנטוורפן, תוך שמירה על הלחנים המסורתיים והעברת המורשת לדור הבא.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">בנימין מולר</h3>
+                                <span class="chazan-meta">שלהי המאה ה-20 – המאה ה-21</span>
+                            </div>
+                            <div class="chazan-details">חזן ראשי בבית הכנסת הגדול (ואן דן נסטליי) / שומרי הדס</div>
+                            <p class="chazan-desc">
+                                בנימין מולר שימש כחזן הראשי של בית הכנסת הגדול "רומי גולדמונץ" ברחוב ואן דן נסטליי. הוא נודע בקול הטנור האופראי העוצמתי שלו ובידע העמוק שלו בנוסח התפילה המסורתי, והיה דמות מובילה במורשת החזנות של אנטוורפן, תוך שמירה על הלחנים המסורתיים והעברת המורשת לדור הבא.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/yossi-muller.html">יוסי מולר</a></h3>
-                            <span class="chazan-meta">המאה ה-21</span>
+                    <a href="chazanim/yossi-muller.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
                         </div>
-                        <div class="chazan-details">חזן בבית הכנסת הגדול (ואן דן נסטליי) / שומרי הדס</div>
-                        <p class="chazan-desc">
-                            בעקבות אביו בנימין מולר, יוסי מולר שימש גם הוא כחזן בבית הכנסת הגדול. הוא משמר את מסורת החזנות המשפחתית הייחודית ומבטיח את המשכיות המנגינות והתפילות המיוחדות של קהילת שומרי הדס.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">יוסי מולר</h3>
+                                <span class="chazan-meta">המאה ה-21</span>
+                            </div>
+                            <div class="chazan-details">חזן בבית הכנסת הגדול (ואן דן נסטליי) / שומרי הדס</div>
+                            <p class="chazan-desc">
+                                בעקבות אביו בנימין מולר, יוסי מולר שימש גם הוא כחזן בבית הכנסת הגדול. הוא משמר את מסורת החזנות המשפחתית הייחודית ומבטיח את המשכיות המנגינות והתפילות המיוחדות של קהילת שומרי הדס.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/benzion-moskovitz.html">חזן ראשי בן ציון מוסקוביץ</a></h3>
-                            <span class="chazan-meta">1907 – 1968</span>
+                    <a href="chazanim/abraham-jelenko.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
                         </div>
-                        <div class="chazan-details">חזן אורח ומנהיג קהילה</div>
-                        <p class="chazan-desc">
-                            מוסקוביץ נולד בהונגריה והיה אחד החזנים האירופיים המפורסמים ביותר בדורו, הידוע בהופעות החזנות שלו בסגנון וינאי. בשלהי שנות ה-30, לאחר שברח מרדיפות הנאצים, שהה תקופה משמעותית באנטוורפן בה הוביל את התפילות והעניק השראה לקהילה המקומית בקולו המרהיב, לפני שהפך מאוחר יותר לחזן הראשי של אמסטרדם.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">אברהם ילנקו</h3>
+                                <span class="chazan-meta">1893 – 1942 (בן 48 במותו)</span>
+                            </div>
+                            <div class="chazan-details">חזן בית כנסת | במקור מדויטשקרויץ, אוסטריה | התגורר ברחוב שרלוטאליי 57</div>
+                            <p class="chazan-desc">
+                                אברהם ילנקו שימש כחזן מסור של הקהילה היהודית באנטוורפן. הוא התגורר ברחוב שרלוטאליי 57 עם רעייתו רנה (לבית בינדיגר). במהלך הכיבוש הנאצי של בלגיה הוא נעצר וגורש. על פי התיעוד ההיסטורי, הוא גורש לאושוויץ ונרצח שם באוגוסט 1942.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/abraham-jelenko.html">אברהם ילנקו</a></h3>
-                            <span class="chazan-meta">1893 – 1942 (בן 48 במותו)</span>
+                    <a href="chazanim/simon-davidovic.html" class="chazan-item">
+                        <div class="chazan-image-frame">
+                            <img src="../images/simon%20davidovic.jpg" alt="שמעון דוידוביץ">
                         </div>
-                        <div class="chazan-details">חזן בית כנסת | במקור מדויטשקרויץ, אוסטריה | התגורר ברחוב שרלוטאליי 57</div>
-                        <p class="chazan-desc">
-                            אברהם ילנקו שימש כחזן מסור של הקהילה היהודית באנטוורפן. הוא התגורר ברחוב שרלוטאליי 57 עם רעייתו רנה (לבית בינדיגר). במהלך הכיבוש הנאצי של בלגיה הוא נעצר וגורש. על פי התיעוד ההיסטורי, הוא גורש לאושוויץ ונרצח שם באוגוסט 1942.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">שמעון דוידוביץ</h3>
+                                <span class="chazan-meta">1905 – 1942 (בן 37 במותו)</span>
+                            </div>
+                            <div class="chazan-details">חזן | במקור מדנילובו (כיום אוקראינה) | התגורר ברחוב ואן אימרסלסטראט 24</div>
+                            <p class="chazan-desc">
+                                שמעון דוידוביץ היה חזן באנטוורפן. הוא התגורר ברחוב ואן אימרסלסטראט 24 עם רעייתו ציליקה (לבית כהנא). הוא נעצר וגורש במהלך השואה, ונרצח בספטמבר 1942 בגיל 37 הצעיר.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/simon-davidovic.html">שמעון דוידוביץ</a></h3>
-                            <span class="chazan-meta">1905 – 1942 (בן 37 במותו)</span>
+                    <a href="chazanim/uscher-felder.html" class="chazan-item">
+                        <div class="chazan-image-frame">
+                            <img src="../images/usher%20felder.jpg" alt="אשר פלדר">
                         </div>
-                        <div class="chazan-details">חזן | במקור מדנילובו (כיום אוקראינה) | התגורר ברחוב ואן אימרסלסטראט 24</div>
-                        <p class="chazan-desc">
-                            שמעון דוידוביץ היה חזן באנטוורפן. הוא התגורר ברחוב ואן אימרסלסטראט 24 עם רעייתו ציליקה (לבית כהנא). הוא נעצר וגורש במהלך השואה, ונרצח בספטמבר 1942 בגיל 37 הצעיר.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">אשר פלדר</h3>
+                                <span class="chazan-meta">1905 – 1942 (בן 37 במותו)</span>
+                            </div>
+                            <div class="chazan-details">חזן | במקור מבאליגרוד, פולין | התגורר ברחוב ואן אימרסלסטראט 27</div>
+                            <p class="chazan-desc">
+                                אשר פלדר היה חזן באנטוורפן. הוא התגורר ברחוב ואן אימרסלסטראט 27 עם רעייתו רוזה רוחל (לבית ביינהורן). הוא גורש לאושוויץ ונרצח שם בספטמבר 1942.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/uscher-felder.html">אשר פלדר</a></h3>
-                            <span class="chazan-meta">1905 – 1942 (בן 37 במותו)</span>
+                    <a href="chazanim/jacob-feldinger.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
                         </div>
-                        <div class="chazan-details">חזן | במקור מבאליגרוד, פולין | התגורר ברחוב ואן אימרסלסטראט 27</div>
-                        <p class="chazan-desc">
-                            אשר פלדר היה חזן באנטוורפן. הוא התגורר ברחוב ואן אימרסלסטראט 27 עם רעייתו רוזה רוחל (לבית ביינהורן). הוא גורש לאושוויץ ונרצח שם בספטמבר 1942.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">יעקב פלדינגר</h3>
+                                <span class="chazan-meta">1897 – 1942 (בן 45 במותו)</span>
+                            </div>
+                            <div class="chazan-details">חזן | במקור מניז'ני ורצקי (כיום אוקראינה) | התגורר ברחוב למומיניירסטראט 163</div>
+                            <p class="chazan-desc">
+                                יעקב פלדינגר שירת את הקהילה כחזן באנטוורפן. הוא התגורר ברחוב למומיניירסטראט 163 עם רעייתו שרולטה (לבית הורוביץ). הוא גורש ונרצח בשואה באוגוסט 1942.
+                            </p>
+                        </div>
+                    </a>
 
-                    <article class="chazan-item">
-                        <div class="chazan-header">
-                            <h3 class="chazan-name"><a href="chazanim/jacob-feldinger.html">יעקב פלדינגר</a></h3>
-                            <span class="chazan-meta">1897 – 1942 (בן 45 במותו)</span>
+                    <a href="chazanim/nuchem-malik.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
                         </div>
-                        <div class="chazan-details">חזן | במקור מניז'ני ורצקי (כיום אוקראינה) | התגורר ברחוב למומיניירסטראט 163</div>
-                        <p class="chazan-desc">
-                            יעקב פלדינגר שירת את הקהילה כחזן באנטוורפן. הוא התגורר ברחוב למומיניירסטראט 163 עם רעייתו שרולטה (לבית הורוביץ). הוא גורש ונרצח בשואה באוגוסט 1942.
-                        </p>
-                    </article>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">נחום מליק</h3>
+                            </div>
+                            <div class="chazan-details">חזן באנטוורפן</div>
+                            <p class="chazan-desc">
+                                הפרופיל והפרטים הביוגרפיים נאספים בימים אלה. תרומות ומידע היסטורי יתקבלו בברכה.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="chazanim/joshua-lehrer.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">יהושע לרר</h3>
+                            </div>
+                            <div class="chazan-details">חזן באנטוורפן</div>
+                            <p class="chazan-desc">
+                                הפרופיל והפרטים הביוגרפיים נאספים בימים אלה. תרומות ומידע היסטורי יתקבלו בברכה.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="chazanim/meir-rabinowitz.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">מאיר רבינוביץ</h3>
+                            </div>
+                            <div class="chazan-details">חזן באנטוורפן</div>
+                            <p class="chazan-desc">
+                                הפרופיל והפרטים הביוגרפיים נאספים בימים אלה. תרומות ומידע היסטורי יתקבלו בברכה.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="chazanim/david-fuchs.html" class="chazan-item">
+                        <div class="chazan-image-frame is-empty" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="chazan-body">
+                            <div class="chazan-header">
+                                <h3 class="chazan-name">דוד פוקס</h3>
+                            </div>
+                            <div class="chazan-details">חזן באנטוורפן</div>
+                            <p class="chazan-desc">
+                                הפרופיל והפרטים הביוגרפיים נאספים בימים אלה. תרומות ומידע היסטורי יתקבלו בברכה.
+                            </p>
+                        </div>
+                    </a>
 
                 </div>
 
@@ -233,6 +478,68 @@
         </footer>
     </div>
     <script src="../js/scroll-top.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const suggestForm = document.getElementById('chazan-suggest-form');
+            const suggestChazanInput = document.getElementById('suggest-chazan-name');
+            const suggestSubmitBtn = document.getElementById('chazan-suggest-submit');
+            const suggestStatus = document.getElementById('chazan-suggest-status');
+            if (!suggestForm || !suggestChazanInput || !suggestStatus) return;
+
+            const fm = {
+                required: 'נא להזין את שם החזן לפני השליחה.',
+                submitting: 'שולח...',
+                success: 'תודה! הצעתך נשלחה.',
+                error: 'אופס! אירעה שגיאה בשליחת ההצעה.'
+            };
+
+            suggestChazanInput.addEventListener('input', () => {
+                suggestChazanInput.setCustomValidity('');
+            });
+
+            suggestForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                if (!suggestChazanInput.value.trim()) {
+                    suggestChazanInput.setCustomValidity(fm.required);
+                    suggestChazanInput.reportValidity();
+                    suggestStatus.style.display = 'block';
+                    suggestStatus.style.color = '#f44336';
+                    suggestStatus.textContent = fm.required;
+                    return;
+                }
+
+                suggestStatus.style.display = 'block';
+                suggestStatus.style.color = 'var(--color-gold)';
+                suggestStatus.textContent = fm.submitting;
+                if (suggestSubmitBtn) suggestSubmitBtn.disabled = true;
+
+                try {
+                    const data = new FormData(suggestForm);
+                    const response = await fetch(suggestForm.action, {
+                        method: suggestForm.method,
+                        body: data,
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    if (response.ok) {
+                        suggestStatus.textContent = fm.success;
+                        suggestStatus.style.color = '#4caf50';
+                        suggestForm.reset();
+                    } else {
+                        const result = await response.json().catch(() => ({}));
+                        suggestStatus.textContent = result.errors
+                            ? result.errors.map(err => err.message).join(', ')
+                            : fm.error;
+                        suggestStatus.style.color = '#f44336';
+                    }
+                } catch (err) {
+                    suggestStatus.textContent = fm.error;
+                    suggestStatus.style.color = '#f44336';
+                } finally {
+                    if (suggestSubmitBtn) suggestSubmitBtn.disabled = false;
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>

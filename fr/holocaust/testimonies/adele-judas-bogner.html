@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adele Judas, née Bogner - Témoignages - Archives Historiques d'Anvers Juive</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/style.css">
+    <script src="../../../js/nav.js" defer></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <style>
+        .testimony-page-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .testimony-page-header {
+            margin-bottom: 1.75rem;
+        }
+
+        .testimony-page-header h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--color-gold);
+            margin-bottom: 0.4rem;
+        }
+
+        .testimony-page-subtitle {
+            color: var(--color-text-muted);
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        .video-player-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            background-color: #000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            margin-bottom: 2.25rem;
+        }
+
+        .video-player-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .testimony-facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 1rem;
+            background: var(--color-slate);
+            border: 1px solid #3a3a3a;
+            border-inline-start: 4px solid var(--color-gold);
+            border-radius: 6px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .testimony-fact-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .testimony-fact-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-gold);
+            font-weight: 600;
+        }
+
+        .testimony-fact-value {
+            font-size: 0.98rem;
+            color: var(--color-text-main);
+        }
+
+        .testimony-info-section {
+            color: var(--color-text-main);
+            line-height: 1.75;
+            font-size: 1.05rem;
+        }
+
+        .testimony-info-section h2 {
+            font-family: var(--font-serif);
+            color: var(--color-gold);
+            font-size: 1.7rem;
+            margin-top: 2rem;
+            margin-bottom: 0.9rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--color-slate);
+        }
+
+        .testimony-info-section h2:first-child {
+            margin-top: 0;
+        }
+
+        .testimony-info-section p {
+            margin-bottom: 1.15rem;
+        }
+
+        .testimony-sources {
+            margin-top: 2rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--color-slate);
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+        }
+
+        .testimony-sources a {
+            color: var(--color-gold);
+            text-decoration: underline;
+        }
+
+        .testimony-back-nav {
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <header class="main-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <a href="../../index.html">L'Anvers Juif<br><span class="subtitle">Archives Historiques</span></a>
+                </div>
+                <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../../index.html">Accueil</a></li>
+                        <li><a href="../../history.html">Histoire complète</a></li>
+                        <li><a href="../holocaust.html" class="active">La Shoah</a></li>
+                        <li><a href="../../articles.html">Articles</a></li>
+                        <li><a href="../../rabbis.html">Rabbins</a></li>
+                        <li><a href="../../synagogues.html">Synagogues</a></li>
+                        <li><a href="../../chazanim.html">Chazanim</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <div class="container" style="padding: 2rem 1rem;">
+                <div class="testimony-page-wrapper">
+                    <!-- Breadcrumb Navigation -->
+                    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item"><a href="../../index.html" class="breadcrumb-link">Accueil</a></li>
+                            <li class="breadcrumb-item"><a href="../holocaust.html" class="breadcrumb-link">La Shoah</a></li>
+                            <li class="breadcrumb-item"><a href="../testimonies.html" class="breadcrumb-link">Témoignages</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Adele Judas, née Bogner</li>
+                        </ol>
+                    </nav>
+
+                    <div class="testimony-page-header">
+                        <h1>Adele Judas, née Bogner</h1>
+                        <p class="testimony-page-subtitle">Témoignage vidéo d'une survivante de la Shoah &bull; Née à Anvers, 1936 &bull; Entretien mené par Les Glassman</p>
+                    </div>
+
+                    <!-- Video Player -->
+                    <div class="video-player-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/XC8VfEjxZk8"
+                            title="Adele Judas, née Bogner - Témoignage de survivante de la Shoah"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <!-- Key Details -->
+                    <div class="testimony-facts-grid">
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">Intervieweur</span>
+                            <span class="testimony-fact-value">Les Glassman</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">Naissance</span>
+                            <span class="testimony-fact-value">9 novembre 1936 — Anvers, Belgique</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">Parents</span>
+                            <span class="testimony-fact-value">Simcha et Gitel Rika (Meth) Bogner</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">Parcours pendant la guerre</span>
+                            <span class="testimony-fact-value">Sud de la France (Gurs, Rivesaltes, Brens) &amp; Suisse (O.S.E.)</span>
+                        </div>
+                        <div class="testimony-fact-item">
+                            <span class="testimony-fact-label">Après-guerre</span>
+                            <span class="testimony-fact-value">Réunie avec sa famille en Belgique (1946) ; émigration aux États-Unis (1958)</span>
+                        </div>
+                    </div>
+
+                    <!-- Biography & Context Under Video -->
+                    <article class="testimony-info-section">
+                        <h2>Parcours et histoire pendant la guerre</h2>
+                        <p>
+                            Adele Bogner (plus tard Adele Judas) est née à Anvers le 9 novembre 1936, fille de Simcha et Gitel Rika (née Meth) Bogner, et cadette de deux aînés, Hennie et Max. À la suite de l'invasion allemande de la Belgique en mai 1940, la famille fuit Anvers dans l'espoir de rejoindre la Suisse, mais est arrêtée et internée dans des camps français, notamment à Gurs, Rivesaltes et Brens.
+                        </p>
+                        <p>
+                            En juin 1943, l'organisation clandestine de sauvetage d'enfants juifs <em>Œuvre de Secours aux Enfants</em> (O.S.E.) fait passer clandestinement Adele et ses frère et sœur en Suisse. Elle passe les trois années suivantes dans des maisons d'enfants suisses, notamment à Heiden, séparée de ses parents.
+                        </p>
+                        <p>
+                            Après la libération de l'Europe, les enfants apprennent en juin 1946 par l'intermédiaire de la Croix-Rouge que leurs deux parents ont survécu aux camps. La famille Bogner est réunie en Belgique, où Adele grandit après la guerre avant d'émigrer aux États-Unis en 1958 et d'épouser un autre survivant, Kurt Judas, à New York en 1959.
+                        </p>
+
+                        <div class="testimony-sources">
+                            <strong>Référence :</strong> Éléments biographiques documentés dans les archives du
+                            <a href="https://collections.ushmm.org/" target="_blank" rel="noopener noreferrer">United States Holocaust Memorial Museum (USHMM)</a>.
+                        </div>
+                    </article>
+
+                    <div class="testimony-back-nav">
+                        <a href="../testimonies.html" class="btn">&larr; Retour aux témoignages</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>&copy; 2026 L'Anvers Juif Archives Historiques. Tous droits réservés.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="../../../js/scroll-top.js"></script>
+</body>
+
+</html>

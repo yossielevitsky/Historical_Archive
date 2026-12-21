@@ -45,9 +45,76 @@
         .sorting-controls.collapsed {
             display: none !important;
         }
+        .rabbi-suggest-box {
+            background: rgba(197, 160, 89, 0.08);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            border-inline-start: 4px solid var(--color-gold);
+            border-radius: 0;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .rabbi-suggest-form {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem 1rem;
+        }
+        .rabbi-suggest-prompt {
+            color: var(--color-gold);
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+            flex: 1 1 240px;
+        }
+        .rabbi-suggest-input {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            border-radius: 0;
+            color: var(--color-text-main);
+            padding: 0.65rem 0.9rem;
+            font-size: 0.95rem;
+            font-family: inherit;
+            flex: 1 1 200px;
+            min-width: 0;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .rabbi-suggest-input:focus {
+            outline: none;
+            border-color: var(--color-gold);
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .rabbi-suggest-input::placeholder {
+            color: var(--color-text-muted);
+        }
+        .rabbi-suggest-submit {
+            background-color: var(--color-gold);
+            color: var(--color-charcoal);
+            border: 1px solid var(--color-gold);
+            border-radius: 0;
+            padding: 0.65rem 1.4rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            flex: 0 0 auto;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .rabbi-suggest-submit:hover {
+            background-color: transparent;
+            color: var(--color-gold);
+        }
+        .rabbi-suggest-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .rabbi-suggest-status {
+            margin-top: 0.65rem;
+            font-size: 0.92rem;
+            font-weight: 500;
+            display: none;
+        }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1477536065325780"
-         crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -93,15 +160,29 @@
                         La communauté juive d'Anvers à travers l'histoire.</p>
                 </div>
 
-                <div
-                    style="background: rgba(197, 160, 89, 0.1); border-left: 4px solid var(--color-gold); padding: 1.5rem; margin-bottom: 2rem; border-radius: 4px;">
-                    <p style="color: var(--color-text-main); margin: 0; font-size: 1rem;">
-                        <strong>Note:</strong> Cette section est actuellement dans sa phase initiale. Les informations peuvent être
-                        incomplet ou manquant.
-                        Nous travaillons activement à l'expansion de nos archives.
-                        <a href="contribute.html" style="color: var(--color-gold); text-decoration: underline;">Toute aide
-                            ou cotisations</a> serait très apprécié !
-                    </p>
+                <div class="rabbi-suggest-box">
+                    <form id="rabbi-suggest-form" class="rabbi-suggest-form" action="https://formspree.io/f/xvkrzkyj" method="POST">
+                        <p class="rabbi-suggest-prompt">Y a-t-il un rabbin qui devrait être ajouté ?</p>
+                        <input
+                            type="text"
+                            id="suggest-rabbi-name"
+                            name="rabbi_name"
+                            class="rabbi-suggest-input"
+                            placeholder="Nom du rabbin *"
+                            aria-label="Nom du rabbin (obligatoire)"
+                            required
+                        >
+                        <input
+                            type="text"
+                            id="suggest-your-name"
+                            name="your_name"
+                            class="rabbi-suggest-input"
+                            placeholder="Votre nom (facultatif)"
+                            aria-label="Votre nom (facultatif)"
+                        >
+                        <button type="submit" id="rabbi-suggest-submit" class="rabbi-suggest-submit">Envoyer</button>
+                    </form>
+                    <div id="rabbi-suggest-status" class="rabbi-suggest-status" role="status" aria-live="polite"></div>
                 </div>
 
                 <!-- Sorting and Filtering Control Panel Toggle -->
@@ -692,6 +773,88 @@
 
             // Default sort by family name
             sortCards('family');
+
+            // Suggest a rabbi form handler
+            const suggestForm = document.getElementById('rabbi-suggest-form');
+            const suggestRabbiInput = document.getElementById('suggest-rabbi-name');
+            const suggestSubmitBtn = document.getElementById('rabbi-suggest-submit');
+            const suggestStatus = document.getElementById('rabbi-suggest-status');
+
+            if (suggestForm && suggestRabbiInput && suggestStatus) {
+                const formMessages = {
+                    en: {
+                        required: "Please enter the rabbi's name before submitting.",
+                        submitting: 'Submitting...',
+                        success: 'Thank you! Your suggestion has been submitted.',
+                        error: 'Oops! There was a problem submitting your suggestion.'
+                    },
+                    nl: {
+                        required: 'Vul de naam van de rabbijn in voordat u verzendt.',
+                        submitting: 'Bezig met verzenden...',
+                        success: 'Bedankt! Uw suggestie is verzonden.',
+                        error: 'Oeps! Er is een probleem opgetreden bij het verzenden.'
+                    },
+                    fr: {
+                        required: 'Veuillez saisir le nom du rabbin avant d’envoyer.',
+                        submitting: 'Envoi en cours...',
+                        success: 'Merci ! Votre suggestion a été envoyée.',
+                        error: 'Oups ! Un problème est survenu lors de l’envoi.'
+                    },
+                    he: {
+                        required: 'נא להזין את שם הרב לפני השליחה.',
+                        submitting: 'שולח...',
+                        success: 'תודה! הצעתך נשלחה.',
+                        error: 'אופס! אירעה שגיאה בשליחת ההצעה.'
+                    }
+                };
+                const fm = formMessages[lang] || formMessages.fr;
+
+                suggestRabbiInput.addEventListener('input', () => {
+                    suggestRabbiInput.setCustomValidity('');
+                });
+
+                suggestForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    if (!suggestRabbiInput.value.trim()) {
+                        suggestRabbiInput.setCustomValidity(fm.required);
+                        suggestRabbiInput.reportValidity();
+                        suggestStatus.style.display = 'block';
+                        suggestStatus.style.color = '#f44336';
+                        suggestStatus.textContent = fm.required;
+                        return;
+                    }
+
+                    suggestStatus.style.display = 'block';
+                    suggestStatus.style.color = 'var(--color-gold)';
+                    suggestStatus.textContent = fm.submitting;
+                    if (suggestSubmitBtn) suggestSubmitBtn.disabled = true;
+
+                    try {
+                        const data = new FormData(suggestForm);
+                        const response = await fetch(suggestForm.action, {
+                            method: suggestForm.method,
+                            body: data,
+                            headers: { 'Accept': 'application/json' }
+                        });
+                        if (response.ok) {
+                            suggestStatus.textContent = fm.success;
+                            suggestStatus.style.color = '#4caf50';
+                            suggestForm.reset();
+                        } else {
+                            const result = await response.json().catch(() => ({}));
+                            suggestStatus.textContent = result.errors
+                                ? result.errors.map(err => err.message).join(', ')
+                                : fm.error;
+                            suggestStatus.style.color = '#f44336';
+                        }
+                    } catch (err) {
+                        suggestStatus.textContent = fm.error;
+                        suggestStatus.style.color = '#f44336';
+                    } finally {
+                        if (suggestSubmitBtn) suggestSubmitBtn.disabled = false;
+                    }
+                });
+            }
         });
     </script>
 </body>
