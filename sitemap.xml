@@ -451,6 +451,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://jewishantwerparchive.org/fr/photo-of-the-week.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://jewishantwerparchive.org/fr/places/belz-school.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -1025,6 +1031,12 @@
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jewishantwerparchive.org/he/photo-of-the-week.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jewishantwerparchive.org/he/places/belz-school.html</loc>
@@ -1783,6 +1795,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://jewishantwerparchive.org/nl/photo-of-the-week.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://jewishantwerparchive.org/nl/places/belz-school.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -2057,6 +2075,12 @@
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jewishantwerparchive.org/photo-of-the-week.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jewishantwerparchive.org/places/belz-school.html</loc>

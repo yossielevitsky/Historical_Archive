@@ -73,6 +73,7 @@ https://jewishantwerparchive.org/fr/organizations/pshevorsk.html
 https://jewishantwerparchive.org/fr/organizations/sephardic-community.html
 https://jewishantwerparchive.org/fr/organizations/shomre-hadas.html
 https://jewishantwerparchive.org/fr/people/jozef-sterngold.html
+https://jewishantwerparchive.org/fr/photo-of-the-week.html
 https://jewishantwerparchive.org/fr/places/belz-school.html
 https://jewishantwerparchive.org/fr/places/heide-synagogue.html
 https://jewishantwerparchive.org/fr/places/heide-victims.html
@@ -169,6 +170,7 @@ https://jewishantwerparchive.org/he/organizations/pshevorsk.html
 https://jewishantwerparchive.org/he/organizations/sephardic-community.html
 https://jewishantwerparchive.org/he/organizations/shomre-hadas.html
 https://jewishantwerparchive.org/he/people/jozef-sterngold.html
+https://jewishantwerparchive.org/he/photo-of-the-week.html
 https://jewishantwerparchive.org/he/places/belz-school.html
 https://jewishantwerparchive.org/he/places/heide-synagogue.html
 https://jewishantwerparchive.org/he/places/heide-victims.html
@@ -295,6 +297,7 @@ https://jewishantwerparchive.org/nl/organizations/pshevorsk.html
 https://jewishantwerparchive.org/nl/organizations/sephardic-community.html
 https://jewishantwerparchive.org/nl/organizations/shomre-hadas.html
 https://jewishantwerparchive.org/nl/people/jozef-sterngold.html
+https://jewishantwerparchive.org/nl/photo-of-the-week.html
 https://jewishantwerparchive.org/nl/places/belz-school.html
 https://jewishantwerparchive.org/nl/places/heide-synagogue.html
 https://jewishantwerparchive.org/nl/places/heide-victims.html
@@ -341,6 +344,7 @@ https://jewishantwerparchive.org/organizations/pshevorsk.html
 https://jewishantwerparchive.org/organizations/sephardic-community.html
 https://jewishantwerparchive.org/organizations/shomre-hadas.html
 https://jewishantwerparchive.org/people/jozef-sterngold.html
+https://jewishantwerparchive.org/photo-of-the-week.html
 https://jewishantwerparchive.org/places/belz-school.html
 https://jewishantwerparchive.org/places/heide-synagogue.html
 https://jewishantwerparchive.org/places/heide-victims.html

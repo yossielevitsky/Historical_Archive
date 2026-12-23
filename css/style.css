@@ -633,13 +633,6 @@ h3 {
     gap: var(--spacing-sm);
 }
 
-@media (min-width: 1400px) {
-    .hero-split-right .updates-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: var(--spacing-md);
-    }
-}
-
 .hero-split-right .updates-card {
     background: rgba(45, 45, 45, 0.25);
     backdrop-filter: blur(10px);
@@ -812,12 +805,6 @@ h3 {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--spacing-md);
-}
-
-@media (min-width: 768px) {
-    .updates-grid {
-        grid-template-columns: 1fr 1fr;
-    }
 }
 
 .updates-card {
@@ -3865,5 +3852,430 @@ h3 {
     padding: 0.6rem 1.2rem 0.6rem 2.5rem;
     background-position: left 1rem center;
 }
+
+/* ==========================================
+   Photo of the Week (Homepage & Archive)
+   ========================================== */
+
+.photo-of-week-section {
+    padding: var(--spacing-xl) 0;
+    background: linear-gradient(180deg, #1b1b1b 0%, #141414 100%);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.14);
+}
+
+.photo-of-week-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.photo-of-week-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+@media (min-width: 900px) {
+    .photo-of-week-grid {
+        grid-template-columns: minmax(280px, 0.9fr) 1.2fr;
+        gap: var(--spacing-xl);
+    }
+}
+
+.photo-of-week-media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.photo-of-week-frame {
+    width: 100%;
+    background: rgba(12, 12, 12, 0.85);
+    border: 1px solid rgba(197, 160, 89, 0.28);
+    border-radius: 12px;
+    padding: 0.85rem;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-of-week-frame:hover {
+    transform: translateY(-3px);
+    border-color: rgba(197, 160, 89, 0.55);
+    box-shadow: 0 18px 48px rgba(197, 160, 89, 0.12);
+}
+
+.photo-of-week-img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 480px;
+    margin: 0 auto;
+    border-radius: 6px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.photo-of-week-zoom-hint {
+    display: block;
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.4px;
+}
+
+.photo-of-week-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.photo-of-week-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.photo-of-week-badge {
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-gold);
+    border: 1px solid var(--color-gold);
+    border-radius: 50px;
+}
+
+.photo-of-week-date {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.5px;
+}
+
+.photo-of-week-content h2 {
+    font-size: clamp(1.8rem, 1.5rem + 1.4vw, 2.5rem);
+    color: var(--color-white);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.25;
+}
+
+.photo-of-week-content p {
+    font-size: 1.08rem;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-sm);
+}
+
+.potw-inline-link {
+    color: var(--color-gold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(197, 160, 89, 0.5);
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.potw-inline-link:hover {
+    color: var(--color-gold-hover);
+    text-decoration-color: var(--color-gold-hover);
+}
+
+.photo-of-week-footer {
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.photo-of-week-archive-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-sans);
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--color-gold);
+    letter-spacing: 0.5px;
+    padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid transparent;
+    transition: color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.photo-of-week-archive-link:hover {
+    color: var(--color-gold-hover);
+    border-bottom-color: var(--color-gold-hover);
+    transform: translateY(-1px);
+}
+
+/* Photo of the Week Archive Page: 4-Column Grid */
+.potw-gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+@media (min-width: 480px) {
+    .potw-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .potw-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .potw-gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.potw-card {
+    background: rgba(26, 26, 26, 0.85);
+    border: 1px solid rgba(197, 160, 89, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.potw-card:hover,
+.potw-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: rgba(197, 160, 89, 0.65);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    outline: none;
+}
+
+.potw-card-image-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #0d0d0d;
+    overflow: hidden;
+}
+
+.potw-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.potw-card:hover .potw-card-image {
+    transform: scale(1.04);
+}
+
+.potw-card-caption {
+    padding: 0.9rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.potw-card-date {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-gold);
+}
+
+.potw-card-title {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    color: var(--color-white);
+    line-height: 1.35;
+    margin: 0;
+}
+
+.potw-entry-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: var(--spacing-sm);
+}
+
+.potw-tag {
+    display: inline-block;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.84rem;
+    font-family: var(--font-sans);
+    color: var(--color-parchment);
+    background: rgba(197, 160, 89, 0.14);
+    border: 1px solid rgba(197, 160, 89, 0.25);
+    border-radius: 50px;
+}
+
+/* Photo of the Week Detail Modal */
+.potw-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    background: rgba(0, 0, 0, 0.86);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.potw-modal.open {
+    display: flex;
+}
+
+.potw-modal-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: linear-gradient(180deg, #1f1f1f 0%, #151515 100%);
+    border: 1px solid rgba(197, 160, 89, 0.38);
+    border-radius: 14px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
+    padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .potw-modal-dialog {
+        padding: 2rem;
+    }
+}
+
+.potw-modal-close {
+    position: absolute;
+    top: 0.85rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: var(--color-white);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    z-index: 2;
+}
+
+.potw-modal-close:hover {
+    background: rgba(197, 160, 89, 0.2);
+    border-color: var(--color-gold);
+    color: var(--color-gold);
+}
+
+[dir="rtl"] .potw-modal-close {
+    right: auto;
+    left: 1rem;
+}
+
+.potw-modal-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+@media (min-width: 820px) {
+    .potw-modal-body {
+        grid-template-columns: minmax(280px, 1fr) 1.15fr;
+        gap: 2rem;
+    }
+}
+
+.potw-modal-media {
+    background: #0c0c0c;
+    border: 1px solid rgba(197, 160, 89, 0.22);
+    border-radius: 10px;
+    padding: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.potw-modal-img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 70vh;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+.potw-modal-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 0.5rem;
+}
+
+.potw-modal-info h2 {
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2.05rem);
+    color: var(--color-white);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.28;
+}
+
+.potw-modal-info p {
+    font-size: 1.02rem;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-sm);
+}
+
+.potw-modal-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.potw-modal-nav[hidden] {
+    display: none;
+}
+
+.potw-modal-nav-btn {
+    background: transparent;
+    border: 1px solid rgba(197, 160, 89, 0.45);
+    color: var(--color-gold);
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.potw-modal-nav-btn:hover {
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+}
+
+
 
 

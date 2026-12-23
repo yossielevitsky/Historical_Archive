@@ -119,6 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { title: "Synagogues", url: "synagogues.html", type: "Page", titleNl: "Synagogen", titleFr: "Synagogues", titleHe: "בתי כנסת" },
         { title: "Contribute & Contact", url: "contribute.html", type: "Page", titleNl: "Bijdragen & Contact", titleFr: "Contribuer & Contact", titleHe: "לתרום וליצור קשר" },
         { title: "Articles", url: "articles.html", type: "Page", titleNl: "Artikelen", titleFr: "Articles", titleHe: "מאמרים" },
+        { title: "Photo of the Week", url: "photo-of-the-week.html", type: "Page", titleNl: "Foto van de Week", titleFr: "Photo de la semaine", titleHe: "תמונת השבוע" },
 
         // Holocaust Section
         { title: "The Holocaust", url: "holocaust/holocaust.html", type: "Page", titleNl: "De Holocaust", titleFr: "La Shoah", titleHe: "השואה" },
