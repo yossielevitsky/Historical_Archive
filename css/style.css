@@ -3547,6 +3547,19 @@ h3 {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
+}
+
+.historical-tooltip-image-container.tooltip-image-contain {
+    background-color: #ffffff;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.historical-tooltip-image-container.tooltip-image-contain .historical-tooltip-image {
+    object-fit: contain;
     object-position: center;
 }
 
