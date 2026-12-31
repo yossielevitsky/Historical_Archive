@@ -722,6 +722,13 @@ document.addEventListener('DOMContentLoaded', () => {
             nl: { title: 'Yavne', years: '', desc: 'De na de Tweede Wereldoorlog opgerichte Yavne-school bedient orthodox-zionistische gezinnen in Antwerpen en integreert Tora-studie met seculiere kennis (Torah u-Madda) van kleuter- tot secundair onderwijs.' },
             fr: { title: 'Yavné', years: '', desc: 'Créée après la Seconde Guerre mondiale, l\'école Yavné s\'adresse aux familles orthodoxes sionistes d\'Anvers, intégrant l\'étude de la Torah et les connaissances profanes (Torah u-Madda) de la maternelle au secondaire.' },
             he: { title: 'יבנה', years: '', desc: 'בית ספר יבנה, שהוקם בתקופה שלאחר מלחמת העולם השנייה, משרת משפחות דתיות-לאומיות באנטוורפן, ומשלב לימודי קודש עם ידע כללי (תורה ומדע) מגיל הגן ועד לתיכון.' }
+        },
+        'menasseh-ben-israel-christina-sweden-antwerp-1654': {
+            image: 'images/article%20menashe/menashe%20ben%20israel.jpg',
+            en: { title: 'Menasseh ben Israel & Queen Christina', years: '(Antwerp, 1654)', desc: 'In the summer of 1654, Amsterdam\'s leading Portuguese-Jewish rabbi travelled to Habsburg Antwerp to meet the recently abdicated Queen Christina of Sweden, seeking royal patronage amid the complex world of Sephardic communal ordinances.' },
+            nl: { title: 'Menasseh ben Israel & Koningin Christina', years: '(Antwerpen, 1654)', desc: 'In de zomer van 1654 reisde de vooraanstaande Amsterdamse Portugees-Joodse rabbijn naar het Habsburgse Antwerpen om de afgetreden koningin Christina van Zweden te ontmoeten en koninklijk mecenaat te zoeken.' },
+            fr: { title: 'Menasseh ben Israël & la reine Christine', years: '(Anvers, 1654)', desc: 'À l\'été 1654, l\'éminent rabbin juif portugais d\'Amsterdam se rendit à Anvers, sous domination des Habsbourg, pour rencontrer l\'ancienne reine Christine de Suède et solliciter son mécénat royal.' },
+            he: { title: 'רבי מנשה בן ישראל והמלכה כריסטינה', years: '(אנטוורפן, 1654)', desc: 'בקיץ 1654 נסע רבה הדגול של הקהילה היהודית-פורטוגזית באמסטרדם לאנטוורפן ההבסבורגית כדי להיפגש עם כריסטינה, מלכת שוודיה לשעבר, ולבקש חסות מלכותית למפעלו הספרותי.' }
         }
     };
 
