@@ -60,15 +60,6 @@
                     <p style="color: var(--color-text-muted); font-size: 1.2rem; margin-top: 1rem;">Essais historiques, recherches et témoignages de la communauté juive d'Anvers.</p>
                 </div>
 
-                <div class="write-article-banner">
-                    <h3>Avez-vous un article que vous souhaitez écrire?</h3>
-                    <p>Nous acceptons les articles, essais et témoignages de la communauté. Envoyez-nous un courriel à :</p>
-                    <div class="write-article-email-container">
-                        <span id="contact-email">jewishantwerphistoricalarchive@gmail.com</span>
-                        <button onclick="navigator.clipboard.writeText('jewishantwerphistoricalarchive@gmail.com'); const btn = this; const orig = btn.textContent; btn.textContent = 'Copié !'; btn.style.background = '#2e7d32'; btn.style.color = '#fff'; setTimeout(() => { btn.textContent = orig; btn.style.background = ''; btn.style.color = ''; }, 2000);">Copier</button>
-                    </div>
-                </div>
-
                 <div class="articles-search-container">
                     <input type="text" id="articles-search" class="articles-search-input" placeholder="Search articles..." aria-label="Search articles" />
                     <span class="articles-search-icon">🔍</span>
@@ -76,6 +67,23 @@
 
                 <div class="articles-grid">
                     <div id="no-results-message" class="no-results-message">Aucun article trouvé correspondant à votre recherche.</div>
+
+
+                    <!-- Menasseh ben Israel and Christina of Sweden -->
+                    <article class="card">
+                        <a href="articles/menasseh-ben-israel-christina-sweden-antwerp-1654.html" style="display: block; text-decoration: none; color: inherit;">
+                            <div class="card-image" style="height: 200px;">
+                                <img src="../images/article%20menashe/menashe%20ben%20israel.jpg" alt="Portrait du rabbin Menasseh ben Israël par Salom Italia (1642)" style="object-fit: cover; object-position: center 20%;">
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title" style="font-size: 1.2rem;">Un rabbin, une reine et un voyage interdit : Menasseh ben Israël et Christine de Suède à Anvers (1654)</h3>
+                                <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.5;">
+                                    À l'été 1654, l'éminent rabbin séfarade d'Amsterdam se rendit à Anvers, sous domination des Habsbourg, pour rencontrer l'ancienne reine Christine de Suède.
+                                </p>
+                                <span class="card-link">Lire la suite &rarr;</span>
+                            </div>
+                        </a>
+                    </article>
 
 
                     <!-- 1980 Attack -->
@@ -196,6 +204,15 @@
                         </a>
                     </article>
 
+                </div>
+
+                <div class="write-article-banner">
+                    <h3>Avez-vous un article que vous souhaitez écrire?</h3>
+                    <p>Nous acceptons les articles, essais et témoignages de la communauté. Envoyez-nous un courriel à :</p>
+                    <div class="write-article-email-container">
+                        <span id="contact-email">jewishantwerphistoricalarchive@gmail.com</span>
+                        <button onclick="navigator.clipboard.writeText('jewishantwerphistoricalarchive@gmail.com'); const btn = this; const orig = btn.textContent; btn.textContent = 'Copié !'; btn.style.background = '#2e7d32'; btn.style.color = '#fff'; setTimeout(() => { btn.textContent = orig; btn.style.background = ''; btn.style.color = ''; }, 2000);">Copier</button>
+                    </div>
                 </div>
             </div>
         </main>

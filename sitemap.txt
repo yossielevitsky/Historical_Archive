@@ -5,6 +5,7 @@ https://jewishantwerparchive.org/articles/1981-synagogue-bombing.html
 https://jewishantwerparchive.org/articles/chida-journey-antwerp-belgium.html
 https://jewishantwerparchive.org/articles/cuba-connection.html
 https://jewishantwerparchive.org/articles/daisy-lieberman-childhood-antwerp.html
+https://jewishantwerparchive.org/articles/menasseh-ben-israel-christina-sweden-antwerp-1654.html
 https://jewishantwerparchive.org/articles/sholem-aleichem-motl.html
 https://jewishantwerparchive.org/chazanim.html
 https://jewishantwerparchive.org/chazanim/abraham-jelenko.html
@@ -25,6 +26,7 @@ https://jewishantwerparchive.org/fr/articles/1981-synagogue-bombing.html
 https://jewishantwerparchive.org/fr/articles/chida-journey-antwerp-belgium.html
 https://jewishantwerparchive.org/fr/articles/cuba-connection.html
 https://jewishantwerparchive.org/fr/articles/daisy-lieberman-childhood-antwerp.html
+https://jewishantwerparchive.org/fr/articles/menasseh-ben-israel-christina-sweden-antwerp-1654.html
 https://jewishantwerparchive.org/fr/articles/sholem-aleichem-motl.html
 https://jewishantwerparchive.org/fr/chazanim.html
 https://jewishantwerparchive.org/fr/chazanim/abraham-jelenko.html
@@ -122,6 +124,7 @@ https://jewishantwerparchive.org/he/articles/1981-synagogue-bombing.html
 https://jewishantwerparchive.org/he/articles/chida-journey-antwerp-belgium.html
 https://jewishantwerparchive.org/he/articles/cuba-connection.html
 https://jewishantwerparchive.org/he/articles/daisy-lieberman-childhood-antwerp.html
+https://jewishantwerparchive.org/he/articles/menasseh-ben-israel-christina-sweden-antwerp-1654.html
 https://jewishantwerparchive.org/he/articles/sholem-aleichem-motl.html
 https://jewishantwerparchive.org/he/chazanim.html
 https://jewishantwerparchive.org/he/chazanim/abraham-jelenko.html
@@ -249,6 +252,7 @@ https://jewishantwerparchive.org/nl/articles/1981-synagogue-bombing.html
 https://jewishantwerparchive.org/nl/articles/chida-journey-antwerp-belgium.html
 https://jewishantwerparchive.org/nl/articles/cuba-connection.html
 https://jewishantwerparchive.org/nl/articles/daisy-lieberman-childhood-antwerp.html
+https://jewishantwerparchive.org/nl/articles/menasseh-ben-israel-christina-sweden-antwerp-1654.html
 https://jewishantwerparchive.org/nl/articles/sholem-aleichem-motl.html
 https://jewishantwerparchive.org/nl/chazanim.html
 https://jewishantwerparchive.org/nl/chazanim/abraham-jelenko.html
