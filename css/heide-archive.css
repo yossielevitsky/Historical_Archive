@@ -1110,7 +1110,7 @@ html[dir="rtl"] .heide-sidebar {
     white-space: nowrap;
 }
 
-.student-status-label.status-survived { color: #9bc9a9; }
+.student-status-label.status-survived { color: #ffffff; }
 .student-status-label.status-escaped { color: var(--color-gold); }
 .student-status-label.status-murdered { color: #d89b9b; }
 .student-status-label.status-deported_unknown { color: #d4aa7d; }
