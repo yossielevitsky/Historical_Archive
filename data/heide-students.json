@@ -1,0 +1,729 @@
+{
+  "metadata": {
+    "collection": "Students of Yeshivat Eitz Chaim – Heide (Kalmthout)",
+    "lastUpdated": "2027-01-01",
+    "schemaVersion": "1.0",
+    "note": "Only historically documented individuals with an established connection to Yeshivat Eitz Chaim in Heide are listed. Unverified biographical details and unverified wartime fates are explicitly left blank or marked as not yet established."
+  },
+  "students": [
+    {
+      "id": "lieberman-dovid-moshe",
+      "fullName": "Dovid Moshe Lieberman",
+      "alternativeSpellings": ["David Moshe Lieberman", "D.M. Lieberman", "David Moses Lieberman"],
+      "hebrewName": "דוד משה ליברמן",
+      "dateOfBirth": "14 April 1925",
+      "placeOfBirth": "Cologne (Köln), Germany",
+      "countryOfOrigin": "Germany / Belgium",
+      "familyName": "Lieberman",
+      "parents": "Rabbi Yitzchak Isaac Lieberman and Sarah Hinda Lieberman (née Lipshitz)",
+      "familyBackground": {
+        "en": "Born in Cologne to Polish-Jewish immigrant parents; his father worked as a diamond merchant. The family moved to Antwerp when he was about one year old.",
+        "nl": "Geboren in Keulen uit Pools-Joodse immigrantenouders; zijn vader was diamantkoopman. Het gezin verhuisde naar Antwerpen toen hij ongeveer één jaar oud was.",
+        "he": "נולד בקלן להורים מהגרים יהודים מפולין; אביו עסק בסחר יהלומים. המשפחה עברה לאנטוורפן כשהיה כבן שנה.",
+        "fr": "Né à Cologne de parents immigrés juifs polonais ; son père travaillait dans le commerce du diamant. La famille s'installa à Anvers lorsqu'il avait environ un an."
+      },
+      "yearsInHeide": "c. 1935–1939 (entered at age 10; photographed at Yeshivat Eitz Chaim in 1938)",
+      "teachers": [
+        { "name": "Rabbi Shraga Feivel Shapira", "url": "../rabbis/rabbi-shraga-feivel-shapira.html" }
+      ],
+      "fellowStudents": ["Judah Jonah Reich", "N. Glatt", "M. Nussbaum", "J. Silberstein", "I. Broner"],
+      "status": "survived",
+      "wartimeExperiences": {
+        "en": "Survived the Holocaust period in Europe and remained deeply involved in rebuilding Orthodox Jewish life in Antwerp after World War II.",
+        "nl": "Overleefde de Holocaustperiode en bleef na de Tweede Wereldoorlog nauw betrokken bij de wederopbouw van het orthodox-Joodse leven in Antwerpen.",
+        "he": "שרד את תקופת השואה והיה שותף מרכזי בשיקום החיים היהודיים האורתודוקסיים באנטוורפן לאחר מלחמת העולם השנייה.",
+        "fr": "A survécu à la période de la Shoah et est resté étroitement impliqué dans la reconstruction de la vie juive orthodoxe à Anvers après la Seconde Guerre mondiale."
+      },
+      "deportationInfo": "",
+      "postwarLife": {
+        "en": "Served as a rabbi in Detroit and Chicago before returning permanently to Antwerp, where he served for decades as Chief Rabbi and Av Beit Din of the Shomrei Hadass community and co-founded the Rabbinical Centre of Europe (RCE). Appointed Officer in the Order of Leopold in 2011.",
+        "nl": "Diende als rabbijn in Detroit en Chicago voordat hij definitief terugkeerde naar Antwerpen, waar hij decennialang opperrabbijn en Av Beit Din van de gemeenschap Shomrei Hadass was en medeoprichter van het Rabbinical Centre of Europe (RCE).",
+        "he": "שימש כרב בדטרויט ובשיקגו בטרם שב לצמיתות לאנטוורפן, שם כיהן במשך עשורים כרבה הראשי ואב בית הדין של קהילת 'שומרי הדת' והיה ממייסדי מרכז רבני אירופה.",
+        "fr": "A exercé comme rabbin à Détroit et Chicago avant de revenir définitivement à Anvers, où il fut pendant des décennies grand rabbin et Av Beit Din de la communauté Shomrei Hadass et cofondateur du Centre rabbinique d'Europe."
+      },
+      "postwarResidence": "United States (Detroit, Chicago); Antwerp, Belgium",
+      "dateAndPlaceOfDeath": "26 January 2022 (24 Shevat 5782), Antwerp (buried Mount of Olives, Jerusalem)",
+      "photos": [
+        { "src": "../images/rav-lieberman.jpg", "caption": "Rabbi Dovid Moshe Lieberman" },
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (identified standing behind J. Reich)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [
+        { "label": "Full Biography – Rav Dovid Moshe Lieberman", "url": "../rabbis/rav-dovid-moshe-lieberman.html" }
+      ],
+      "externalRecords": [],
+      "sources": [
+        "Jewish Antwerp Historical Archive biography of Rav Dovid Moshe Lieberman (rabbis/rav-dovid-moshe-lieberman.html).",
+        "1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed caption identifying D.M. Lieberman standing behind J. Reich)."
+      ]
+    },
+    {
+      "id": "susskind-david",
+      "fullName": "David Susskind",
+      "alternativeSpellings": ["David Süsskind"],
+      "hebrewName": "דוד זוסקינד",
+      "dateOfBirth": "22 October 1925",
+      "placeOfBirth": "Antwerp, Belgium",
+      "countryOfOrigin": "Belgium",
+      "familyName": "Susskind",
+      "parents": "",
+      "familyBackground": {
+        "en": "Born in Antwerp; attended Yeshivat Eitz Chaim in Heide during his youth prior to World War II.",
+        "nl": "Geboren in Antwerpen; volgde in zijn jeugd voor de Tweede Wereldoorlog onderwijs aan de Jesjiva Ets Chajiem in Heide.",
+        "he": "נולד באנטוורפן; למד בנעוריו בישיבת עץ חיים בהיידה לפני מלחמת העולם השנייה.",
+        "fr": "Né à Anvers ; il a fréquenté la yeshiva Ets Chaim à Heide dans sa jeunesse avant la Seconde Guerre mondiale."
+      },
+      "yearsInHeide": "Pre-1940 (exact enrollment years not yet established)",
+      "teachers": [],
+      "fellowStudents": [],
+      "status": "escaped",
+      "wartimeExperiences": {
+        "en": "Managed to escape to Switzerland during the Holocaust; many members of his family were murdered during the war.",
+        "nl": "Slaagde er tijdens de Holocaust in naar Zwitserland te vluchten; veel leden van zijn familie werden tijdens de oorlog vermoord.",
+        "he": "הצליח להימלט לשווייץ במהלך השואה; רבים מבני משפחתו נרצחו במלחמה.",
+        "fr": "A réussi à fuir en Suisse pendant la Shoah ; de nombreux membres de sa famille ont été assassinés durant la guerre."
+      },
+      "deportationInfo": "",
+      "postwarLife": {
+        "en": "Became a prominent Belgian Jewish communal leader, founding the Centre Communautaire Laïc Juif (CCLJ) in Brussels in 1959 and co-founding the Comité de Coordination des Organisations Juives de Belgique (CCOJB). Named Honorary Citizen of the City of Brussels in 2010. Recorded a video testimony describing pre-war life at Yeshivat Heide.",
+        "nl": "Werd een vooraanstaand Belgisch-Joods gemeenschapsleider, oprichter van het Centre Communautaire Laïc Juif (CCLJ) in Brussel (1959) en medeoprichter van het CCOJB. Liet een videogetuigenis na over het dagelijks leven in de jesjiva van Heide.",
+        "he": "הפך למנהיג ציבורי יהודי בולט בבלגיה, מייסד ה-CCLJ בבריסל (1959) וממייסדי ארגון הגג CCOJB. תיעד בעדות מצולמת את חיי היומיום והאווירה בישיבת היידה לפני המלחמה.",
+        "fr": "Devint une figure majeure du judaïsme belge, fondateur du Centre Communautaire Laïc Juif (CCLJ) à Bruxelles en 1959 et cofondateur du CCOJB. A laissé un témoignage vidéo décrivant la vie à la yeshiva de Heide."
+      },
+      "postwarResidence": "Brussels, Belgium",
+      "dateAndPlaceOfDeath": "25 November 2011, Brussels, Belgium",
+      "photos": [],
+      "testimonies": [
+        { "label": "Video Testimony: David Susskind on Yeshivat Heide (NL/FR)", "url": "heide-testimonies.html#testimony-susskind" }
+      ],
+      "internalLinks": [
+        { "label": "Yeshivat Eitz Chaim – Daily Life & Testimony", "url": "yeshivat-heide.html#daily-life" }
+      ],
+      "externalRecords": [
+        { "label": "YouTube Archive: David Susskind @ Yeshivah of Heide", "url": "https://www.youtube.com/watch?v=872geO5OfH8" }
+      ],
+      "sources": [
+        "Recorded video testimony of David Susskind on Yeshivat Heide (embedded in the Jewish Antwerp Historical Archive).",
+        "Biographical records of the Centre Communautaire Laïc Juif David Susskind (CCLJ) and World Jewish Congress."
+      ]
+    },
+    {
+      "id": "reich-judah-jonah",
+      "fullName": "Judah Jonah Reich",
+      "alternativeSpellings": ["Yehuda Yona Reich", "Yiddel Reich", "J. Reich"],
+      "hebrewName": "יהודה יונה רייך",
+      "dateOfBirth": "1920",
+      "placeOfBirth": "Manchester, England",
+      "countryOfOrigin": "United Kingdom",
+      "familyName": "Reich",
+      "parents": "Zvi Hershel Reich and Chaya Chana Reich",
+      "familyBackground": {
+        "en": "Born in Manchester, England, to Zvi Hershel and Chaya Chana Reich. Studied at Yeshivat Eitz Chaim in Heide during the late 1930s.",
+        "nl": "Geboren in Manchester, Engeland, als zoon van Zvi Hershel en Chaya Chana Reich. Studeerde eind jaren dertig aan de Jesjiva Ets Chajiem in Heide.",
+        "he": "נולד במנצ'סטר שבאנגליה לצבי הרשל וחיה חנה רייך. למד בישיבת עץ חיים בהיידה בסוף שנות ה-30.",
+        "fr": "Né à Manchester, Angleterre, fils de Zvi Hershel et Chaya Chana Reich. A étudié à la yeshiva Ets Chaim de Heide à la fin des années 1930."
+      },
+      "yearsInHeide": "Documented in 1938 (photographed seated far right in front row of the 1938 Yeshivat Eitz Chaim group portrait)",
+      "teachers": [],
+      "fellowStudents": ["Dovid Moshe Lieberman", "N. Glatt", "M. Nussbaum", "J. Silberstein"],
+      "status": "escaped",
+      "wartimeExperiences": {
+        "en": "Escaped from Belgium during World War II. His experiences at Yeshivat Heide and his wartime escape are documented in a memoir written by his daughter, Rivka Hershowitz (researcher at Ginzach Kiddush Hashem in Bnei Brak).",
+        "nl": "Ontsnapte tijdens de Tweede Wereldoorlog uit België. Zijn ervaringen aan de Jesjiva van Heide en zijn vlucht uit België zijn beschreven in een memoires van zijn dochter, Rivka Hershowitz (Ginzach Kiddush Hashem, Bnei Brak).",
+        "he": "נמלט מבלגיה במהלך מלחמת העולם השנייה. חוויותיו בישיבת היידה ובריחתו מבלגיה תועדו בזיכרונות שכתבה בתו, רבקה הרשוביץ (מגנזך קידוש השם בבני ברק).",
+        "fr": "S'est échappé de Belgique pendant la Seconde Guerre mondiale. Son séjour à la yeshiva de Heide et son évasion sont documentés dans un mémoire rédigé par sa fille, Rivka Hershowitz (Ginzach Kiddush Hashem, Bnei Brak)."
+      },
+      "deportationInfo": "",
+      "postwarLife": {
+        "en": "Survived the war and married Leah Reich (née Sternbuch). Father of Rivka Hershowitz.",
+        "nl": "Overleefde de oorlog en huwde Leah Reich (geboren Sternbuch). Vader van Rivka Hershowitz.",
+        "he": "שרד את המלחמה ונישא ללאה לבית שטרנבוך. אביה של רבקה הרשוביץ.",
+        "fr": "A survécu à la guerre et a épousé Leah Reich (née Sternbuch). Père de Rivka Hershowitz."
+      },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "2007",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (identified seated far right as J. Reich)" }
+      ],
+      "testimonies": [
+        { "label": "Research Lead: Memoir by Rivka Hershowitz (Ginzach Kiddush Hashem)", "url": "heide-testimonies.html#lead-reich" }
+      ],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": [
+        "1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed caption identifying 'J. Reich' seated far right, immediately in front of D.M. Lieberman).",
+        "Archival research note regarding family memoir by Rivka Hershowitz (Ginzach Kiddush Hashem, Bnei Brak)."
+      ]
+    },
+    {
+      "id": "glatt-n-1938",
+      "fullName": "N. Glatt",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Glatt",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (seated, front row, far left). Full first name, origin, and wartime fate are under active archival research.",
+        "nl": "Geïdentificeerd in het gedrukte onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (zittend, voorste rij, uiterst links). Volledige voornaam, herkomst en lot tijdens de oorlog zijn nog in onderzoek.",
+        "he": "מזוהה בכיתוב המודפס של תצלום המחזור משנת 1938 של ישיבת עץ חיים (יושב בשורה הראשונה משמאל). שמו הפרטי המלא, מוצאו וגורלו בשואה נמצאים במחקר.",
+        "fr": "Identifié dans la légende imprimée de la photographie de groupe de la yeshiva Ets Chaim de 1938 (assis, premier rang, tout à gauche). Prénom complet, origine et sort durant la guerre en cours de recherche."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["M. Nussbaum", "J. Silberstein", "Judah Jonah Reich", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (front row, seated 1st from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "nussbaum-m-1938",
+      "fullName": "M. Nussbaum",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Nussbaum",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (seated, front row, 2nd from left). Note: another student named O. Nussbaum appears standing in the same photograph; exact family relationship is not yet verified.",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (zittend, voorste rij, 2e van links). Een andere student, O. Nussbaum, staat op dezelfde foto; een mogelijke familierelatie is nog niet bevestigd.",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (יושב בשורה הראשונה, שני משמאל). בתצלום מופיע גם תלמיד בשם O. Nussbaum; קרבת משפחה ביניהם טרם אומתה.",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (assis, premier rang, 2e en partant de la gauche). Un autre élève nommé O. Nussbaum figure debout sur la même photo ; un lien de parenté n'est pas encore établi."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["O. Nussbaum", "N. Glatt", "Judah Jonah Reich", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (front row, seated 2nd from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "moscowitch-1938",
+      "fullName": "Moscowitch (given name unknown)",
+      "alternativeSpellings": ["Moskowitz", "Moskovitch", "Moskowicz"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Moscowitch",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified by surname in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (seated, front row, 3rd from left).",
+        "nl": "Geïdentificeerd bij achternaam in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (zittend, voorste rij, 3e van links).",
+        "he": "מזוהה בשם משפחתו בכיתוב תצלום 1938 של ישיבת עץ חיים (יושב בשורה הראשונה, שלישי משמאל).",
+        "fr": "Identifié par son nom de famille dans la légende de la photo de groupe de 1938 (assis, premier rang, 3e en partant de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["N. Glatt", "M. Nussbaum", "Weichselbaum", "J. Silberstein"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (front row, seated 3rd from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "weichselbaum-1938",
+      "fullName": "Weichselbaum (given name unknown)",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Weichselbaum",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified by surname in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (seated, front row, 5th from left).",
+        "nl": "Geïdentificeerd bij achternaam in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (zittend, voorste rij, 5e van links).",
+        "he": "מזוהה בשם משפחתו בכיתוב תצלום 1938 של ישיבת עץ חיים (יושב בשורה הראשונה, חמישי משמאל).",
+        "fr": "Identifié par son nom de famille dans la légende de la photo de groupe de 1938 (assis, premier rang, 5e en partant de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["N. Glatt", "M. Nussbaum", "J. Silberstein", "Judah Jonah Reich"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (front row, seated 5th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "silberstein-j-1938",
+      "fullName": "J. Silberstein",
+      "alternativeSpellings": ["Silbersztein"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Silberstein",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (seated, front row, 6th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (zittend, voorste rij, 6e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (יושב בשורה הראשונה, שישי משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (assis, premier rang, 6e en partant de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["Weichselbaum", "Judah Jonah Reich", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (front row, seated 6th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "broner-i-1938",
+      "fullName": "I. Broner",
+      "alternativeSpellings": ["Bronner"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Broner",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 2nd from left). Note: V. Bronner also appears in the same row; possible family relationship is not yet verified.",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 2e van links). V. Bronner staat in dezelfde rij; een mogelijke familierelatie is nog niet bevestigd.",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, שני משמאל). באותה שורה מופיע גם V. Bronner; קרבת משפחה ביניהם טרם אומתה.",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 2e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["S. Stein", "B. Rosenberg", "V. Bronner", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 2nd from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "stein-s-1938",
+      "fullName": "S. Stein",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Stein",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 3rd from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 3e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, שלישי משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 3e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["I. Broner", "B. Rosenberg", "V. Bronner"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 3rd from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "rosenberg-b-1938",
+      "fullName": "B. Rosenberg",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Rosenberg",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 4th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 4e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, רביעי משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 4e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["I. Broner", "S. Stein", "V. Bronner"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 4th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "bronner-v-1938",
+      "fullName": "V. Bronner",
+      "alternativeSpellings": ["Broner"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Bronner",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 5th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 5e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, חמישי משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 5e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["I. Broner", "S. Stein", "B. Rosenberg", "D. Süssholz"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 5th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "sussholz-d-1938",
+      "fullName": "D. Süssholz",
+      "alternativeSpellings": ["Sussholz", "Suessholz", "Sisholz"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Süssholz",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 7th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 7e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, שביעי משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 7e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["V. Bronner", "O. Nussbaum", "Kirschenbaum"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 7th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "nussbaum-o-1938",
+      "fullName": "O. Nussbaum",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Nussbaum",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 8th from left). Note: M. Nussbaum appears seated in the front row; possible family relationship is not yet verified.",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 8e van links). M. Nussbaum zit op de voorste rij; een mogelijke familierelatie is nog niet bevestigd.",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, שמיני משמאל). M. Nussbaum מופיע בשורה הראשונה; קרבת משפחה ביניהם טרם אומתה.",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 8e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["M. Nussbaum", "D. Süssholz", "Kirschenbaum"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 8th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "kirschenbaum-1938",
+      "fullName": "Kirschenbaum (given name unknown)",
+      "alternativeSpellings": ["Kirszenbaum"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Kirschenbaum",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified by surname in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 10th from left).",
+        "nl": "Geïdentificeerd bij achternaam in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 10e van links).",
+        "he": "מזוהה בשם משפחתו בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, עשירי משמאל).",
+        "fr": "Identifié par son nom de famille dans la légende de la photo de groupe de 1938 (rangée debout, 10e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["O. Nussbaum", "H. Birnbaum", "Willy Katz"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 10th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "birnbaum-h-1938",
+      "fullName": "H. Birnbaum",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Birnbaum",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 12th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 12e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, 12 משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 12e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["Kirschenbaum", "Willy Katz", "H. Singer"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 12th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "katz-willy-1938",
+      "fullName": "Willy Katz",
+      "alternativeSpellings": ["W. Katz"],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Katz",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 15th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 15e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, 15 משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 15e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["H. Birnbaum", "H. Singer", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 15th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    },
+    {
+      "id": "singer-h-1938",
+      "fullName": "H. Singer",
+      "alternativeSpellings": [],
+      "hebrewName": "",
+      "dateOfBirth": "",
+      "placeOfBirth": "",
+      "countryOfOrigin": "",
+      "familyName": "Singer",
+      "parents": "",
+      "familyBackground": {
+        "en": "Identified in the printed caption of the 1938 Yeshivat Eitz Chaim group photograph (standing row, 17th from left).",
+        "nl": "Geïdentificeerd in het onderschrift van de groepsfoto van Jesjiva Ets Chajiem uit 1938 (staande rij, 17e van links).",
+        "he": "מזוהה בכיתוב תצלום 1938 של ישיבת עץ חיים (עומד, 17 משמאל).",
+        "fr": "Identifié dans la légende de la photo de groupe de 1938 (rangée debout, 17e à partir de la gauche)."
+      },
+      "yearsInHeide": "Documented in 1938 (group photograph)",
+      "teachers": [],
+      "fellowStudents": ["Willy Katz", "H. Birnbaum", "Dovid Moshe Lieberman"],
+      "status": "fate_unknown",
+      "wartimeExperiences": {
+        "en": "Not yet established in verified archival sources.",
+        "nl": "Nog niet vastgesteld in geverifieerde archiefbronnen.",
+        "he": "טרם הוברר במקורות ארכיוניים מאומתים.",
+        "fr": "Non encore établi dans des sources d'archives vérifiées."
+      },
+      "deportationInfo": "",
+      "postwarLife": { "en": "", "nl": "", "he": "", "fr": "" },
+      "postwarResidence": "",
+      "dateAndPlaceOfDeath": "",
+      "photos": [
+        { "src": "../images/1938. yeshiva heide.PNG", "caption": "1938 Yeshivat Eitz Chaim group photograph (standing row, 17th from left)" }
+      ],
+      "testimonies": [],
+      "internalLinks": [],
+      "externalRecords": [],
+      "sources": ["1938 archival group photograph of Yeshivat Eitz Chaim, Heide-Kalmthout (printed Dutch caption)."]
+    }
+  ]
+}

@@ -1,0 +1,1623 @@
+/* ==========================================================================
+   Jewish Antwerp Historical Archive — Heide Collection Editorial Stylesheet
+   Museum-catalogue / scholarly publication aesthetic.
+   Restrained palette harmonized with css/style.css:
+   Charcoal (#1a1a1a), Deep Slate (#222222 / #2a2a2a), Antique Gold (#c5a059),
+   Parchment (#f0e6d2), Playfair Display + Inter.
+   No glassmorphism, no pill buttons, no decorative hover lifts, no boxed clutter.
+   ========================================================================== */
+
+/* 1. Understated Editorial Collection Navigation Bar */
+.heide-subnav {
+    background-color: #161616;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.heide-subnav-inner {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    padding: 0;
+    scrollbar-width: thin;
+}
+
+.heide-subnav-label {
+    font-family: var(--font-serif);
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--color-parchment);
+    opacity: 0.8;
+    white-space: nowrap;
+    padding: 0.85rem 0;
+    padding-inline-end: 1.25rem;
+    border-inline-end: 1px solid rgba(255, 255, 255, 0.12);
+    flex-shrink: 0;
+}
+
+.heide-subnav a {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+    color: var(--color-text-muted);
+    padding: 0.65rem 0;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.heide-subnav a:hover {
+    color: var(--color-text-main);
+    border-bottom-color: rgba(197, 160, 89, 0.45);
+}
+
+.heide-subnav a.active {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+    font-weight: 500;
+}
+
+/* 2. Editorial Masthead (Replaces AI-style Gradient Hero Banners) */
+.editorial-masthead {
+    padding: 2.25rem 0 2rem;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.28);
+    margin-bottom: 2.25rem;
+}
+
+.editorial-kicker {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.76rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: var(--color-gold);
+    margin-bottom: 0.65rem;
+}
+
+.editorial-masthead h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 1.5rem + 1.6vw, 2.85rem);
+    font-weight: 700;
+    color: var(--color-gold);
+    line-height: 1.18;
+    margin-bottom: 0.35rem;
+    letter-spacing: -0.01em;
+}
+
+.editorial-hebrew-title {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--color-parchment);
+    opacity: 0.75;
+    margin-bottom: 1.1rem;
+    font-weight: 400;
+}
+
+.editorial-standfirst {
+    max-width: 760px;
+    font-family: var(--font-sans);
+    font-size: 1.08rem;
+    line-height: 1.75;
+    color: var(--color-text-main);
+    margin-bottom: 0;
+}
+
+/* 3. Archival Photographic Plates (Editorial Exhibition Framing) */
+.editorial-plate-single {
+    margin: 0 0 2.5rem;
+}
+
+.editorial-plate-single img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: #111;
+    display: block;
+}
+
+.editorial-plate-diptych {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+    margin: 0 0 2.5rem;
+    align-items: start;
+}
+
+.editorial-plate-figure {
+    margin: 0;
+}
+
+.editorial-plate-figure img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: #111;
+    display: block;
+}
+
+.editorial-plate-caption {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--color-text-muted);
+    margin-top: 0.6rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.editorial-plate-caption strong {
+    color: var(--color-parchment);
+    font-weight: 500;
+}
+
+/* 4. Understated Archival Ledger Strip (Replaces Boxed KPI Cards) */
+.archive-ledger-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(197, 160, 89, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 0 0 2.5rem;
+    padding: 1.15rem 0;
+    gap: 1rem;
+}
+
+.archive-ledger-item {
+    padding-inline-end: 1rem;
+    border-inline-end: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.archive-ledger-item:last-child {
+    border-inline-end: none;
+    padding-inline-end: 0;
+}
+
+.archive-ledger-value {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-parchment);
+    line-height: 1.25;
+    margin-bottom: 0.25rem;
+}
+
+.archive-ledger-label {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    line-height: 1.4;
+}
+
+/* 5. Editorial Typography & Section Separators */
+.heide-editorial-body {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+.founders-list {
+    columns: 2;
+    column-gap: 2rem;
+    margin: 0.5rem 0 0 1.25rem;
+    line-height: 1.85;
+    font-size: 0.95rem;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 760px;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.heide-editorial-body h2,
+.editorial-section-heading {
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 1.2rem + 0.7vw, 1.85rem);
+    font-weight: 600;
+    color: var(--color-gold);
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+}
+
+.heide-editorial-body h2:first-child {
+    margin-top: 0;
+}
+
+.heide-editorial-body h3 {
+    font-family: var(--font-serif);
+    font-size: 1.22rem;
+    font-weight: 600;
+    color: var(--color-parchment);
+    margin-top: 1.75rem;
+    margin-bottom: 0.65rem;
+}
+
+.heide-editorial-body p {
+    font-size: 1.03rem;
+    line-height: 1.82;
+    color: var(--color-text-main);
+    margin-bottom: 1.25rem;
+}
+
+.heide-editorial-body ul,
+.heide-editorial-body ol {
+    margin: 0 0 1.4rem;
+    padding-inline-start: 1.4rem;
+    line-height: 1.8;
+    font-size: 1.01rem;
+}
+
+.heide-editorial-body li {
+    margin-bottom: 0.55rem;
+}
+
+.editorial-section {
+    margin-top: 3.25rem;
+    padding-top: 2.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.editorial-section-intro {
+    color: var(--color-text-muted);
+    font-size: 0.98rem;
+    line-height: 1.7;
+    max-width: 760px;
+    margin-bottom: 1.75rem;
+}
+
+/* Restrained Editorial Sidebar Override for Heide Pages */
+.heide-sidebar {
+    background: transparent !important;
+    border: none !important;
+    border-inline-start: 1px solid rgba(197, 160, 89, 0.28) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 0 0 1.75rem !important;
+}
+
+html[dir="rtl"] .heide-sidebar {
+    padding: 0 1.75rem 0 0 !important;
+}
+
+.heide-sidebar .sidebar-title {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    color: var(--color-gold);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+    padding-bottom: 0.45rem;
+    margin-bottom: 1.1rem;
+}
+
+.heide-sidebar .data-point {
+    padding-bottom: 0.85rem;
+    margin-bottom: 0.85rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.heide-sidebar .data-point:last-of-type {
+    border-bottom: none;
+}
+
+.heide-sidebar .data-label {
+    display: block;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-muted);
+    margin-bottom: 0.2rem;
+}
+
+.heide-sidebar .data-value {
+    font-size: 0.92rem;
+    color: var(--color-text-main);
+    line-height: 1.5;
+}
+
+.heide-sidebar-links {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.heide-sidebar-links a {
+    font-size: 0.88rem;
+    color: var(--color-gold);
+    border-bottom: 1px solid transparent;
+    width: fit-content;
+}
+
+.heide-sidebar-links a:hover {
+    border-bottom-color: var(--color-gold);
+}
+
+/* 6. Exhibition Catalogue Directory (Replaces 6-Card Image Grid on heide.html) */
+.catalogue-index {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 3rem;
+    border-top: 1px solid rgba(197, 160, 89, 0.28);
+}
+
+.catalogue-entry {
+    padding: 1.35rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    display: flex;
+    gap: 1.1rem;
+    align-items: baseline;
+}
+
+.catalogue-num {
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--color-gold);
+    min-width: 1.8rem;
+    flex-shrink: 0;
+}
+
+.catalogue-entry-body h3 {
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    font-weight: 600;
+    margin: 0 0 0.35rem;
+    color: var(--color-white);
+}
+
+.catalogue-entry-body h3 a {
+    color: var(--color-parchment);
+    transition: color 0.2s ease;
+}
+
+.catalogue-entry-body h3 a:hover {
+    color: var(--color-gold);
+}
+
+.catalogue-entry-type {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--color-text-muted);
+    margin-bottom: 0.3rem;
+}
+
+.catalogue-entry-body p {
+    font-size: 0.92rem;
+    line-height: 1.62;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.catalogue-entry-link {
+    font-size: 0.84rem;
+    color: var(--color-gold) !important;
+    letter-spacing: 0.3px;
+}
+
+.catalogue-entry-link:hover {
+    text-decoration: underline !important;
+}
+
+/* 7. Restrained Scholarly Note & Comparative Source Layout */
+.archival-note {
+    background-color: rgba(255, 255, 255, 0.025);
+    border-top: 1px solid rgba(197, 160, 89, 0.35);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+    border-inline-start: 2px solid var(--color-gold);
+    padding: 1.25rem 1.45rem;
+    margin: 1.75rem 0;
+}
+
+.archival-note.note-caution {
+    border-inline-start-color: rgba(240, 230, 210, 0.5);
+    border-top-color: rgba(255, 255, 255, 0.14);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.archival-note-title {
+    font-family: var(--font-serif);
+    font-size: 1.06rem;
+    font-weight: 600;
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+}
+
+.archival-note p {
+    font-size: 0.95rem;
+    line-height: 1.72;
+    color: var(--color-text-main);
+    margin-bottom: 0.7rem;
+}
+
+.archival-note p:last-child {
+    margin-bottom: 0;
+}
+
+.archival-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+    margin: 1.15rem 0 1.25rem;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.archival-comparison-card h4 {
+    font-family: var(--font-serif);
+    font-size: 1.02rem;
+    color: var(--color-parchment);
+    margin-bottom: 0.45rem;
+}
+
+.archival-comparison-card p {
+    font-size: 0.91rem;
+    line-height: 1.68;
+}
+
+/* 8. Museum Chronology (Editorial Two-Column Timeline — No Boxes) */
+.heide-timeline {
+    border-top: 1px solid rgba(197, 160, 89, 0.3);
+    margin: 1.5rem 0 2rem;
+}
+
+.heide-timeline-entry {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 1.75rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    align-items: baseline;
+}
+
+.heide-timeline-date-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.heide-timeline-year {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--color-gold);
+    line-height: 1.3;
+}
+
+.heide-timeline-certainty {
+    font-size: 0.74rem;
+    font-style: italic;
+    color: var(--color-text-muted);
+}
+
+.heide-timeline-body h3 {
+    font-family: var(--font-serif);
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--color-parchment);
+    margin: 0 0 0.4rem;
+}
+
+.heide-timeline-body p {
+    font-size: 0.95rem;
+    line-height: 1.72;
+    color: var(--color-text-main);
+    margin-bottom: 0.35rem;
+}
+
+.heide-timeline-source {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
+/* 9. Editorial Biographical Entries & Architectural Gazetteer (Replaces Boxed Grids) */
+.editorial-roster {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 1.25rem 0 2rem;
+}
+
+.editorial-roster-entry {
+    padding: 1.35rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    gap: 1.35rem;
+    align-items: flex-start;
+}
+
+.editorial-roster-portrait {
+    width: 86px;
+    height: 104px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    flex-shrink: 0;
+    margin: 0.15rem 0 0;
+}
+
+.editorial-roster-meta {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-gold);
+    margin-bottom: 0.25rem;
+}
+
+.editorial-roster-entry h3 {
+    font-family: var(--font-serif);
+    font-size: 1.16rem;
+    color: var(--color-parchment);
+    margin: 0 0 0.2rem;
+}
+
+.editorial-roster-dates {
+    font-size: 0.86rem;
+    font-style: italic;
+    color: var(--color-text-muted);
+    margin-bottom: 0.55rem;
+}
+
+.editorial-roster-entry p {
+    font-size: 0.95rem;
+    line-height: 1.72;
+    margin-bottom: 0;
+}
+
+.gazetteer-list {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 1.25rem 0 2rem;
+}
+
+.gazetteer-entry {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 1.5rem;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    align-items: baseline;
+}
+
+.gazetteer-entry h3 {
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
+    color: var(--color-parchment);
+    margin: 0 0 0.25rem;
+}
+
+.gazetteer-address {
+    font-size: 0.84rem;
+    font-style: italic;
+    color: var(--color-gold);
+    line-height: 1.45;
+}
+
+.gazetteer-status {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    margin-top: 0.25rem;
+}
+
+.gazetteer-entry p {
+    font-size: 0.95rem;
+    line-height: 1.72;
+    margin: 0;
+}
+
+/* 10. Interactive Historical Map (Refined Archival Plate Frame) */
+.heide-map-shell {
+    background-color: #1c1d1f;
+    border: 1px solid rgba(197, 160, 89, 0.28);
+    margin: 1.5rem 0 2rem;
+}
+
+.heide-map-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0 1.25rem;
+    background-color: #161616;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.heide-map-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.heide-map-filter-btn {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    padding: 0.8rem 0;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.heide-map-filter-btn:hover {
+    color: var(--color-text-main);
+}
+
+.heide-map-filter-btn.active {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+    font-weight: 500;
+}
+
+.heide-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.76rem;
+    color: var(--color-text-muted);
+    padding: 0.55rem 0;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-inline-end: 0.35rem;
+    vertical-align: middle;
+}
+
+.legend-dot.verified {
+    background-color: var(--color-gold);
+    border: 1.5px solid #fff;
+}
+
+.legend-dot.approximate {
+    background-color: transparent;
+    border: 1.5px dashed var(--color-gold);
+}
+
+.heide-map-grid {
+    display: grid;
+    grid-template-columns: 1.48fr 1fr;
+    min-height: 470px;
+}
+
+.heide-map-canvas-wrap {
+    position: relative;
+    background-color: #151719;
+    border-inline-end: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.heide-map-svg {
+    width: 100%;
+    height: auto;
+    min-height: 410px;
+    display: block;
+    user-select: none;
+}
+
+.map-pin-group {
+    cursor: pointer;
+}
+
+.map-pin-group.selected .map-pin-circle {
+    fill: #ffffff;
+    stroke: var(--color-gold);
+    stroke-width: 2.5;
+}
+
+.map-pin-group.selected .map-pin-label {
+    fill: #1a1a1a;
+}
+
+.heide-map-footnote {
+    font-size: 0.76rem;
+    color: var(--color-text-muted);
+    padding: 0.65rem 1rem;
+    background-color: #141517;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    line-height: 1.5;
+}
+
+.heide-map-panel {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    overflow-y: auto;
+    max-height: 540px;
+}
+
+.map-detail-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.map-precision-badge {
+    font-size: 0.73rem;
+    font-style: italic;
+    color: var(--color-text-muted);
+}
+
+.map-precision-badge.exact {
+    color: var(--color-gold);
+    font-style: normal;
+}
+
+.heide-map-panel h3 {
+    font-family: var(--font-serif);
+    font-size: 1.28rem;
+    color: var(--color-parchment);
+    margin: 0;
+}
+
+.map-detail-meta {
+    font-size: 0.86rem;
+    color: var(--color-text-muted);
+    line-height: 1.55;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.map-detail-meta strong {
+    color: var(--color-text-main);
+    font-weight: 500;
+}
+
+.map-detail-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.65rem;
+}
+
+.map-detail-photos img {
+    width: 100%;
+    height: 112px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    cursor: pointer;
+}
+
+.map-detail-desc {
+    font-size: 0.92rem;
+    color: var(--color-text-main);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.map-detail-sources {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    padding-top: 0.7rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    line-height: 1.55;
+}
+
+.heide-map-location-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 0;
+    background-color: #161719;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.map-list-btn {
+    text-align: start;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    border-inline-end: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 0.65rem 0.9rem;
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.map-list-btn:hover {
+    color: var(--color-text-main);
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.map-list-btn.active {
+    background-color: rgba(197, 160, 89, 0.1);
+    color: var(--color-gold);
+}
+
+.map-list-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--color-gold);
+    color: var(--color-charcoal);
+    font-size: 0.72rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.map-list-btn.approx-marker .map-list-num {
+    background-color: transparent;
+    border: 1px dashed var(--color-gold);
+    color: var(--color-gold);
+}
+
+/* 11. Photographic Archive (Museum Plates — No Rounded Cards / Hover Bounces) */
+.photo-archive-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.35rem;
+    margin: 0 0 1.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.photo-filter-btn {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.83rem;
+    padding: 0.65rem 0;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.photo-filter-btn:hover {
+    color: var(--color-text-main);
+}
+
+.photo-filter-btn.active {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+    font-weight: 500;
+}
+
+.photo-archive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem 2.25rem;
+}
+
+.photo-archive-card {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 1.5rem;
+}
+
+.photo-archive-thumb {
+    background-color: #111;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+}
+
+.photo-archive-thumb img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    cursor: pointer;
+    display: block;
+}
+
+.photo-archive-meta {
+    padding-top: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.photo-archive-cat {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--color-gold);
+}
+
+.photo-archive-meta h4 {
+    font-family: var(--font-serif);
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--color-parchment);
+    margin: 0;
+    line-height: 1.35;
+}
+
+.photo-meta-dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 0.75rem;
+    font-size: 0.82rem;
+    margin-top: 0.35rem;
+}
+
+.photo-meta-dl dt {
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.photo-meta-dl dd {
+    color: var(--color-text-main);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.photo-archive-empty {
+    grid-column: 1 / -1;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem 1rem;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+/* 12. Standalone Yeshiva Students Register (Archival Ledger Table) */
+.students-db-controls {
+    border-top: 1px solid rgba(197, 160, 89, 0.28);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.25rem 0 0;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.students-search-row {
+    display: grid;
+    grid-template-columns: 1fr 220px 190px;
+    gap: 0.85rem;
+}
+
+.students-input,
+.students-select {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    background-color: #141414;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.students-input:focus,
+.students-select:focus {
+    border-color: var(--color-gold);
+}
+
+.students-status-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+}
+
+.status-pill-btn {
+    padding: 0.6rem 0;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: none;
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.status-pill-btn:hover {
+    color: var(--color-text-main);
+}
+
+.status-pill-btn.active {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+    font-weight: 500;
+}
+
+.students-stats-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.84rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.85rem;
+}
+
+.students-ledger-wrap {
+    overflow-x: auto;
+    border-top: 1px solid rgba(197, 160, 89, 0.35);
+    margin-bottom: 2rem;
+}
+
+.students-ledger-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: start;
+    font-size: 0.92rem;
+}
+
+.students-ledger-table th {
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-muted);
+    font-weight: 600;
+    padding: 0.85rem 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    white-space: nowrap;
+}
+
+.students-ledger-table td {
+    padding: 0.9rem 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    color: var(--color-text-main);
+    vertical-align: top;
+}
+
+.students-ledger-table tbody tr:hover {
+    background-color: rgba(197, 160, 89, 0.04);
+}
+
+.student-ledger-name {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--color-parchment);
+}
+
+.student-ledger-hebrew {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+    margin-top: 0.15rem;
+}
+
+.student-status-label {
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.student-status-label.status-survived { color: #9bc9a9; }
+.student-status-label.status-escaped { color: var(--color-gold); }
+.student-status-label.status-murdered { color: #d89b9b; }
+.student-status-label.status-deported_unknown { color: #d4aa7d; }
+.student-status-label.status-fate_unknown { color: var(--color-text-muted); font-style: italic; }
+
+.student-dossier-link {
+    background: none;
+    border: none;
+    color: var(--color-gold);
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    padding: 0.25rem 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.student-dossier-link:hover {
+    color: var(--color-parchment);
+}
+
+.student-ledger-action {
+    text-align: end;
+    white-space: nowrap;
+}
+
+/* Student Profile Dossier Modal */
+.student-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.82);
+    z-index: 2500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+}
+
+.student-modal-overlay.open {
+    display: flex;
+}
+
+.student-modal-dialog {
+    background-color: #1c1c1c;
+    border: 1px solid rgba(197, 160, 89, 0.45);
+    width: 100%;
+    max-width: 780px;
+    max-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.student-modal-header {
+    padding: 1.35rem 1.6rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: #151515;
+}
+
+.student-modal-close {
+    background: none;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 0.25rem;
+}
+
+.student-modal-close:hover {
+    color: var(--color-gold);
+}
+
+.student-modal-body {
+    padding: 1.6rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+}
+
+.profile-section-heading {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    color: var(--color-gold);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+    padding-bottom: 0.35rem;
+    margin-bottom: 0.7rem;
+}
+
+.profile-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.75rem 1.25rem;
+}
+
+.profile-field-label {
+    font-size: 0.73rem;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: var(--color-text-muted);
+    margin-bottom: 0.15rem;
+}
+
+.profile-field-value {
+    font-size: 0.93rem;
+    color: var(--color-text-main);
+    line-height: 1.55;
+}
+
+.profile-photo-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.profile-photo-strip img {
+    height: 120px;
+    width: auto;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    margin: 0;
+}
+
+/* 13. Personal Testimonies & Oral History Entries (No Heavy Grey Cards) */
+.testimony-record-card {
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.testimony-record-card:first-of-type {
+    padding-top: 1rem;
+}
+
+.testimony-record-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.testimony-record-header h2 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--color-parchment);
+    margin: 0;
+}
+
+.testimony-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem 1.5rem;
+    border-top: 1px solid rgba(197, 160, 89, 0.25);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.95rem 0;
+    margin-bottom: 1.25rem;
+    font-size: 0.86rem;
+}
+
+.testimony-meta-item span {
+    display: block;
+    font-size: 0.71rem;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: var(--color-text-muted);
+    margin-bottom: 0.15rem;
+}
+
+.testimony-quote {
+    border-inline-start: 2px solid var(--color-gold);
+    padding-inline-start: 1.25rem;
+    margin: 1.15rem 0;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.06rem;
+    color: var(--color-parchment);
+    line-height: 1.78;
+}
+
+/* 14. Sources & Bibliography */
+.bibliography-section {
+    margin-top: 3rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+.bibliography-section h2 {
+    font-size: 1.45rem;
+    border-bottom: none;
+    margin-top: 0;
+    margin-bottom: 0.85rem;
+}
+
+.bibliography-list {
+    margin-top: 0.5rem;
+    padding-inline-start: 1.4rem;
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+    line-height: 1.75;
+}
+
+.bibliography-list li {
+    margin-bottom: 0.55rem;
+}
+
+.bibliography-list a {
+    color: var(--color-gold) !important;
+    text-decoration: underline !important;
+    text-underline-offset: 2px;
+}
+
+/* 15. Responsive Breakpoints (Tablet & Phone Optimization) */
+@media (max-width: 1100px) and (min-width: 901px) {
+    .wiki-container {
+        grid-template-columns: minmax(0, 1fr) 250px;
+        gap: 2rem;
+    }
+
+    .heide-map-grid {
+        grid-template-columns: 1.25fr 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .archive-ledger-strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .archive-ledger-item:nth-child(2) {
+        border-inline-end: none;
+        padding-inline-end: 0;
+    }
+
+    .editorial-plate-figure img {
+        height: 260px;
+    }
+
+    .heide-map-grid {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .heide-map-canvas-wrap {
+        border-inline-end: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .heide-map-panel {
+        max-height: none;
+        padding: 1.35rem;
+    }
+
+    .heide-map-location-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .students-search-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .students-search-row .students-input {
+        grid-column: 1 / -1;
+    }
+
+    .catalogue-index,
+    .photo-archive-grid,
+    .archival-comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimony-meta-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    /* Place Heide factsheet cleanly below main narrative when stacked */
+    .heide-sidebar {
+        order: 1 !important;
+        border-inline-start: none !important;
+        border-top: 1px solid rgba(197, 160, 89, 0.28) !important;
+        padding: 1.75rem 0 0 !important;
+        margin: 1.75rem 0 0 !important;
+    }
+
+    html[dir="rtl"] .heide-sidebar {
+        padding: 1.75rem 0 0 !important;
+    }
+
+    .heide-subnav-inner {
+        gap: 1.15rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Prevent iOS Safari zoom on input/select focus & improve touch targets */
+    .students-input,
+    .students-select {
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    .students-search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .status-pill-btn,
+    .photo-filter-btn,
+    .heide-map-filter-btn {
+        min-height: 42px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .heide-map-toolbar {
+        padding: 0.25rem 0.9rem;
+        gap: 0.4rem;
+    }
+
+    .heide-map-filters {
+        gap: 0.25rem 1rem;
+        width: 100%;
+    }
+
+    .heide-map-svg {
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+    }
+
+    .map-list-btn {
+        min-height: 44px;
+        padding: 0.7rem 0.85rem;
+    }
+
+    /* Stacked Editorial Ledger for Students Database on Phones & Small Tablets */
+    .students-ledger-wrap {
+        overflow-x: visible;
+    }
+
+    .students-ledger-table,
+    .students-ledger-table tbody,
+    .students-ledger-table tr,
+    .students-ledger-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .students-ledger-table thead {
+        display: none;
+    }
+
+    .students-ledger-table tbody tr {
+        padding: 1rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .students-ledger-table tbody tr:hover {
+        background-color: transparent;
+    }
+
+    .students-ledger-table td {
+        padding: 0.25rem 0;
+        border-bottom: none;
+        font-size: 0.92rem;
+    }
+
+    .students-ledger-table td:first-child {
+        padding-bottom: 0.45rem;
+    }
+
+    .students-ledger-table td[data-label]:not(:first-child)::before {
+        content: attr(data-label) ": ";
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: var(--color-text-muted);
+        margin-inline-end: 0.35rem;
+    }
+
+    .student-status-label {
+        white-space: normal;
+    }
+
+    .student-ledger-action {
+        text-align: start;
+        padding-top: 0.55rem !important;
+    }
+
+    .student-dossier-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        font-size: 0.9rem;
+    }
+
+    .heide-timeline-entry,
+    .gazetteer-entry {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .editorial-masthead {
+        padding: 1.4rem 0 1.35rem;
+        margin-bottom: 1.6rem;
+    }
+
+    .editorial-standfirst {
+        font-size: 0.98rem;
+        line-height: 1.68;
+    }
+
+    .heide-editorial-body p {
+        font-size: 0.98rem;
+        line-height: 1.75;
+    }
+
+    .founders-list {
+        columns: 1;
+    }
+
+    .editorial-plate-diptych {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        margin-bottom: 1.85rem;
+    }
+
+    .editorial-plate-single img {
+        max-height: 300px;
+    }
+
+    .editorial-plate-figure img,
+    .photo-archive-thumb img {
+        height: 220px;
+    }
+
+    .editorial-roster-entry {
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+
+    .archive-ledger-strip {
+        grid-template-columns: 1fr;
+        margin-bottom: 1.85rem;
+    }
+
+    .archive-ledger-item {
+        border-inline-end: none;
+        padding-inline-end: 0;
+        padding-bottom: 0.75rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .archive-ledger-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .heide-map-panel {
+        padding: 1.1rem;
+    }
+
+    .heide-map-location-list {
+        grid-template-columns: 1fr;
+    }
+
+    .map-list-btn {
+        border-inline-end: none;
+    }
+
+    .testimony-meta-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-modal-overlay {
+        padding: 0.65rem;
+    }
+
+    .student-modal-dialog {
+        max-height: 92vh;
+    }
+
+    .student-modal-header,
+    .student-modal-body {
+        padding: 1.1rem;
+    }
+
+    .student-modal-close {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: -0.4rem -0.4rem 0 0;
+    }
+
+    html[dir="rtl"] .student-modal-close {
+        margin: -0.4rem 0 0 -0.4rem;
+    }
+
+    .archival-note {
+        padding: 1.05rem 1.1rem;
+    }
+}

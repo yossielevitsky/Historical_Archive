@@ -183,14 +183,18 @@ document.addEventListener('DOMContentLoaded', () => {
         { title: "Rabbi Chayim Yaakov Rottenberg", url: "rabbis/chayim-yaakov-rottenberg.html", type: "Rabbi", titleNl: "Rabbi Chayim Yaakov Rottenberg", titleFr: "Rabbi Chayim Yaakov Rottenberg", titleHe: "הרב חיים יעקב רוטנברג" },
 
         // Places
-        { title: "Heide, Kalmthout", url: "places/heide.html", type: "Place", titleHe: "הייד, קלמהוט" },
-        { title: "Yeshivat Heide", url: "places/yeshivat-heide.html", type: "Yeshiva", titleNl: "Yeshivat Heide", titleFr: "Yeshivat Heide", titleHe: "ישיבת הייד" },
-        { title: "Yeshivat Wilrijk", url: "places/yeshivat-wilrijk.html", type: "Yeshiva", titleNl: "Yeshivat Wilrijk", titleFr: "Yeshivat Wilrijk", titleHe: "ישיבת וילריק" },
+        { title: "Heide, Kalmthout", url: "places/heide.html", type: "Place", titleNl: "Heide, Kalmthout", titleFr: "Heide, Kalmthout", titleHe: "היידה, קלמטהאוט", keywords: "heide kalmthout map timeline photos archive overview kaart tijdlijn fotoarchief היידה קלמטהאוט מפה" },
+        { title: "Yeshivat Eitz Chaim (Heide)", url: "places/yeshivat-heide.html", type: "Yeshiva", titleNl: "Jesjiva Ets Chajiem (Heide)", titleFr: "Yeshiva Ets Chaim (Heide)", titleHe: "ישיבת עץ חיים (היידה)", keywords: "yeshiva yeshivat yeshivas jesjiva eitz chaim etz chaim ets chajiem heide kalmthout 1929 shapira sapiro masel burack wachstock pogramansky bigon koppelman hotel meyer station nid aiglons kapellen wilrijk susskind ישיבת עץ חיים היידה שפירא" },
+        { title: "The Students of Yeshivat Eitz Chaim – Heide", url: "places/heide-students.html", type: "Research", titleNl: "De Studenten van Jesjiva Ets Chajiem – Heide", titleFr: "Les Élèves de la Yeshiva Ets Chaim – Heide", titleHe: "תלמידי ישיבת עץ חיים – היידה", keywords: "heide kalmthout students database register alumni yeshiva eitz chaim etz chaim 1938 lieberman susskind reich glatt nussbaum moscowitch weichselbaum silberstein broner stein rosenberg bronner sussholz kirschenbaum birnbaum katz singer תלמידים מאגר היידה" },
+        { title: "Personal Testimonies & Family Histories of Heide", url: "places/heide-testimonies.html", type: "Article", titleNl: "Persoonlijke Getuigenissen & Familiegeschiedenissen – Heide", titleFr: "Témoignages et histoires familiales de Heide", titleHe: "עדויות אישיות וזיכרונות משפחה – היידה", keywords: "heide kalmthout testimonies memoirs oral history family families susskind daisy lieberman sonia fischler rivka hershowitz judah jonah reich ginzach kiddush hashem getuigenissen עדויות היידה" },
+        { title: "Jewish Life in Heide, Kalmthout", url: "places/jewish-life-in-heide.html", type: "Article", titleNl: "Joods Leven in Heide, Kalmthout", titleFr: "Vie juive à Heide, Kalmthout", titleHe: "חיי הקהילה היהודית בהיידה, קלמטהאוט", keywords: "heide kalmthout jewish life community family families gezinnen familles משפחות hotels pensions luftig regina mozes mangel wolfsberg pension brunner acaciahof villa felicie helene hotel meyer hotel de la station nid aiglons kapelhof rosenberghof de zwaan kornreich orgel wachstock grunberger railway diamond לופטיג היידה" },
+        { title: "The Synagogue of Heide (Leopoldstraat 58)", url: "places/synagogue-heide.html", type: "Synagogue", titleNl: "De Synagoge van Heide (Leopoldstraat 58)", titleFr: "La Synagogue de Heide (Leopoldstraat 58)", titleHe: "בית הכנסת של היידה (רחוב לאופולד 58)", keywords: "heide kalmthout synagogue synagoge leopoldstraat 58 1927 1928 1929 mendel kornreich jan frans beirens weinman lieberman freides apsel stern liebmann spira morgenstein vzw synagoge heide monument restoration בית הכנסת היידה קורנרייך" },
+        { title: "Yeshivat Wilrijk", url: "places/yeshivat-wilrijk.html", type: "Yeshiva", titleNl: "Yeshivat Wilrijk", titleFr: "Yeshivat Wilrijk", titleHe: "ישיבת וילריק", keywords: "wilrijk eitz chaim etz chaim yeshiva 1961 steytelinckstraat trager treger kreiswirth shpitz heide ווילרייק עץ חיים" },
         { title: "Jesode Hatorah School", url: "places/jesode-hatorah.html", type: "School", titleHe: "בית הספר יסודי התורה" },
         { title: "Yavne School", url: "places/yavne.html", type: "School", titleHe: "בית הספר יבנה" },
         { title: "Tachkemoni School", url: "places/tachkemoni.html", type: "School", titleHe: "בית הספר תחכמוני" },
         { title: "Belz School", url: "places/belz-school.html", type: "School", titleHe: "בית הספר בעלז" },
-        { title: "Heide-Kalmthout Holocaust Victims Database", url: "places/heide-victims.html", type: "Research", titleNl: "Heide-Kalmthout Holocaust Slachtoffers Databank", titleFr: "Base de données des victimes de la Shoah de Heide-Kalmthout", titleHe: "מאגר קורבנות השואה של היידה-קלמטהוט" },
+        { title: "Heide-Kalmthout Holocaust Victims Database", url: "places/heide-victims.html", type: "Research", titleNl: "Heide-Kalmthout Holocaust Slachtoffers Databank", titleFr: "Base de données des victimes de la Shoah de Heide-Kalmthout", titleHe: "מאגר קורבנות השואה של היידה-קלמטהוט", keywords: "heide kalmthout holocaust victims deportees weggevoerden slachtoffers orgel akst kornreich schiff wolfsberg mangel luftig delmonte bryl frankental קורבנות השואה היידה" },
 
         // History Events & Organizations
         { title: "Belgian Revolution of 1830", url: "history/belgian-revolution-1830.html", type: "Event", titleNl: "Belgische Revolutie van 1830", titleFr: "Révolution belge de 1830", titleHe: "המהפכה הבלגית של 1830" },
@@ -349,7 +353,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!searchInput || !searchResults) return;
 
             searchInput.addEventListener('input', (e) => {
-                const query = e.target.value.toLowerCase();
+                const query = e.target.value.trim().toLowerCase();
                 searchResults.innerHTML = '';
 
                 if (query.length < 2) {
@@ -357,24 +361,24 @@ document.addEventListener('DOMContentLoaded', () => {
                     return;
                 }
 
+                const tokens = query.split(/\s+/).filter(Boolean);
+
                 const filtered = searchData.filter(item => {
                     const itemTypeKey = item.type.toLowerCase();
                     const EnglishType = item.type.toLowerCase();
                     const localizedType = (langData.types[itemTypeKey] || item.type).toLowerCase();
 
-                    let titleMatch = item.title.toLowerCase().includes(query);
-                    if (currentLang === 'he' && item.titleHe) {
-                        titleMatch = titleMatch || item.titleHe.includes(query);
-                    } else if (currentLang === 'nl' && item.titleNl) {
-                        titleMatch = titleMatch || item.titleNl.toLowerCase().includes(query);
-                    } else if (currentLang === 'fr' && item.titleFr) {
-                        titleMatch = titleMatch || item.titleFr.toLowerCase().includes(query);
-                    }
+                    const haystack = [
+                        item.title,
+                        item.titleHe,
+                        item.titleNl,
+                        item.titleFr,
+                        item.keywords,
+                        EnglishType,
+                        localizedType
+                    ].filter(Boolean).join(' ').toLowerCase();
 
-                    const typeMatch = EnglishType.includes(query) ||
-                                      localizedType.includes(query);
-
-                    return titleMatch || typeMatch;
+                    return tokens.every(tok => haystack.includes(tok));
                 });
 
                 if (filtered.length > 0) {
@@ -667,11 +671,144 @@ document.addEventListener('DOMContentLoaded', () => {
             he: { title: 'תחכמוני', years: '', desc: 'בית ספר תחכמוני באנטוורפן, שנוסד בשנת 1920, הוקם מטעם תנועת המזרחי (הציונות הדתית), ומשלב עברית מודרנית, פילוסופיה ציונית, לימודי קודש ולימודי חול.' }
         },
         'heide': {
+            image: 'images/old-heide-synagogue.jpeg',
+            en: { title: 'Heide, Kalmthout', years: '(Interwar – Present)', desc: 'Forested district 20 km north of Antwerp that became a major interwar Jewish summer resort and residential community (700+ registered residents, 1930–1942), home to Belgium’s only surviving rural synagogue and Yeshivat Eitz Chaim.' },
+            nl: { title: 'Heide, Kalmthout', years: '(Interbellum – Heden)', desc: 'Bosrijke wijk op 20 km ten noorden van Antwerpen die in het interbellum uitgroeide tot een bloeiende Joodse vakantie- en woongemeenschap (700+ ingeschreven inwoners, 1930–1942), met de enige bewaard gebleven plattelandssynagoge van België en Jesjiva Ets Chajiem.' },
+            fr: { title: 'Heide, Kalmthout', years: '(Entre-deux-guerres – Présent)', desc: 'Quartier boisé à 20 km au nord d’Anvers devenu un important lieu de villégiature et de résidence juive durant l’entre-deux-guerres (plus de 700 résidents enregistrés, 1930–1942), abritant la seule synagogue rurale conservée de Belgique et la Yeshiva Ets Chaim.' },
+            he: { title: 'היידה, קלמטהאוט', years: '(בין המלחמות – כיום)', desc: 'רובע מיוער כ-20 ק"מ מצפון לאנטוורפן שהפך בין שתי מלחמות העולם לעיירת נופש וקהילה יהודית תוססת (מעל 700 תושבים רשומים, 1930–1942), ובה בית הכנסת הכפרי היחיד ששרד בבלגיה וישיבת עץ חיים.' }
+        },
+        'yeshivat-heide': {
+            image: 'images/1938.%20yeshiva%20heide.PNG',
+            en: { title: 'Yeshivat Eitz Chaim (Heide)', years: '(est. August 1929)', desc: 'Belgium’s first higher Talmudic academy, founded in August 1929 in Heide, Kalmthout. Led by Rosh Yeshiva Rabbi Shraga Feivel Shapira, it grew to 120–140 students before the Holocaust and was later re-established in Kapellen (1946) and Wilrijk (1961).' },
+            nl: { title: 'Jesjiva Ets Chajiem (Heide)', years: '(opgericht augustus 1929)', desc: 'De eerste Talmoedhogeschool van België, opgericht in augustus 1929 in Heide, Kalmthout. Onder leiding van Rosj Jesjiva Rabbijn Shraga Feivel Shapira groeide zij tot 120–140 studenten vóór de Holocaust en werd zij voortgezet in Kapellen (1946) en Wilrijk (1961).' },
+            fr: { title: 'Yeshiva Ets Chaim (Heide)', years: '(fondée en août 1929)', desc: 'Première académie talmudique supérieure de Belgique, fondée en août 1929 à Heide, Kalmthout. Dirigée par le rabbin Shraga Feivel Shapira, elle compta 120 à 140 élèves avant la Shoah et fut rétablie à Kapellen (1946) puis à Wilrijk (1961).' },
+            he: { title: 'ישיבת עץ חיים (היידה)', years: '(נוסדה באוגוסט 1929)', desc: 'הישיבה הגבוהה הראשונה בבלגיה, שנוסדה באוגוסט 1929 בהיידה שבקלמטהאוט. בראשות הרב שרגא פייבל שפירא הי"ד מנתה כ-120–140 תלמידים לפני השואה, ולאחר המלחמה חודשה בקאפלן (1946) ובווילרייק (1961).' }
+        },
+        'heide-students': {
+            image: 'images/1938.%20yeshiva%20heide.PNG',
+            en: { title: 'Students of Yeshivat Eitz Chaim – Heide', years: '(Ongoing Register)', desc: 'Standalone searchable archival register reconstructing the documented student population of Yeshivat Eitz Chaim in Heide (1929–1940), including biographies, wartime fates, photographs, and source citations.' },
+            nl: { title: 'Studenten van Jesjiva Ets Chajiem – Heide', years: '(Lopend Register)', desc: 'Zelfstandig doorzoekbaar historisch register dat de gedocumenteerde studentenpopulatie van Jesjiva Ets Chajiem in Heide (1929–1940) reconstrueert, inclusief biografieën, oorlogslot en archiefbronnen.' },
+            fr: { title: 'Élèves de la Yeshiva Ets Chaim – Heide', years: '(Registre en cours)', desc: 'Registre historique indépendant et consultable reconstituant la population étudiante documentée de la Yeshiva Ets Chaim à Heide (1929–1940), leurs parcours pendant la guerre et leurs sources.' },
+            he: { title: 'מאגר תלמידי ישיבת עץ חיים – היידה', years: '(מחקר מתמשך)', desc: 'מאגר מידע היסטורי עצמאי וניתן לחיפוש המשחזר את רשימת תלמידי ישיבת עץ חיים בהיידה (1929–1940), תולדות חייהם, גורלם בשואה ותצלומיהם.' }
+        },
+        'synagogue-heide': {
+            image: 'images/synagoge_heide_kalmthout.jpeg',
+            en: { title: 'The Synagogue of Heide', years: '(Built 1927–1928; Inaugurated 1929)', desc: 'Located at Leopoldstraat 58, Kalmthout, designed by Jan Frans Beirens and funded primarily by Mendel Kornreich with eight co-founders. Belgium’s only surviving rural synagogue, protected as a monument since 2007 and preserved by VZW Synagoge Heide.' },
+            nl: { title: 'De Synagoge van Heide', years: '(Gebouwd 1927–1928; Ingewijd 1929)', desc: 'Gelegen aan de Leopoldstraat 58 in Kalmthout, ontworpen door Jan Frans Beirens en vooral gefinancierd door Mendel Kornreich met acht mede-oprichters. De enige bewaard gebleven plattelandssynagoge van België, beschermd monument sinds 2007.' },
+            fr: { title: 'La Synagogue de Heide', years: '(Construite 1927–1928 ; Inaugurée 1929)', desc: 'Située Leopoldstraat 58 à Kalmthout, conçue par Jan Frans Beirens et financée principalement par Mendel Kornreich et huit cofondateurs. Seule synagogue rurale conservée de Belgique, monument protégé depuis 2007.' },
+            he: { title: 'בית הכנסת של היידה', years: '(נבנה 1927–1928; נחנך 1929)', desc: 'ממוקם ברחוב לאופולד 58 בקלמטהאוט, תוכנן בידי יאן פראנס בירנס ומומן בעיקר על ידי מנדל קורנרייך ושמונה שותפים. בית הכנסת הכפרי היחיד ששרד בבלגיה ומוכרז כאנדרטה מוגנת משנת 2007.' }
+        },
+        'heide-synagogue': {
+            image: 'images/synagoge_heide_kalmthout.jpeg',
+            en: { title: 'The Synagogue of Heide', years: '(Built 1927–1928; Inaugurated 1929)', desc: 'Located at Leopoldstraat 58, Kalmthout, designed by Jan Frans Beirens and funded primarily by Mendel Kornreich with eight co-founders. Belgium’s only surviving rural synagogue, protected as a monument since 2007.' },
+            nl: { title: 'De Synagoge van Heide', years: '(Gebouwd 1927–1928; Ingewijd 1929)', desc: 'Gelegen aan de Leopoldstraat 58 in Kalmthout, ontworpen door Jan Frans Beirens en vooral gefinancierd door Mendel Kornreich met acht mede-oprichters. De enige bewaard gebleven plattelandssynagoge van België.' },
+            fr: { title: 'La Synagogue de Heide', years: '(Construite 1927–1928 ; Inaugurée 1929)', desc: 'Située Leopoldstraat 58 à Kalmthout, conçue par Jan Frans Beirens et financée principalement par Mendel Kornreich. Seule synagogue rurale conservée de Belgique, monument protégé depuis 2007.' },
+            he: { title: 'בית הכנסת של היידה', years: '(נבנה 1927–1928; נחנך 1929)', desc: 'בית הכנסת ברחוב לאופולד 58 בקלמטהאוט, יוזמת מנדל קורנרייך ושמונה שותפים. בית הכנסת הכפרי היחיד ששרד בבלגיה ומוכרז כאנדרטה מוגנת משנת 2007.' }
+        },
+        'jewish-life-in-heide': {
+            image: 'images/old-heide-synagogue.jpeg',
+            en: { title: 'Jewish Life in Heide, Kalmthout', years: '(1920s – 1942)', desc: 'Community history of interwar Heide: daily railway commuting to Antwerp’s diamond district, kosher hotels and pensions (Pension Brunner, Acaciahof, Villa Felicie Helene, Hotel Meyer), and documented Jewish families including Kornreich, Orgel, and Luftig.' },
+            nl: { title: 'Joods Leven in Heide, Kalmthout', years: '(Jaren 1920 – 1942)', desc: 'Gemeenschapsgeschiedenis van Heide tijdens het interbellum: de spoorlijn naar de Antwerpse diamantwijk, koosjere pensions en hotels (Pension Brunner, Acaciahof, Villa Felicie Helene, Hotel Meyer) en gedocumenteerde families waaronder Kornreich, Orgel en Luftig.' },
+            fr: { title: 'Vie juive à Heide, Kalmthout', years: '(Années 1920 – 1942)', desc: 'Histoire communautaire de Heide durant l’entre-deux-guerres : navettes ferroviaires vers Anvers, hôtels et pensions cacher (Pension Brunner, Acaciahof, Villa Felicie Helene, Hôtel Meyer) et familles documentées dont Kornreich, Orgel et Luftig.' },
+            he: { title: 'חיי הקהילה היהודית בהיידה', years: '(שנות ה-20 – 1942)', desc: 'ההיסטוריה הקהילתית של היידה: קו הרכבת לאנטוורפן, מלונות ופנסיונים כשרים (פנסיון ברונר, אקאציהוף, וילה פליסי הלן, מלון מאייר) ומשפחות הקהילה כולל קורנרייך, אורגל ולופטיג.' }
+        },
+        'heide-testimonies': {
+            image: 'images/1938.%20yeshiva%20heide.PNG',
+            en: { title: 'Personal Testimonies & Family Histories – Heide', years: '(Oral & Written Accounts)', desc: 'First-hand human accounts of Jewish Heide and Yeshivat Eitz Chaim, including David Susskind’s video interview, Daisy Lieberman’s childhood recollections, Sonia Fischler’s testimony on Rabbi Shapira, and archival memoir leads.' },
+            nl: { title: 'Persoonlijke Getuigenissen – Heide', years: '(Mondelinge & Schriftelijke Bronnen)', desc: 'Eerstepersoonsgetuigenissen uit Joods Heide en Jesjiva Ets Chajiem, waaronder de video-opname van David Susskind, jeugdherinneringen van Daisy Lieberman, de getuigenis van Sonia Fischler en lopend memoires-onderzoek.' },
+            fr: { title: 'Témoignages et histoires familiales – Heide', years: '(Récits oraux et écrits)', desc: 'Témoignages de première main sur la vie juive à Heide et la Yeshiva Ets Chaim : entretien vidéo de David Susskind, souvenirs de Daisy Lieberman, récit de Sonia Fischler et pistes de recherche archivistique.' },
+            he: { title: 'עדויות אישיות וזיכרונות משפחה – היידה', years: '(עדויות שבעל פה ובכתב)', desc: 'עדויות ממקור ראשון מיהדות היידה וישיבת עץ חיים, בהן עדות הווידאו של דוד זוסקינד, זיכרונות דייזי ליברמן, עדות סוניה פישלר וכיוון המחקר על יהודה יונה רייך.' }
+        },
+        'heide-victims': {
+            image: 'images/dossin-courtyard.jpg',
+            en: { title: 'Heide-Kalmthout Holocaust Victims Database', years: '(1942–1944)', desc: 'Memorial register documenting the 40 Jewish residents of Kalmthout who were deported and murdered in the Holocaust (out of approx. 230 registered wartime residents), along with survivor Lea Orgel, organized by family.' },
+            nl: { title: 'Heide-Kalmthout Holocaust Slachtoffers Databank', years: '(1942–1944)', desc: 'Herdenkingsregister met de 40 Joodse inwoners van Kalmthout die tijdens de Holocaust werden gedeporteerd en vermoord (op ca. 230 ingeschreven inwoners), evenals overlevende Lea Orgel, gerangschikt per familie.' },
+            fr: { title: 'Victimes de la Shoah de Heide-Kalmthout', years: '(1942–1944)', desc: 'Registre mémoriel documentant les 40 résidents juifs de Kalmthout déportés et assassinés durant la Shoah (sur environ 230 résidents enregistrés), ainsi que la survivante Lea Orgel, regroupés par famille.' },
+            he: { title: 'מאגר קורבנות השואה של היידה-קלמטהאוט', years: '(1942–1944)', desc: 'מאגר הנצחה המתעד את 40 התושבים היהודים מקלמטהאוט שגורשו ונרצחו בשואה (מתוך כ-230 תושבים רשומים), לצד הניצולה לאה אורגל, בחלוקה למשפחות.' }
+        },
+        'yeshivat-wilrijk': {
+            image: 'images/yeshive%20wilrijk.jpg',
+            en: { title: 'Yeshivat Wilrijk (Yeshivas Eitz Chaim)', years: '(Relocated 1961 – Present)', desc: 'Lithuanian-style Orthodox yeshiva on Steytelinckstraat in Wilrijk, Antwerp, serving as the direct postwar continuation of the pre-war Yeshivat Eitz Chaim originally founded in Heide in 1929.' },
+            nl: { title: 'Yeshivat Wilrijk (Jesjiva Ets Chajiem)', years: '(Sinds 1961 – Heden)', desc: 'Orthodoxe jesjiva in Litouwse traditie aan de Steytelinckstraat in Wilrijk (Antwerpen), de rechtstreekse naoorlogse voortzetting van de in 1929 in Heide opgerichte Jesjiva Ets Chajiem.' },
+            fr: { title: 'Yeshivat Wilrijk (Yeshiva Ets Chaim)', years: '(Depuis 1961 – Présent)', desc: 'Yeshiva orthodoxe de tradition lituanienne située à Wilrijk (Anvers), continuation directe d’après-guerre de la Yeshiva Ets Chaim fondée à Heide en 1929.' },
+            he: { title: 'ישיבת ווילרייק (ישיבת עץ חיים)', years: '(משנת 1961 – כיום)', desc: 'ישיבה גבוהה בסגנון ליטאי ברובע ווילרייק שבאנטוורפן, המהווה את ההמשך הישיר לאחר השואה של ישיבת עץ חיים שנוסדה בהיידה בשנת 1929.' }
+        },
+        'rabbi-shraga-feivel-shapira': {
+            image: 'images/rabbi-shraga-feivel-shapiro.png',
+            en: { title: 'Rabbi Shraga Feivel Shapira', years: '(1901 – c. 1942)', desc: 'Alumnus of the Kelm Talmud Torah and founding Rosh Yeshiva of Yeshivat Eitz Chaim in Heide (recorded in Belgian files as Faivelis Sapiro). Refused to abandon his students during the Nazi occupation, was betrayed in 1942, and perished in the Holocaust.' },
+            nl: { title: 'Rabbijn Shraga Feivel Shapira', years: '(1901 – ca. 1942)', desc: 'Leerling van de Talmoed Tora van Kelm en eerste Rosj Jesjiva van Jesjiva Ets Chajiem in Heide (in Belgische archieven Faivelis Sapiro). Weigerde zijn studenten te verlaten, werd in 1942 verraden en kwam om in de Holocaust.' },
+            fr: { title: 'Rabbin Shraga Feivel Shapira', years: '(1901 – env. 1942)', desc: 'Ancien élève du Talmud Torah de Kelm et premier Rosh Yeshiva de la Yeshiva Ets Chaim à Heide (Faivelis Sapiro). Il refusa d’abandonner ses élèves sous l’occupation, fut trahi en 1942 et périt dans la Shoah.' },
+            he: { title: 'הרב שרגא פייבל שפירא הי"ד', years: '(1901 – 1942 בקירוב)', desc: 'חניך תלמוד תורה קלם וראש הישיבה המייסד של ישיבת עץ חיים בהיידה. סירב לנטוש את תלמידיו תחת הכיבוש הנאצי, הוסגר ב-1942 ונספה בשואה יחד עם עשרות מתלמידיו.' }
+        },
+        'rav-dovid-moshe-lieberman': {
+            image: 'images/rav-lieberman.jpg',
+            en: { title: 'Rav Dovid Moshe Lieberman', years: '(1925–2022)', desc: 'Former student of Yeshivat Eitz Chaim in Heide (entered at age 10; photographed in the 1938 cohort). Survived the Holocaust and served for decades as Chief Rabbi and Av Beit Din of Antwerp’s Shomrei Hadass community and co-founder of the Rabbinical Centre of Europe.' },
+            nl: { title: 'Rabbijn Dovid Moshe Lieberman', years: '(1925–2022)', desc: 'Oud-student van Jesjiva Ets Chajiem in Heide (opgenomen op 10-jarige leeftijd; afgebeeld op de groepsfoto van 1938). Overleefde de Holocaust en diende decennialang als opperrabbijn en Av Beit Din van Shomrei Hadass in Antwerpen.' },
+            fr: { title: 'Rabbin Dovid Moshe Lieberman', years: '(1925–2022)', desc: 'Ancien élève de la Yeshiva Ets Chaim de Heide (entré à l’âge de 10 ans ; présent sur la photo de 1938). Survivant de la Shoah, il fut pendant des décennies grand rabbin de la communauté Shomrei Hadass d’Anvers.' },
+            he: { title: 'הרב דוד משה ליברמן', years: '(1925–2022)', desc: 'מתלמידי ישיבת עץ חיים בהיידה (נכנס בגיל עשר ומופיע בתצלום 1938). שרד את השואה וכיהן במשך עשורים כרבה הראשי ואב בית הדין של קהילת שומרי הדת באנטוורפן וממייסדי מרכז רבני אירופה.' }
+        },
+        'rabbi-chaim-kreiswirth': {
+            image: 'images/rabbi-chaim-kreiswirth.jpg',
+            en: { title: 'Rabbi Chaim Kreiswirth', years: '(1918–2001)', desc: 'Distinguished Chief Rabbi of Antwerp’s Machsike Hadass community who played a pivotal role in rebuilding postwar Orthodox life and strengthening Yeshivat Eitz Chaim in Wilrijk, appointing Rabbi Yehuda Aryeh Trager as Rosh Yeshiva in 1962.' },
+            nl: { title: 'Rabbijn Chaim Kreiswirth', years: '(1918–2001)', desc: 'Gerenommeerd opperrabbijn van de Antwerpse gemeenschap Machsike Hadass, die een sleutelrol speelde in de naoorlogse versterking van Jesjiva Ets Chajiem in Wilrijk en in 1962 Rabbijn Yehuda Aryeh Trager benoemde.' },
+            fr: { title: 'Rabbin Chaim Kreiswirth', years: '(1918–2001)', desc: 'Éminent grand rabbin de la communauté Machsike Hadass d’Anvers, acteur majeur de la renaissance d’après-guerre de la Yeshiva Ets Chaim à Wilrijk, où il nomma le rabbin Yehuda Aryeh Trager en 1962.' },
+            he: { title: 'הרב חיים קרייזווירט', years: '(1918–2001)', desc: 'גאב"ד קהילת מחזיקי הדת באנטוורפן, אשר מילא תפקיד מרכזי בחיזוק ישיבת עץ חיים בווילרייק לאחר השואה ומינה את הרב יהודה אריה טרגר לראש הישיבה בשנת 1962.' }
+        },
+        'rabbi-yehuda-aryeh-treger': {
+            image: 'images/Rabbi%20Yehuda%20Aryeh%20Treger.jpg',
+            en: { title: 'Rabbi Yehuda Aryeh Trager', years: '(1933–2015)', desc: 'Appointed Rosh Yeshiva of Yeshivas Eitz Chaim in Wilrijk in 1962 by Chief Rabbi Chaim Kreiswirth, leading the postwar continuation of Yeshivat Heide for more than fifty years.' },
+            nl: { title: 'Rabbijn Yehuda Aryeh Trager', years: '(1933–2015)', desc: 'In 1962 door opperrabbijn Chaim Kreiswirth benoemd tot Rosj Jesjiva van Jesjiva Ets Chajiem in Wilrijk, waar hij meer dan vijftig jaar de naoorlogse voortzetting van Jesjiva Heide leidde.' },
+            fr: { title: 'Rabbin Yehuda Aryeh Trager', years: '(1933–2015)', desc: 'Nommé Rosh Yeshiva de la Yeshiva Ets Chaim à Wilrijk en 1962 par le grand rabbin Chaim Kreiswirth, dirigeant pendant plus de cinquante ans la continuation de la Yeshiva de Heide.' },
+            he: { title: 'הרב יהודה אריה טרגר', years: '(1933–2015)', desc: 'מונה בשנת 1962 בידי הגאב"ד הרב חיים קרייזווירט לראש ישיבת עץ חיים בווילרייק, והנהיג את המשך ישיבת היידה במשך למעלה מחמישים שנה.' }
+        },
+        'daisy-lieberman-childhood-antwerp': {
+            image: 'images/Daisy%20-%20Antwerp-Prewar.jpg',
+            en: { title: 'Daisy Lieberman: Memories of Pre-War Antwerp & Heide', years: '(Childhood Recollections)', desc: 'First-hand memories of Jewish life in pre-war Antwerp and summer stays in Heide—including daily railway commuting, kosher food deliveries, Shabbat without an eruv, and Josef Lieberman’s role in building the Heide Synagogue.' },
+            nl: { title: 'Daisy Lieberman: Herinneringen aan Antwerpen & Heide', years: '(Jeugdherinneringen)', desc: 'Eerstepersoonsherinneringen aan het vooroorlogse Joodse leven in Antwerpen en zomers in Heide, met dagelijkse treinreizen, koosjere leveringen, Sjabbat zonder eroev en de bouw van de synagoge.' },
+            fr: { title: 'Daisy Lieberman : Souvenirs d’Anvers et de Heide', years: '(Souvenirs d’enfance)', desc: 'Souvenirs de première main de la vie juive à Anvers avant-guerre et des étés à Heide : navettes ferroviaires, livraisons cacher, Chabbat sans érouv et construction de la synagogue.' },
+            he: { title: 'דייזי ליברמן: זיכרונות מאנטוורפן ומהיידה', years: '(זיכרונות ילדות)', desc: 'זיכרונות ממקור ראשון מהחיים היהודיים באנטוורפן שלפני השואה ומחופשות הקיץ בהיידה: הנסיעה היומית ברכבת, משלוחי מזון כשר, שבת ללא עירוב ובניית בית הכנסת.' }
+        },
+        'student-lieberman-dovid-moshe': {
+            image: 'images/rav-lieberman.jpg',
+            en: { title: 'Dovid Moshe Lieberman (Student Profile)', years: '(1925–2022 · Survived)', desc: 'Born in Cologne and raised in Antwerp; entered Yeshivat Eitz Chaim in Heide at age 10 under Rabbi Shraga Feivel Shapira and appears in the 1938 group photograph. Later Chief Rabbi of Shomrei Hadass in Antwerp.' },
+            nl: { title: 'Dovid Moshe Lieberman (Studentenprofiel)', years: '(1925–2022 · Overleefd)', desc: 'Geboren in Keulen, opgegroeid in Antwerpen; studeerde vanaf zijn 10e aan Jesjiva Ets Chajiem in Heide en staat op de foto van 1938. Later opperrabbijn van Shomrei Hadass in Antwerpen.' },
+            fr: { title: 'Dovid Moshe Lieberman (Profil d’élève)', years: '(1925–2022 · A survécu)', desc: 'Né à Cologne et élevé à Anvers ; entré à la Yeshiva Ets Chaim de Heide à l’âge de 10 ans et identifié sur la photo de 1938. Devenu grand rabbin de Shomrei Hadass à Anvers.' },
+            he: { title: 'דוד משה ליברמן (פרופיל תלמיד)', years: '(1925–2022 · שרד)', desc: 'יליד קלן שגדל באנטוורפן; החל ללמוד בישיבת עץ חיים בהיידה בגיל עשר ומופיע בתצלום 1938. לימים רבה הראשי של קהילת שומרי הדת באנטוורפן.' }
+        },
+        'student-susskind-david': {
+            image: 'images/1938.%20yeshiva%20heide.PNG',
+            en: { title: 'David Susskind (Student Profile)', years: '(1925–2011 · Escaped to Switzerland)', desc: 'Antwerp-born former student of Yeshivat Eitz Chaim in Heide who escaped to Switzerland during the Holocaust. Later founded the CCLJ in Brussels and recorded an important video testimony on pre-war life at Yeshivat Heide.' },
+            nl: { title: 'David Susskind (Studentenprofiel)', years: '(1925–2011 · Gevlucht naar Zwitserland)', desc: 'In Antwerpen geboren oud-student van Jesjiva Ets Chajiem in Heide, die tijdens de Holocaust naar Zwitserland vluchtte. Oprichter van het CCLJ in Brussel en auteur van een videogetuigenis over de jesjiva.' },
+            fr: { title: 'David Susskind (Profil d’élève)', years: '(1925–2011 · Échappé en Suisse)', desc: 'Ancien élève anversois de la Yeshiva Ets Chaim de Heide, réfugié en Suisse pendant la Shoah. Fondateur du CCLJ à Bruxelles, auteur d’un précieux témoignage vidéo sur la yeshiva.' },
+            he: { title: 'דוד זוסקינד (פרופיל תלמיד)', years: '(1925–2011 · נמלט לשווייץ)', desc: 'יליד אנטוורפן שלמד בישיבת עץ חיים בהיידה ונמלט לשווייץ בשואה. לימים ממנהיגי יהדות בלגיה ומייסד ה-CCLJ בבריסל, שהותיר עדות מצולמת על הישיבה.' }
+        },
+        'student-reich-judah-jonah': {
+            image: 'images/1938.%20yeshiva%20heide.PNG',
+            en: { title: 'Judah Jonah Reich (Student Profile)', years: '(1920–2007 · Escaped Belgium)', desc: 'Born in Manchester, England; identified seated far right ("J. Reich") in the 1938 Yeshivat Eitz Chaim photograph. Escaped Belgium during WWII; his story is documented in a memoir by his daughter, Rivka Hershowitz (Ginzach Kiddush Hashem).' },
+            nl: { title: 'Judah Jonah Reich (Studentenprofiel)', years: '(1920–2007 · Ontsnapt uit België)', desc: 'Geboren in Manchester; geïdentificeerd uiterst rechts op de voorste rij ("J. Reich") op de jesjivafoto van 1938. Ontsnapte tijdens WO II uit België; beschreven in een memoires van zijn dochter Rivka Hershowitz.' },
+            fr: { title: 'Judah Jonah Reich (Profil d’élève)', years: '(1920–2007 · Échappé de Belgique)', desc: 'Né à Manchester ; identifié au premier rang à droite (« J. Reich ») sur la photo de 1938. Échappé de Belgique durant la guerre ; son parcours est documenté par sa fille Rivka Hershowitz.' },
+            he: { title: 'יהודה יונה רייך (פרופיל תלמיד)', years: '(1920–2007 · נמלט מבלגיה)', desc: 'נולד במנצ׳סטר; מזוהה בקצה הימני של השורה הראשונה ("J. Reich") בתצלום 1938 של ישיבת היידה. נמלט מבלגיה במלחמה וקורותיו תועדו בזיכרונות בתו רבקה הרשוביץ (גנזך קידוש השם).' }
+        },
+        'testimonies': {
             image: '',
-            en: { title: 'Heide', years: '', desc: '' },
-            nl: { title: 'Heide', years: '', desc: '' },
-            fr: { title: 'Heide', years: '', desc: '' },
-            he: { title: 'הייד', years: '', desc: '' }
+            en: { title: 'Antwerp Holocaust Testimonies', years: '(Oral & Written Archive)', desc: 'Collection of personal stories, video and audio interviews, and written accounts from Holocaust survivors, witnesses, and families from Antwerp and surrounding communities.' },
+            nl: { title: 'Holocaust Getuigenissen Antwerpen', years: '(Mondeling & Schriftelijk Archief)', desc: 'Verzameling persoonlijke verhalen, video- en audio-interviews en geschreven getuigenissen van Holocaustoverlevenden en gezinnen uit Antwerpen en omgeving.' },
+            fr: { title: 'Témoignages de la Shoah à Anvers', years: '(Archives orales et écrites)', desc: 'Collection de récits personnels, d’entretiens vidéo et audio et de témoignages écrits de survivants et de familles juives d’Anvers.' },
+            he: { title: 'עדויות מהשואה באנטוורפן', years: '(ארכיון שבעל פה ובכתב)', desc: 'אוסף סיפורים אישיים, ראיונות וידאו ואודיו ועדויות כתובות של ניצולי שואה, עדים ובני משפחות מאנטוורפן והסביבה.' }
+        },
+        'history': {
+            image: 'images/background-archives.jpg',
+            en: { title: 'Full History of Jewish Antwerp', years: '(Medieval – Modern Era)', desc: 'Chronological history of Jewish life in Antwerp and the surrounding region across seven centuries, from medieval Brabant through the interwar golden age, the Holocaust, and postwar rebuilding.' },
+            nl: { title: 'Volledige Geschiedenis van Joods Antwerpen', years: '(Middeleeuwen – Heden)', desc: 'Chronologische geschiedenis van het Joodse leven in Antwerpen en omgeving over zeven eeuwen, van middeleeuws Brabant tot het interbellum, de Holocaust en de naoorlogse heropbouw.' },
+            fr: { title: 'Histoire complète de l’Anvers juif', years: '(Moyen Âge – Époque moderne)', desc: 'Histoire chronologique de la vie juive à Anvers et sa région sur sept siècles, du Brabant médiéval à l’entre-deux-guerres, la Shoah et la reconstruction d’après-guerre.' },
+            he: { title: 'ההיסטוריה המלאה של יהדות אנטוורפן', years: '(ימי הביניים – העת החדשה)', desc: 'היסטוריה כרונולוגית של החיים היהודיים באנטוורפן והסביבה לאורך שבע מאות שנים, מימי הביניים ועד תקופת בין המלחמות, השואה והשיקום שלאחר המלחמה.' }
+        },
+        'contribute': {
+            image: '',
+            en: { title: 'Contribute & Contact the Archive', years: '', desc: 'Submit historical photographs, family documents, student records, corrections, or personal testimonies to help expand and verify the Jewish Antwerp Historical Archive.' },
+            nl: { title: 'Bijdragen & Contact', years: '', desc: 'Bezorg historische foto’s, familiedocumenten, studentengegevens, correcties of persoonlijke getuigenissen om het Joods Historisch Archief Antwerpen verder aan te vullen.' },
+            fr: { title: 'Contribuer et contacter l’archive', years: '', desc: 'Partagez des photographies historiques, documents familiaux, dossiers d’élèves, corrections ou témoignages pour enrichir les Archives historiques juives d’Anvers.' },
+            he: { title: 'לתרום וליצור קשר עם הארכיון', years: '', desc: 'שתפו תצלומים היסטוריים, מסמכים משפחתיים, מידע על תלמידים, תיקונים או עדויות אישיות כדי לסייע בהרחבת הארכיון ההיסטורי.' }
         },
         'rav-markus-mordechai-rottenberg': {
             image: '',
@@ -733,7 +870,9 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     // Scan the page for all internal article links and convert them to tooltip triggers dynamically
-    const articleLinks = document.querySelectorAll('.wiki-main-content a, .wiki-content a');
+    const articleLinks = document.querySelectorAll(
+        '.wiki-main-content a, .wiki-content a, .catalogue-index a, .heide-sidebar a, .archival-note a, .testimony-record-card a, .bibliography-section a'
+    );
     articleLinks.forEach(link => {
         if (link.classList.contains('historical-tooltip-trigger')) {
             return;
@@ -742,8 +881,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const href = link.getAttribute('href');
         if (!href) return;
 
-        // Only allow links inside paragraphs (p) or list items (li)
-        if (!link.closest('p') && !link.closest('li')) {
+        // Allow links inside editorial text containers, headings, sidebars, and catalogue entries
+        if (!link.closest('p') && !link.closest('li') && !link.closest('h3') &&
+            !link.closest('.catalogue-entry') && !link.closest('.heide-sidebar') &&
+            !link.closest('.testimony-record-header')) {
             return;
         }
 
@@ -754,8 +895,9 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
-        // Skip breadcrumbs
-        if (link.closest('.breadcrumb-nav') || link.classList.contains('breadcrumb-link')) {
+        // Skip breadcrumbs and subnav
+        if (link.closest('.breadcrumb-nav') || link.classList.contains('breadcrumb-link') ||
+            link.closest('.heide-subnav')) {
             return;
         }
 
@@ -765,15 +907,20 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
-        // Match static tooltipData by page filename slug when available so previews work offline and include curated images
+        // Match static tooltipData by hash key (e.g. #student-...) or page filename slug so previews work offline and include curated images
+        const hashPart = href.includes('#') ? href.split('#')[1].split('?')[0] : '';
         const cleanHref = href.split('#')[0].split('?')[0];
         const filename = cleanHref.split('/').pop() || '';
         const slug = filename.replace(/\.html$/i, '');
+        const hashEntry = hashPart && tooltipData[hashPart];
+        const hasHashDesc = hashEntry && ((hashEntry.en && hashEntry.en.desc) || (hashEntry.nl && hashEntry.nl.desc) || (hashEntry.fr && hashEntry.fr.desc) || (hashEntry.he && hashEntry.he.desc));
         const staticEntry = tooltipData[slug];
         const hasStaticDesc = staticEntry && ((staticEntry.en && staticEntry.en.desc) || (staticEntry.nl && staticEntry.nl.desc) || (staticEntry.fr && staticEntry.fr.desc) || (staticEntry.he && staticEntry.he.desc));
 
         link.classList.add('historical-tooltip-trigger');
-        if (hasStaticDesc) {
+        if (hasHashDesc) {
+            link.setAttribute('data-person', hashPart);
+        } else if (hasStaticDesc) {
             link.setAttribute('data-person', slug);
         } else {
             link.setAttribute('data-dynamic-preview', 'true');
@@ -837,7 +984,25 @@ document.addEventListener('DOMContentLoaded', () => {
             return truncated + '...';
         };
 
+        const fitTooltipWidthToImageHeight = () => {
+            if (window.innerWidth < 1024 || tooltip.classList.contains('no-image')) {
+                tooltip.style.width = '';
+                return;
+            }
+            const targetHeight = 200;
+            const minWidth = 450;
+            const maxWidth = Math.min(760, window.innerWidth - 32);
+            let width = minWidth;
+            tooltip.style.width = `${width}px`;
+
+            while (tooltip.offsetHeight > targetHeight + 4 && width < maxWidth) {
+                width = Math.min(maxWidth, width + 36);
+                tooltip.style.width = `${width}px`;
+            }
+        };
+
         const positionTooltip = (trigger) => {
+            fitTooltipWidthToImageHeight();
             const rect = trigger.getBoundingClientRect();
             const tooltipWidth = tooltip.offsetWidth;
             const tooltipHeight = tooltip.offsetHeight;
@@ -970,14 +1135,14 @@ document.addEventListener('DOMContentLoaded', () => {
                     const parser = new DOMParser();
                     const doc = parser.parseFromString(html, 'text/html');
 
-                    const h1 = doc.querySelector('.wiki-header h1, .wiki-main-content h1, h1');
+                    const h1 = doc.querySelector('.editorial-masthead h1, .wiki-header h1, .wiki-main-content h1, h1');
                     const title = h1 ? h1.textContent.trim() : '';
 
-                    const p = doc.querySelector('.intro-text, .wiki-content p, .wiki-main-content p, p');
+                    const p = doc.querySelector('.editorial-standfirst, .intro-text, .wiki-content p, .wiki-main-content p, p');
                     let desc = p ? p.textContent.trim() : '';
                     desc = getSummaryText(desc);
 
-                    const img = doc.querySelector('.profile-image-container img, .wiki-main-content img, .wiki-image-container img, article img');
+                    const img = doc.querySelector('.editorial-plate-single img, .editorial-plate-figure img, .profile-image-container img, .wiki-main-content img, .wiki-image-container img, article img');
                     let image = '';
                     if (img) {
                         const src = img.getAttribute('src');

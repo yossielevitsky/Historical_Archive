@@ -186,9 +186,11 @@ h3 {
 .search-results {
     position: absolute;
     top: 100%;
-    left: 0;
-    width: 300px;
-    /* Wider than input for better readability */
+    right: 0;
+    left: auto;
+    width: 320px;
+    max-width: calc(100vw - 2rem);
+    /* Wider than input for better readability, anchored inward */
     max-height: 400px;
     overflow-y: auto;
     background-color: var(--color-slate);
@@ -199,6 +201,11 @@ h3 {
     z-index: 2000;
     display: none;
     /* Hidden by default */
+}
+
+[dir="rtl"] .search-results {
+    left: 0;
+    right: auto;
 }
 
 .search-results.active {
@@ -1554,15 +1561,31 @@ h3 {
         margin-bottom: 1rem;
     }
 
+    .search-wrapper input {
+        font-size: 16px;
+        min-height: 42px;
+    }
+
     /* Ensure search results overlap content in drawer */
     .main-nav .search-results {
         position: absolute;
         /* Overlap content */
         top: 100%;
         left: 0;
+        right: 0;
         width: 100%;
-        max-height: 200px;
+        max-height: 55vh;
         z-index: 1002;
+    }
+
+    .main-nav .search-results .search-item {
+        padding: 12px 16px !important;
+        text-align: start;
+    }
+
+    .main-nav .search-item-title {
+        white-space: normal;
+        line-height: 1.35;
     }
 
     .main-nav a {
@@ -3467,6 +3490,7 @@ h3 {
     transform: translateY(10px);
     display: flex;
     flex-direction: row;
+    align-items: stretch;
     overflow: hidden;
     pointer-events: none;
 }
@@ -3490,10 +3514,11 @@ h3 {
 /* Text Panel styling */
 .historical-tooltip-text {
     flex: 1;
-    padding: 20px;
+    min-width: 0;
+    padding: 18px 20px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
+    justify-content: center;
     position: relative;
 }
 
@@ -3531,11 +3556,14 @@ h3 {
 
 /* Image Panel styling */
 .historical-tooltip-image-container {
-    width: 170px;
-    height: 200px;
+    width: 175px;
+    min-height: 200px;
+    height: auto;
+    align-self: stretch;
     flex-shrink: 0;
     border-left: 1px solid rgba(197, 160, 89, 0.3); /* Subtle divider */
     overflow: hidden;
+    display: flex;
 }
 
 [dir="rtl"] .historical-tooltip-image-container {
@@ -3546,8 +3574,10 @@ h3 {
 .historical-tooltip-image {
     width: 100%;
     height: 100%;
+    min-height: 200px;
     object-fit: cover;
     object-position: center top;
+    display: block;
 }
 
 .historical-tooltip-image-container.tooltip-image-contain {
@@ -3559,6 +3589,7 @@ h3 {
 }
 
 .historical-tooltip-image-container.tooltip-image-contain .historical-tooltip-image {
+    min-height: 0;
     object-fit: contain;
     object-position: center;
 }

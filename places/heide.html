@@ -5,17 +5,35 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Heide, Kalmthout - Jewish Antwerp Historical Archive</title>
+    <title>Heide, Kalmthout — Jewish History Archive | Jewish Antwerp Historical Archive</title>
+    <meta name="description" content="Comprehensive historical archive of Jewish life in Heide, Kalmthout, Belgium: the interwar community, Yeshivat Eitz Chaim, the Heide Synagogue, Jewish families, Holocaust persecution, interactive map, and photographic archive." />
+    <link rel="canonical" href="https://jewishantwerparchive.org/places/heide.html" />
+    <!-- Open Graph / Social Link Previews -->
+    <meta property="og:site_name" content="The Jewish Antwerp Historical Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:title" content="Heide, Kalmthout — Jewish History Archive | Jewish Antwerp Historical Archive" />
+    <meta property="og:description" content="Comprehensive historical archive of Jewish life in Heide, Kalmthout, Belgium: the interwar community, Yeshivat Eitz Chaim, the Heide Synagogue, Jewish families, Holocaust persecution, interactive map, and photographic archive." />
+    <meta property="og:url" content="https://jewishantwerparchive.org/places/heide.html" />
+    <meta property="og:image" content="https://jewishantwerparchive.org/images/old-heide-synagogue.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Heide, Kalmthout — Jewish History Archive | Jewish Antwerp Historical Archive" />
+    <meta name="twitter:description" content="Comprehensive historical archive of Jewish life in Heide, Kalmthout, Belgium: the interwar community, Yeshivat Eitz Chaim, the Heide Synagogue, Jewish families, Holocaust persecution, interactive map, and photographic archive." />
+    <meta name="twitter:image" content="https://jewishantwerparchive.org/images/old-heide-synagogue.jpeg" />
+    <!-- /Open Graph -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/accordion.css">
+    <link rel="stylesheet" href="../css/heide-archive.css">
     <script src="../js/nav.js" defer></script>
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+    <script src="../js/heide-map.js" defer></script>
+    <script src="../js/heide-gallery.js" defer></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
@@ -33,7 +51,7 @@
                 <nav class="main-nav">
                     <ul>
                         <li><a href="../index.html">Home</a></li>
-                        <li><a href="../history.html">Full History</a></li>
+                        <li><a href="../history.html" class="active">Full History</a></li>
                         <li><a href="../holocaust/holocaust.html">The Holocaust</a></li>
                         <li><a href="../articles.html">Articles</a></li>
                         <li><a href="../rabbis.html">Rabbis</a></li>
@@ -45,82 +63,383 @@
         </header>
 
         <main id="main-content">
-            <div class="container" style="padding: 2rem 1rem;">
-                <!-- Breadcrumb Navigation -->
-                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-                    <ol class="breadcrumb-list">
-                        <li class="breadcrumb-item"><a href="../index.html" class="breadcrumb-link">Home</a></li>
-                        <li class="breadcrumb-item"><a href="../history.html" class="breadcrumb-link">History</a></li>
-                        <li class="breadcrumb-item active" aria-current="page">Heide, Kalmthout</li>
-                    </ol>
-                </nav>
+            <!-- Heide Collection Section Bar -->
+            <nav class="heide-subnav" aria-label="Heide Historical Collection Navigation">
+                <div class="container heide-subnav-inner">
+                    <span class="heide-subnav-label">Heide Archive</span>
+                    <a href="heide.html" class="active">Overview</a>
+                    <a href="yeshivat-heide.html">Yeshivat Eitz Chaim</a>
+                    <a href="heide-students.html">Students Database</a>
+                    <a href="synagogue-heide.html">The Synagogue</a>
+                    <a href="jewish-life-in-heide.html">Jewish Life &amp; Families</a>
+                    <a href="heide-testimonies.html">Testimonies</a>
+                    <a href="heide-victims.html">Holocaust Victims</a>
+                </div>
+            </nav>
 
-                <div class="wiki-main-content">
-                    <h1 class="section-title" style="text-align: center; margin-bottom: 0.5rem;">Heide, Kalmthout</h1>
-                    <p class="hebrew-text" style="font-size: 1.5rem; color: var(--color-text-muted); text-align: center; margin-bottom: 2rem;">היידה, קלמטהאוט</p>
-                    
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
-                        <div style="text-align: center;">
-                            <img src="../images/old-heide-synagogue.jpeg"
-                                 alt="Heide Synagogue"
-                                 class="lightbox-trigger"
-                                 data-caption="Historical depiction of the Heide Synagogue in Kalmthout."
-                                 style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; border: 1px solid #444;">
-                            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.5rem;">Historical depiction of the Heide Synagogue in Kalmthout.</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <img src="../images/1938. yeshiva heide.PNG"
-                                 alt="Yeshivat Heide"
-                                 class="lightbox-trigger"
-                                 data-caption="yeshivat heide 1938"
-                                 style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; border: 1px solid #444;">
-                            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.5rem;">Yeshivat Heide 1938.</p>
-                        </div>
+            <div class="container" style="padding-bottom: 4.5rem;">
+                <!-- Editorial Masthead -->
+                <header class="editorial-masthead">
+                    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1rem;">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item"><a href="../index.html" class="breadcrumb-link">Home</a></li>
+                            <li class="breadcrumb-item"><a href="../history.html" class="breadcrumb-link">History</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Heide, Kalmthout</li>
+                        </ol>
+                    </nav>
+                    <span class="editorial-kicker">Regional Archival Collection &middot; Province of Antwerp</span>
+                    <h1>Heide, Kalmthout</h1>
+                    <p class="editorial-hebrew-title">היידה, קלמטהאוט</p>
+                    <p class="editorial-standfirst">
+                        Twenty kilometres north of Antwerp, amid the pine forests of the Kalmthoutse Heide, a remarkable Jewish resort and residential community flourished during the interwar decades. Home to Belgium’s only surviving rural synagogue and its first higher Talmudic academy—<em>Yeshivat Eitz Chaim</em>—Heide’s Jewish life was shattered by the Holocaust and is documented here through historical research, registers, testimonies, and cartography.
+                    </p>
+                </header>
+
+                <!-- Primary Exhibition Diptych: Genuine Historical Photographs -->
+                <section class="editorial-plate-diptych" aria-label="Principal historical photographs of Jewish Heide">
+                    <figure class="editorial-plate-figure">
+                        <img src="../images/old-heide-synagogue.jpeg"
+                             alt="Historical photograph of the Heide Synagogue among pine trees"
+                             class="lightbox-trigger"
+                             data-caption="The Heide Synagogue at Leopoldstraat 58, Kalmthout, constructed in 1927–1928 and inaugurated in 1929.">
+                        <figcaption class="editorial-plate-caption">
+                            <strong>Plate I.</strong> The Heide Synagogue at Leopoldstraat 58, framed by the village’s pine trees during the interwar period (built 1927–1928, inaugurated 1929).
+                        </figcaption>
+                    </figure>
+                    <figure class="editorial-plate-figure">
+                        <img src="../images/1938. yeshiva heide.PNG"
+                             alt="1938 group photograph of students at Yeshivat Eitz Chaim in Heide-Kalmthout"
+                             class="lightbox-trigger"
+                             data-caption="Students of Yeshivat Eitz Chaim in Heide-Kalmthout, 1938, holding the Hebrew signboard 'ישיבת עץ חיים'.">
+                        <figcaption class="editorial-plate-caption">
+                            <strong>Plate II.</strong> Students of <em>Yeshivat Eitz Chaim</em> in Heide-Kalmthout, 1938. Printed archival caption identifies seventeen students in the front two rows.
+                        </figcaption>
+                    </figure>
+                </section>
+
+                <!-- Understated Archival Ledger Strip -->
+                <div class="archive-ledger-strip" aria-label="Key historical figures">
+                    <div class="archive-ledger-item">
+                        <div class="archive-ledger-value">c. 700+</div>
+                        <div class="archive-ledger-label">Registered Jewish residents in Kalmthout (1930–1942)</div>
                     </div>
-
-                    <div style="color: var(--color-text-main); font-size: 1.05rem; line-height: 1.7; max-width: 800px; margin: 0 auto; text-align: justify;">
-                        <p style="margin-bottom: 1.5rem;">
-                            <strong>Introduction:</strong> Heide, a picturesque district in the municipality of Kalmthout situated approximately 20 kilometers north of Antwerp, holds a unique and significant place in the history of the Antwerp Jewish community. Starting in the 1920s, it developed from a rural heath area into a thriving summer resort and a permanent residential hub for hundreds of Jewish families, many of whom were active in Antwerp's diamond industry.
-                        </p>
-                        
-                        <h2 style="color: var(--color-gold); margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif;">History & Origins</h2>
-                        <p style="margin-bottom: 1.5rem;">
-                            From the late 19th century, Jewish families from Antwerp were drawn to Heide by its clean pine-scented air, beautiful woodlands, and convenient railway link to the city. By the 1930s, the district had grown into a vibrant seasonal community. Between 1930 and 1942, there were at least 700 registered Jewish residents in Kalmthout, alongside thousands of holidaymakers who frequented the local kosher hotels, villas, and boarding houses during the summer months and holidays.
-                        </p>
-
-                        <h2 style="color: var(--color-gold); margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif;">Community Significance</h2>
-                        <p style="margin-bottom: 1rem;">
-                            The rapid growth of the community led to the establishment of key religious and educational institutions that made Heide a focal point of Belgian Jewish life:
-                        </p>
-                        <ul style="margin-bottom: 1.5rem; padding-left: 1.5rem; list-style-type: disc;">
-                            <li style="margin-bottom: 0.5rem;"><strong>The Synagogue:</strong> Located at Leopoldstraat 58, the <a href="heide-synagogue.html">Heide Synagogue</a> was inaugurated in 1929. Built largely through the efforts of local community leader Mendel Kornreich, it holds the distinction of being the only synagogue in Belgium constructed outside a major metropolitan area.</li>
-                            <li style="margin-bottom: 0.5rem;"><strong>The <a href="yeshivat-heide.html">Yeshiva</a>:</strong> In 1929, the community founded the first Yeshiva (Torah academy) in Belgium. As student numbers grew, plans were made for a large, permanent yeshiva campus. While a building permit was issued in 1936 and the foundation stone laid in 1938, the outbreak of World War II halted construction. The institution was eventually re-established in Wilrijk in 1961.</li>
-                        </ul>
-
-                        <h2 style="color: var(--color-gold); margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif;">World War II & Preservation</h2>
-                        <p style="margin-bottom: 1.5rem;">
-                            The vibrant Jewish presence in Heide was tragically cut short by the German invasion and the Holocaust. Many residents fled Belgium ahead of the Nazi occupation, but those who remained faced severe persecution. Out of approximately 230 Jewish residents registered ("ingeschreven") in Kalmthout at the outbreak of the war, 40 were murdered in the Holocaust.
-                        </p>
-                        <div style="margin-bottom: 2rem; text-align: center;">
-                            <a href="heide-victims.html" class="btn btn-filled">View Heide Victims Database</a>
-                        </div>
-                        <p style="margin-bottom: 1.5rem;">
-                            Following the war, the community did not regain its former size, and the synagogue fell into decades of neglect. In recent years, a dedicated non-profit organization, <em>VZW Synagoge Heide</em>, has restored and preserved the synagogue building as a historic monument and cultural center, ensuring that the legacy of Heide's Jewish community remains remembered.
-                        </p>
-
-                        <div style="margin-top: 2.5rem; border-top: 1px solid #333; padding-top: 1.5rem; font-size: 0.95rem; color: var(--color-text-muted);">
-                            <p style="margin-bottom: 0.5rem;"><strong>Established / Built:</strong> 1920s (Active community)</p>
-                            <p style="margin-bottom: 0.5rem;"><strong>Type:</strong> Jewish District / Summer Resort</p>
-                            <p style="margin-bottom: 0.5rem;"><strong>Location / Address:</strong> Heide, Kalmthout, Belgium</p>
-                            <p style="margin-bottom: 0.5rem;"><strong>Current Status:</strong> Historical District (Synagogue preserved)</p>
-                            <p><strong>Historical Period:</strong> Interwar Period & WWII</p>
-                        </div>
-
-                        <div style="text-align: center; margin-top: 3rem;">
-                            <a href="../history.html" class="btn">← Go Back to History</a>
-                        </div>
+                    <div class="archive-ledger-item">
+                        <div class="archive-ledger-value">1927–1929</div>
+                        <div class="archive-ledger-label">Heide Synagogue constructed &amp; inaugurated</div>
+                    </div>
+                    <div class="archive-ledger-item">
+                        <div class="archive-ledger-value">August 1929</div>
+                        <div class="archive-ledger-label">Yeshivat Eitz Chaim established in Heide</div>
+                    </div>
+                    <div class="archive-ledger-item">
+                        <div class="archive-ledger-value">40 of ~230</div>
+                        <div class="archive-ledger-label">Registered wartime residents murdered in the Holocaust</div>
                     </div>
                 </div>
+
+                <!-- Main Historical Narrative + Restrained Editorial Sidebar -->
+                <div class="wiki-container" style="padding-top: 0.5rem;">
+                    <article class="wiki-main">
+                        <section class="wiki-content heide-editorial-body">
+                            <h2 id="historical-overview">Historical Overview: Antwerp’s Pine-Wooded Retreat</h2>
+                            <p>
+                                <strong>Heide</strong> is a forested district within the municipality of <strong>Kalmthout</strong>, located roughly 20 kilometres north of Antwerp along the historic Antwerp–Roosendaal railway line and bordering the heathlands of the <em>Kalmthoutse Heide</em>. During the late nineteenth century and especially after the First World War, Heide evolved from a sparsely populated rural heath into one of the most distinctive Jewish communities in Western Europe outside a major metropolitan centre.
+                            </p>
+                            <p>
+                                Jewish families from Antwerp—many of them diamond merchants, cutters, and artisans, including immigrants from Poland, Galicia, the Netherlands, and Central Europe—were drawn to Heide by its clean, pine-scented air, quiet woodlands, and direct rail link to Antwerp Central Station. Fathers could commute into the city’s diamond district each morning while their wives and children spent long summer months in rented cottages, private villas, and kosher boarding houses. Alongside these thousands of seasonal visitors, a substantial year-round population took root: between 1930 and 1942, municipal records document at least <strong>700 registered Jewish residents</strong> in Kalmthout.
+                            </p>
+
+                            <h2 id="institutions-and-community">Religious Institutions, Businesses, and Community Life</h2>
+                            <p>
+                                What began as informal summer gatherings and private prayer services—initially held in private homes such as the residence of Shaul Wachstock on Thillostraat—quickly matured into an organised Jewish infrastructure:
+                            </p>
+                            <ul>
+                                <li><strong><a href="synagogue-heide.html">The Heide Synagogue (Leopoldstraat 58)</a>:</strong> Approved by municipal permit in November 1927, constructed in 1927–1928 by local architect Jan Frans Beirens, and solemnly inaugurated in 1929. Spearheaded and chiefly financed by diamond merchant <strong>Mendel Kornreich</strong> together with eight co-founders (including Josef Lieberman and Avigdor Weinman), it remains the only surviving rural synagogue in Belgium built outside a major city.</li>
+                                <li><strong><a href="yeshivat-heide.html">Yeshivat Eitz Chaim (Yeshivat Heide)</a>:</strong> Established in August 1929 as the first higher Talmudic academy in Belgium. Drawing students from Belgium, the Netherlands, Germany, Poland, England, and beyond—reaching approximately 120 to 140 students by 1938—the yeshiva operated sequentially from Shaul Wachstock’s house, <em>Hotel Meyer</em>, <em>Hotel de la Station</em>, and boarding quarters at <em>Le Nid d’Aiglons</em>, while planning a permanent campus between Leopoldstraat and the railway whose construction was halted by the German invasion of May 1940.</li>
+                                <li><strong><a href="jewish-life-in-heide.html">Kosher Hotels, Pensions, and Villas</a>:</strong> A thriving hospitality sector served Orthodox holidaymakers and permanent residents alike, including <em>Pension Brunner</em>, <em>Acaciahof</em>, <em>Villa Felicie Helene</em>, <em>Hotel Meyer</em>, <em>Hotel de la Station</em>, <em>Rosenberghof</em>, and <em>Hotel De Zwaan</em>, complemented by regular kosher food deliveries from Antwerp.</li>
+                            </ul>
+
+                            <h2 id="holocaust-and-aftermath">Destruction During the Holocaust and Postwar Fate</h2>
+                            <p>
+                                The German invasion of Belgium on 10 May 1940 shattered Heide’s Jewish community. Many families and yeshiva students fled westward toward France, Britain, or Switzerland, or moved into Antwerp during the early occupation. Those who remained faced escalating antisemitic decrees, forced registration, and arrests beginning in 1942. Out of approximately <strong>230 Jewish residents registered</strong> (<em>ingeschreven</em>) in Kalmthout at the outbreak of the war, <strong>40 were deported and murdered in the Holocaust</strong>—including synagogue founder Mendel Kornreich (age 74), members of the Orgel, Akst, Schiff, Wolfsberg, Mangel, Luftig, Delmonte, Bryl, and Frankental families. The yeshiva’s Rosh Yeshiva, Rabbi Shraga Feivel Shapira, and dozens of students were likewise trapped and murdered.
+                            </p>
+                            <p>
+                                Following liberation, the Jewish community of Heide never regained its pre-war numbers. <em>Yeshivat Eitz Chaim</em> was revived temporarily in nearby Kapellen in 1946 before establishing its permanent campus in <strong>Wilrijk (Antwerp) in 1961</strong>, where it continues to this day. The Heide Synagogue, spared from wartime destruction, saw shrinking attendance after postwar emigration and stood empty after its last caretaker passed away in December 1998. Rediscovered during Open Monument Day in 2002, protected as a Flemish historic monument on <strong>30 May 2007</strong>, and championed by <strong>VZW Synagoge Heide</strong> (founded in 2005), the building is now preserved and undergoing heritage restoration as a memorial and cultural landmark.
+                            </p>
+                        </section>
+                    </article>
+
+                    <!-- Restrained Editorial Sidebar -->
+                    <aside class="wiki-sidebar heide-sidebar">
+                        <figure style="margin: 0 0 1.25rem;">
+                            <img src="../images/synagoge_heide_kalmthout.jpeg" alt="Protected facade of Heide Synagogue" class="lightbox-trigger"
+                                 data-caption="The Heide Synagogue at Leopoldstraat 58, Kalmthout (© Marleen Van Landeghem)."
+                                 style="width: 100%; height: auto; border: 1px solid rgba(255,255,255,0.14);">
+                            <figcaption style="font-size: 0.78rem; color: var(--color-text-muted); margin-top: 0.45rem; line-height: 1.45;">Leopoldstraat 58, Heide (© Marleen Van Landeghem)</figcaption>
+                        </figure>
+
+                        <h3 class="sidebar-title">Archival Profile</h3>
+
+                        <div class="data-point">
+                            <span class="data-label">Location</span>
+                            <span class="data-value">Heide, Municipality of Kalmthout, Antwerp Province, Belgium</span>
+                        </div>
+                        <div class="data-point">
+                            <span class="data-label">Distance from Antwerp</span>
+                            <span class="data-value">Approx. 20 km north (Antwerp–Roosendaal rail line)</span>
+                        </div>
+                        <div class="data-point">
+                            <span class="data-label">Active Peak Period</span>
+                            <span class="data-value">1920s – May 1940</span>
+                        </div>
+                        <div class="data-point">
+                            <span class="data-label">Key Institutions</span>
+                            <span class="data-value">
+                                <a href="synagogue-heide.html">Heide Synagogue (1927–29)</a><br>
+                                <a href="yeshivat-heide.html">Yeshivat Eitz Chaim (1929)</a>
+                            </span>
+                        </div>
+                        <div class="data-point">
+                            <span class="data-label">Memorial Registers</span>
+                            <span class="data-value">
+                                <a href="heide-students.html">Yeshiva Students Register</a><br>
+                                <a href="heide-victims.html">Kalmthout Victims Database</a>
+                            </span>
+                        </div>
+                        <div class="data-point">
+                            <span class="data-label">Current Status</span>
+                            <span class="data-value">Historic district; synagogue protected monument (2007) under VZW Synagoge Heide</span>
+                        </div>
+                    </aside>
+                </div>
+
+                <!-- Exhibition Catalogue Directory (Text-based Editorial Index) -->
+                <section class="editorial-section" id="collection-chapters">
+                    <span class="editorial-kicker">Collection Contents</span>
+                    <h2 class="editorial-section-heading" style="margin-top: 0; border-bottom: none; padding-bottom: 0;">Chapters &amp; Archival Registers</h2>
+                    <p class="editorial-section-intro">
+                        The history of Jewish Heide is organized into six interconnected monographs, databases, and primary-source repositories.
+                    </p>
+
+                    <div class="catalogue-index">
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">I.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Institutional Monograph</span>
+                                <h3><a href="yeshivat-heide.html">Yeshivat Eitz Chaim (Heide)</a></h3>
+                                <p>Belgium’s first higher Talmudic academy (est. August 1929): investigation of the founding accounts, leadership biographies, daily student life, buildings, Holocaust tragedy, and postwar rebirth in Kapellen and Wilrijk.</p>
+                                <a href="yeshivat-heide.html" class="catalogue-entry-link">Read full study &rarr;</a>
+                            </div>
+                        </article>
+
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">II.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Searchable Historical Register</span>
+                                <h3><a href="heide-students.html">The Students of Yeshivat Eitz Chaim</a></h3>
+                                <p>Standalone archival database reconstructing the documented student population of Yeshivat Heide, their backgrounds, wartime fates, photographs, and source citations.</p>
+                                <a href="heide-students.html" class="catalogue-entry-link">Open student register &rarr;</a>
+                            </div>
+                        </article>
+
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">III.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Architectural Heritage</span>
+                                <h3><a href="synagogue-heide.html">The Synagogue of Heide</a></h3>
+                                <p>History and architecture of Leopoldstraat 58: Mendel Kornreich and its eight co-founders, architect Jan Frans Beirens, wartime survival, 2007 monument protection, and restoration by VZW Synagoge Heide.</p>
+                                <a href="synagogue-heide.html" class="catalogue-entry-link">Read synagogue history &rarr;</a>
+                            </div>
+                        </article>
+
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">IV.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Social &amp; Community History</span>
+                                <h3><a href="jewish-life-in-heide.html">Jewish Life, Pensions &amp; Families</a></h3>
+                                <p>The wider Jewish community of Heide: railway commuting, summer villas, kosher hotels and pensions (Brunner, Meyer, Acaciahof, Villa Felicie Helene), and documented families including Kornreich, Orgel, and Luftig.</p>
+                                <a href="jewish-life-in-heide.html" class="catalogue-entry-link">Read community history &rarr;</a>
+                            </div>
+                        </article>
+
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">V.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Oral &amp; Written History</span>
+                                <h3><a href="heide-testimonies.html">Personal Testimonies &amp; Family Histories</a></h3>
+                                <p>Preserving first-hand human voices: David Susskind’s video testimony, Daisy Lieberman’s childhood recollections, Sonia Fischler’s account, and active memoir research leads.</p>
+                                <a href="heide-testimonies.html" class="catalogue-entry-link">View testimonies &rarr;</a>
+                            </div>
+                        </article>
+
+                        <article class="catalogue-entry">
+                            <span class="catalogue-num">VI.</span>
+                            <div class="catalogue-entry-body">
+                                <span class="catalogue-entry-type">Memorial Database</span>
+                                <h3><a href="heide-victims.html">Heide-Kalmthout Holocaust Victims</a></h3>
+                                <p>Dedicated memorial register documenting the 40 murdered Jewish residents of Kalmthout (and survivor Lea Orgel) grouped by family, cross-referenced with regional deportation research.</p>
+                                <a href="heide-victims.html" class="catalogue-entry-link">Open victims register &rarr;</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Scholarly Two-Column Chronology -->
+                <section class="editorial-section" id="timeline">
+                    <span class="editorial-kicker">Chronology</span>
+                    <h2 class="editorial-section-heading" style="margin-top: 0; border-bottom: none; padding-bottom: 0;">Historical Timeline of Jewish Heide</h2>
+                    <p class="editorial-section-intro">
+                        Dates are drawn from municipal permits, Belgian heritage inventories, community archives, and eyewitness records. Approximate periods are explicitly noted.
+                    </p>
+
+                    <div class="heide-timeline">
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">Late 19th c. – c. 1912</span>
+                                <span class="heide-timeline-certainty">Approximate period</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Early Jewish Visitors, Railway Access, and Resort Hotels</h3>
+                                <p>Improved rail connections on the Antwerp–Roosendaal line turn Heide into an accessible woodland escape for Antwerp residents. Early local hotels such as <em>Hotel Meyer</em> (established c. 1912) begin serving day-trippers and summer holidaymakers.</p>
+                                <div class="heide-timeline-source">Sources: VZW Synagoge Heide; BinKalmthout local archive.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">1920s</span>
+                                <span class="heide-timeline-certainty">Approximate decade</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Growth of Kosher Pensions, Summer Villas, and Early Prayer Gatherings</h3>
+                                <p>Antwerp Jewish families—many involved in the diamond trade—increasingly purchase or rent villas in Heide for summer stays or permanent residence. Kosher pensions such as <em>Acaciahof</em> and <em>Pension Brunner</em> operate under rabbinical supervision, while early prayer services gather at Shaul Wachstock’s home on Thillostraat.</p>
+                                <div class="heide-timeline-source">Sources: Marleen Van Landeghem; Daisy Lieberman memoir; VZW Synagoge Heide.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">29 Nov. 1927 – 1929</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Construction and Inauguration of the Heide Synagogue</h3>
+                                <p>Kalmthout approves the building permit on 29 November 1927 for a permanent synagogue at Leopoldstraat 58, designed by local architect Jan Frans Beirens and funded largely by Mendel Kornreich with eight co-owners. Constructed in 1927–1928 and solemnly inaugurated in 1929.</p>
+                                <div class="heide-timeline-source">Sources: Flemish Inventory of Immovable Heritage; VZW Synagoge Heide.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">August 1929</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Foundation of Yeshivat Eitz Chaim</h3>
+                                <p>Belgium’s first higher Talmudic academy is established in Heide, initiated by lay organisers I. Masel and Burack and led spiritually by founding Rosh Yeshiva Rabbi Shraga Feivel Shapira. Initial classes meet in Shaul Wachstock’s house on Thillostraat.</p>
+                                <div class="heide-timeline-source">Sources: VZW Synagoge Heide; Marleen Van Landeghem; Hebrew archival accounts of Yeshivat Etz Chaim.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">1930 – 1938</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Peak Community Expansion and Planned Yeshiva Campus</h3>
+                                <p>Registered Jewish residents in Kalmthout surpass 700 across the 1930–1942 period. Following the Nazi rise to power in Germany (1933), refugee students swell Yeshivat Eitz Chaim to roughly 120–140 pupils housed in <em>Hotel Meyer</em>, <em>Hotel de la Station</em>, and <em>Le Nid d’Aiglons</em>. Kalmthout grants a building permit for a permanent campus in 1936, and the cornerstone is laid in 1938.</p>
+                                <div class="heide-timeline-source">Sources: Kalmthout municipal records; VZW Synagoge Heide; 1938 Yeshivat Heide group photograph.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">May 1940</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>German Invasion of Belgium and Closure of the Heide Campus</h3>
+                                <p>The German invasion halts construction of the planned yeshiva building permanently. Many Jewish residents and students flee Belgium; the yeshiva relocates its remaining operations toward Antwerp before being forced underground.</p>
+                                <div class="heide-timeline-source">Sources: Belgian Holocaust historiography; VZW Synagoge Heide.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">1942 – 1944</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Persecution, Roundups, and Deportations</h3>
+                                <p>Jewish residents of Kalmthout and Heide are arrested and deported via Kazerne Dossin (Mechelen) to Auschwitz-Birkenau and other camps. Forty of roughly 230 registered wartime residents are murdered, alongside Rosh Yeshiva Rabbi Shraga Feivel Shapira and numerous yeshiva students.</p>
+                                <div class="heide-timeline-source">Sources: Kazerne Dossin; Marleen Van Landeghem; Heide-Kalmthout Victims Database.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">1946 &amp; 1961</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Postwar Continuation of Yeshivat Eitz Chaim in Kapellen and Wilrijk</h3>
+                                <p>In 1946, Rabbi Yitzchak Dov Koppelman temporarily re-establishes Yeshivat Eitz Chaim in neighbouring Kapellen for young survivors and refugees. In 1961, the institution moves to its permanent home on Steytelinckstraat in Wilrijk (Antwerp), where Rabbi Yehuda Aryeh Trager assumes leadership in 1962 under Chief Rabbi Chaim Kreiswirth’s guidance.</p>
+                                <div class="heide-timeline-source">Sources: Yeshivat Wilrijk records; biographies of Rabbis Koppelman, Kreiswirth, and Trager.</div>
+                            </div>
+                        </div>
+
+                        <div class="heide-timeline-entry">
+                            <div class="heide-timeline-date-col">
+                                <span class="heide-timeline-year">1998 – 2020s</span>
+                                <span class="heide-timeline-certainty">Documented</span>
+                            </div>
+                            <div class="heide-timeline-body">
+                                <h3>Preservation and Restoration of the Heide Synagogue</h3>
+                                <p>Following the death of the synagogue’s last caretaker in December 1998, the vacant building deteriorates until its rediscovery during Open Monument Day in 2002. <em>VZW Synagoge Heide</em> is founded in 2005; the synagogue receives official Flemish monument protection on 30 May 2007; and restoration plans by <em>Erfgoed en Visie</em> receive open-heritage approval in July 2020.</p>
+                                <div class="heide-timeline-source">Sources: VZW Synagoge Heide (synagogeheide.be); Herita; Municipality of Kalmthout.</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interactive Historical Map -->
+                <section class="editorial-section" id="interactive-map">
+                    <span class="editorial-kicker">Cartographic Archive</span>
+                    <h2 class="editorial-section-heading" style="margin-top: 0; border-bottom: none; padding-bottom: 0;">Historical Map of Jewish Heide</h2>
+                    <p class="editorial-section-intro">
+                        Select any numbered location on the true-scale street plan of Heide to examine its historical role, period of significance, and sources. Solid markers indicate verified addresses or landmarks; dashed markers denote documented streets or estates whose exact house numbers remain under archival verification.
+                    </p>
+                    <div id="heide-interactive-map"></div>
+                </section>
+
+                <!-- Photographic Archive -->
+                <section class="editorial-section" id="photographic-archive">
+                    <span class="editorial-kicker">Visual Repository</span>
+                    <h2 class="editorial-section-heading" style="margin-top: 0; border-bottom: none; padding-bottom: 0;">Heide Photographic Archive</h2>
+                    <p class="editorial-section-intro">
+                        Verified historical and preservation photographs arranged by archival category. Select any plate to inspect it in the high-resolution viewer. Categories awaiting cleared archival prints remain openly listed as part of our ongoing outreach to municipal, museum, and family collections.
+                    </p>
+                    <div id="heide-photo-archive"></div>
+                </section>
+
+                <!-- Bibliography & Sources -->
+                <section class="bibliography-section" id="sources">
+                    <h2>Sources, Archival Partners &amp; Further Reading</h2>
+                    <ol class="bibliography-list">
+                        <li>VZW Synagoge Heide, official historical documentation and restoration archive: <a href="https://synagogeheide.be/" target="_blank" rel="noopener noreferrer">synagogeheide.be</a>.</li>
+                        <li>Marleen Van Landeghem, historical documentation of Jewish Kalmthout and Heide, including resident lists, deportee research, and family stories: <a href="https://marleenvanlandeghem.be/weggevoerden-uit-kalmthout/" target="_blank" rel="noopener noreferrer">marleenvanlandeghem.be</a>.</li>
+                        <li>Flemish Agency for Immovable Heritage (<em>Agentschap Onroerend Erfgoed</em>), Inventory entry for Synagoge Heide, Leopoldstraat 58, Kalmthout (protected monument, 30 May 2007).</li>
+                        <li>BinKalmthout local history archive, documentation on Heide hotels (<em>Hotel Meyer</em>, <em>Hotel de la Station</em>), <em>Le Nid d’Aiglons / Kapelhof</em>, and kosher pensions.</li>
+                        <li>Ephraim Schmidt, <em>Geschiedenis van de Joden in Antwerpen</em> (Antwerp: Excelsior, 1994).</li>
+                        <li>Dan Michman (ed.), <em>Belgium and the Holocaust: Jews, Belgians, Germans</em> (Jerusalem: Yad Vashem, 1998).</li>
+                        <li>Jewish Antwerp Historical Archive primary collections: <a href="heide-victims.html">Heide-Kalmthout Holocaust Victims Database</a>, <a href="../articles/daisy-lieberman-childhood-antwerp.html">Daisy Lieberman’s Antwerp &amp; Heide childhood memories</a>, and <a href="../rabbis/rav-dovid-moshe-lieberman.html">Biography of Rav Dovid Moshe Lieberman</a>.</li>
+                    </ol>
+
+                    <p style="margin-top: 2rem; font-size: 0.92rem; color: var(--color-text-muted);">
+                        Have photographs, letters, or family records relating to Heide? <a href="../contribute.html" style="color: var(--color-gold); text-decoration: underline;">Contribute to the archive</a> &nbsp;&middot;&nbsp; <a href="../history.html" style="color: var(--color-gold);">&larr; Return to Full History</a>
+                    </p>
+                </section>
             </div>
         </main>
 

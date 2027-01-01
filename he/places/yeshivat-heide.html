@@ -3,33 +3,42 @@
 
 <head>
     <meta charset="UTF-8" />
-    <link class="favicon" rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ישיבת הייד (עץ חיים) - הארכיון ההיסטורי היהודי של אנטוורפן</title>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-        rel="stylesheet">
+    <title>ישיבת עץ חיים (היידה) — מונוגרפיה היסטורית | הארכיון ההיסטורי היהודי של אנטוורפן</title>
+    <meta name="description" content="מחקר מקיף על ישיבת עץ חיים בהיידה, קלמטהאוט (נוסדה באוגוסט 1929): מייסדים וראשי ישיבה, חיי היומיום, המבנים, תקופת השואה וההמשך בקאפלן ובווילרייק." />
+    <link rel="canonical" href="https://jewishantwerparchive.org/he/places/yeshivat-heide.html" />
+    <!-- Open Graph / Social Link Previews -->
+    <meta property="og:site_name" content="הארכיון ההיסטורי היהודי של אנטוורפן" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="he_IL" />
+    <meta property="og:title" content="ישיבת עץ חיים (היידה) — מונוגרפיה היסטורית | הארכיון ההיסטורי היהודי של אנטוורפן" />
+    <meta property="og:description" content="מחקר מקיף על ישיבת עץ חיים בהיידה, קלמטהאוט (נוסדה באוגוסט 1929): מייסדים וראשי ישיבה, חיי היומיום, המבנים, תקופת השואה וההמשך בקאפלן ובווילרייק." />
+    <meta property="og:url" content="https://jewishantwerparchive.org/he/places/yeshivat-heide.html" />
+    <meta property="og:image" content="https://jewishantwerparchive.org/images/1938.%20yeshiva%20heide.PNG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ישיבת עץ חיים (היידה) — מונוגרפיה היסטורית | הארכיון ההיסטורי היהודי של אנטוורפן" />
+    <meta name="twitter:description" content="מחקר מקיף על ישיבת עץ חיים בהיידה, קלמטהאוט (נוסדה באוגוסט 1929): מייסדים וראשי ישיבה, חיי היומיום, המבנים, תקופת השואה וההמשך בקאפלן ובווילרייק." />
+    <meta name="twitter:image" content="https://jewishantwerparchive.org/images/1938.%20yeshiva%20heide.PNG" />
+    <!-- /Open Graph -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/accordion.css">
+    <link rel="stylesheet" href="../../css/heide-archive.css">
     <script src="../../js/nav.js" defer></script>
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
     <div id="app">
         <header class="main-header">
             <div class="container header-content">
-                <div class="logo">
-                    <a href="../index.html">אנטוורפן היהודית<br><span class="subtitle">הארכיון ההיסטורי</span></a>
-                </div>
-                <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
+                <div class="logo"><a href="../index.html">אנטוורפן היהודית<br><span class="subtitle">הארכיון ההיסטורי</span></a></div>
+                <button class="hamburger" aria-label="תפריט ניווט" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
                 <nav class="main-nav">
                     <ul>
                         <li><a href="../index.html">בית</a></li>
-                        <li><a href="../history.html">היסטוריה מלאה</a></li>
+                        <li><a href="../history.html" class="active">היסטוריה מלאה</a></li>
                         <li><a href="../holocaust/holocaust.html">השואה</a></li>
                         <li><a href="../articles.html">מאמרים</a></li>
                         <li><a href="../rabbis.html">רבנים</a></li>
@@ -41,113 +50,101 @@
         </header>
 
         <main id="main-content">
-            <!-- Breadcrumb Navigation -->
-            <div class="container" style="padding-top: var(--spacing-md); padding-bottom: var(--spacing-sm);">
-                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-                    <ol class="breadcrumb-list">
-                        <li class="breadcrumb-item"><a href="../index.html" class="breadcrumb-link">בית</a></li>
-                        <li class="breadcrumb-item"><a href="../history.html" class="breadcrumb-link">היסטוריה</a></li>
-                        <li class="breadcrumb-item"><a href="heide.html" class="breadcrumb-link">היידה, קלמטהוט</a></li>
-                        <li class="breadcrumb-item active" aria-current="page">ישיבת הייד</li>
-                    </ol>
-                </nav>
-            </div>
+            <nav class="heide-subnav" aria-label="ניווט אוסף היידה">
+                <div class="container heide-subnav-inner">
+                    <span class="heide-subnav-label">ארכיון היידה</span>
+                    <a href="heide.html">סקירה כללית</a>
+                    <a href="yeshivat-heide.html" class="active">ישיבת עץ חיים</a>
+                    <a href="heide-students.html">מאגר התלמידים</a>
+                    <a href="synagogue-heide.html">בית הכנסת</a>
+                    <a href="jewish-life-in-heide.html">חיי הקהילה והמשפחות</a>
+                    <a href="heide-testimonies.html">עדויות אישיות</a>
+                    <a href="heide-victims.html">קורבנות השואה</a>
+                </div>
+            </nav>
 
-            <!-- Detail Hero -->
-            <div class="hero"
-                style="height: 50vh; min-height: 400px; background-image: url('../../images/1938. yeshiva heide.PNG'); background-position: center; background-size: cover;">
-                <div class="hero-overlay"></div>
-                <div class="hero-content">
-                    <h1>ישיבת הייד</h1>
-                    <p class="hebrew-text" style="font-size: 1.5rem; color: var(--color-text-muted);">ישיבת עץ חיים (היידה)</p>
+            <div class="container" style="padding-bottom: 4.5rem;">
+                <header class="editorial-masthead">
+                    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1rem;">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item"><a href="../index.html" class="breadcrumb-link">בית</a></li>
+                            <li class="breadcrumb-item"><a href="heide.html" class="breadcrumb-link">היידה, קלמטהאוט</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">ישיבת עץ חיים</li>
+                        </ol>
+                    </nav>
+                    <span class="editorial-kicker">מונוגרפיה היסטורית &middot; נוסדה באוגוסט 1929</span>
+                    <h1>ישיבת עץ חיים (היידה)</h1>
+                    <p class="editorial-hebrew-title">Yeshivat Eitz Chaim &mdash; Heide, Kalmthout</p>
+                    <p class="editorial-standfirst">הישיבה הגבוהה הראשונה בבלגיה, שנוסדה באוגוסט 1929 ביערות האורן של היידה ומנתה בשיאה כ-120 עד 140 תלמידים מרחבי אירופה לפני חורבנה בשואה ותקומתה מחדש בקאפלן ובווילרייק.</p>
+                </header>
+
+                <figure class="editorial-plate-single">
+                    <img src="../../images/1938. yeshiva heide.PNG" alt="תלמידי ישיבת עץ חיים 1938" class="lightbox-trigger" style="max-height:560px; object-fit:contain;" data-caption="תצלום מחזור משנת 1938 של ישיבת עץ חיים בהיידה-קלמטהאוט.">
+                    <figcaption class="editorial-plate-caption"><strong>לוח ארכיוני ראשי.</strong> תלמידי <em>ישיבת עץ חיים</em> בהיידה-קלמטהאוט, 1938, אוחזים בשלט העץ "ישיבת עץ חיים".</figcaption>
+                </figure>
+
+                <div class="wiki-container" style="padding-top: 0.5rem;">
+                    <article class="wiki-main">
+                        <section class="wiki-content heide-editorial-body">
+                            <h2>1. הייסוד והקמת הישיבה (אוגוסט 1929)</h2>
+                            <p><strong>ישיבת עץ חיים</strong> בהיידה נוסדה באוגוסט 1929 כמוסד התלמודי הגבוה הראשון בבלגיה, כדי לאפשר לבוגרי בית הספר <em>יסודי התורה</em> באנטוורפן ולצעירים ממערב ומרכז אירופה להמשיך בלימודי תורה מעמיקים בסביבה שקטה ובריאה בקרבת אנטוורפן.</p>
+
+                            <div class="archival-note" id="founding-discrepancy">
+                                <div class="archival-note-title">בחינת מקורות: מי ייסד את הישיבה ב-1929?</div>
+                                <p>מקורות ארכיוניים בלגיים (<em>VZW Synagoge Heide</em> ותיעוד מקומי בקלמטהאוט) מייחסים את יוזמת ההקמה באוגוסט 1929 ל<strong>י. מייזל (I. Masel)</strong> ול<strong>בוראק (Burack)</strong>, כאשר השיעורים הראשונים התקיימו בבית <strong>שאול ווכשטוק</strong> ברחוב טילוסטראט. מנגד, הזיכרון הקהילתי והרבני מזהה את <strong>הרב שרגא פייבל שפירא</strong> (<em>Faivelis Sapiro</em>, חניך תלמוד תורה קלם) כמייסד וראש הישיבה הראשון.</p>
+                                <p><strong>הערכה מחקרית:</strong> שתי המסורות משלימות זו את זו — מייזל ובוראק שימשו כיוזמים הארגוניים מקרב בעלי הבתים, ואילו הרב שרגא פייבל שפירא היה ראש הישיבה המייסד שעיצב את דמותה הרוחנית והחינוכית. פרטים נוספים אודות חוזי ההקמה המוקדמים נותרו פתוחים להמשך מחקר ארכיוני.</p>
+                            </div>
+
+                            <h2>2. הנהגת הישיבה והרבנים</h2>
+                            <div class="editorial-roster">
+                                <article class="editorial-roster-entry">
+                                    <img src="../../images/rabbi-shraga-feivel-shapiro.png" alt="הרב שרגא פייבל שפירא" class="editorial-roster-portrait lightbox-trigger" data-caption="הרב שרגא פייבל שפירא הי״ד, ראש ישיבת עץ חיים בהיידה.">
+                                    <div>
+                                        <div class="editorial-roster-meta">ראש הישיבה לפני השואה</div>
+                                        <h3><a href="../rabbis/rabbi-shraga-feivel-shapira.html">הרב שרגא פייבל שפירא הי"ד</a></h3>
+                                        <div class="editorial-roster-dates">1901 – נספה בשואה סביב 1942</div>
+                                        <p>חניך תלמוד תורה קלם. לצדו לימדו בסוף שנות ה-30 הגאון הליטאי ובעל המוסר <strong>הרב מרדכי פוגרמנסקי</strong> (1903/4–1950, הגיע לבלגיה סביב 1937) ו<strong>הרב יוסף ביגון</strong>.</p>
+                                    </div>
+                                </article>
+                                <article class="editorial-roster-entry">
+                                    <div>
+                                        <div class="editorial-roster-meta">תקומה והנהגה לאחר השואה (1946–כיום)</div>
+                                        <h3>הרבנים קופלמן, קרייזווירט, טרגר ושפיץ</h3>
+                                        <div class="editorial-roster-dates">קאפלן (1946) &larr; ווילרייק (1961)</div>
+                                        <p>לאחר השואה חידש <strong>הרב יצחק דוב קופלמן</strong> (1905/9–2011) את הישיבה בכפר <strong>קאפלן</strong> בשנת 1946. עם המעבר לווילרייק (1961), הגאב"ד <strong><a href="../rabbis/rabbi-chaim-kreiswirth.html">הרב חיים קרייזווירט</a></strong> חיזק את המוסד ומינה בשנת 1962 את <strong><a href="../rabbis/rabbi-yehuda-aryeh-treger.html">הרב יהודה אריה טרגר</a></strong> (1933–2015). בין ראשי הישיבה ורבניה הבולטים נמנים גם <strong>הרב חיים אריה שפיץ</strong>, <strong>הרב אליעזר פרייפלד</strong>, <strong>הרב יצחק טוביה וייס</strong> ו<strong>הרב יהושע אטיק</strong>.</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <h2>3. חיי היומיום, המבנים והעדויות</h2>
+                            <p>הישיבה שילבה לימוד עיוני ליטאי ומוסר עם אווירה מערב-אירופית (ובחלק מהתקופות אף חשיפה להכשרה מקצועית בסיתות יהלומים לצד התורה). מפני שהישיבה צמחה במהירות לכ-120–140 תלמידים, היא שכנה לאורך העשור במספר מבנים בהיידה: <strong>בית שאול ווכשטוק</strong> (טילוסטראט), <strong>מלון מאייר</strong> ו<strong>מלון דה לה סטסיון</strong> (היידסטאטיסטראט), וכן פנימייה באחוזת <strong>לה ני ד׳איגלון (קאפלהוף)</strong>. בשנת 1936 ניתן היתר בנייה לקמפוס קבוע בתכנון האדריכלים <strong>רצסדורפר-הורניק</strong> בין רחוב לאופולד למסילת הרכבת, וב-1938 הונחה אבן הפינה — אך הפלישה הגרמנית עצרה את הבנייה.</p>
+                            <div class="video-container" style="margin: 1.5rem 0;">
+                                <iframe width="770" height="434" src="https://www.youtube.com/embed/872geO5OfH8" title="David Susskind @ yeshivah of Heide" frameborder="0" allowfullscreen style="width:100%; max-width:720px; aspect-ratio:16/9; border:1px solid rgba(255,255,255,0.14); display:block;"></iframe>
+                            </div>
+
+                            <h2>4. הישיבה בשואה ותקומתה בווילרייק</h2>
+                            <p>לאחר כיבוש בלגיה במאי 1940 עברה פעילות הישיבה לאנטוורפן. הרב שרגא פייבל שפירא סירב לנטוש את תלמידיו, הסתתר (בין השאר אצל משפחת בוראק), נפל בתחילת 1942 למלכודת של סוכנים כפולים של הגסטאפו בעת ניסיון הברחה לצרפת, גורש דרך קסרקטין דוסין ונספה עם עשרות מתלמידיו (מקורות עבריים מציינים את מחנה ההשמדה מיידאנק). מנגד, תלמידים אחרים שרדו ונמלטו — בהם <a href="heide-students.html#student-lieberman-dovid-moshe">הרב דוד משה ליברמן</a>, <a href="heide-students.html#student-susskind-david">דוד זוסקינד</a> ו<a href="heide-students.html#student-reich-judah-jonah">יהודה יונה רייך</a>. לאחר השואה קמה הישיבה מחדש בקאפלן (1946) ובווילרייק (1961), שם היא ממשיכה לפרוח עד ימינו.</p>
+                        </section>
+                    </article>
+
+                    <aside class="wiki-sidebar heide-sidebar">
+                        <h3 class="sidebar-title">סיכום מוסדי</h3>
+                        <div class="data-point"><span class="data-label">שנת ייסוד</span><span class="data-value">אוגוסט 1929</span></div>
+                        <div class="data-point"><span class="data-label">מייסדים (יוזמים)</span><span class="data-value">י. מייזל ובוראק (שיעורים ראשונים בבית שאול ווכשטוק)</span></div>
+                        <div class="data-point"><span class="data-label">ראש הישיבה המייסד</span><span class="data-value"><a href="../rabbis/rabbi-shraga-feivel-shapira.html">הרב שרגא פייבל שפירא הי"ד</a></span></div>
+                        <div class="data-point"><span class="data-label">היקף תלמידים (1938)</span><span class="data-value">כ-120–140 תלמידים</span></div>
+                        <div class="data-point"><span class="data-label">המשך לאחר השואה</span><span class="data-value">קאפלן (1946) &larr; <a href="yeshivat-wilrijk.html">ווילרייק (1961)</a></span></div>
+                        <div class="heide-sidebar-links">
+                            <a href="heide-students.html">למאגר תלמידי ישיבת היידה &larr;</a>
+                            <a href="heide-testimonies.html">עדויות אישיות &larr;</a>
+                        </div>
+                    </aside>
                 </div>
             </div>
-
-            <div class="container wiki-container">
-                <!-- Main Content -->
-                <article class="wiki-main">
-                    <section class="wiki-content">
-                        <p><strong>מבוא:</strong> ישיבת עץ חיים (הידועה בציבור כ<em>ישיבת הייד</em>) הייתה האקדמיה התלמודית הגבוהה (ישיבה) הראשונה שהוקמה בבלגיה. הישיבה נוסדה בשנת 1929 ביישוב המיוער הייד (היידה), קלמטהוט, ושימשה כמקלט רוחני וחינוכי מרכזי לבחורים יהודים מכל רחבי מערב ומרכז אירופה בתקופת בין המלחמות.</p>
-
-                        <h2>היסטוריה ומקורות</h2>
-                        <p>הישיבה הוקמה בשנת 1929 על ידי גדול התורה הגאון רבי שרגא פייבל שפירא זצ"ל. הבחירה בהייד, קלמטהוט – הממוקמת מצפון לאנטוורפן – הייתה מכוונת, שכן האזור הפך למקום נופש קיץ פופולרי עבור משפחות יהודיות אורתודוקסיות מאנטוורפן שהעריכו את האוויר הצח, הסביבה השקטה וחורשות האורנים הציוריות.</p>
-                        <p>המוסד החל עם קבוצה צנועה של תלמידים, ורכש במהירות מוניטין בזכות הלימודים התלמודיים המעמיקים והאווירה החמה והתומכת שלו. הישיבה משכה בחורים לא רק מבלגיה אלא גם מהולנד, צרפת, גרמניה, שווייץ ומזרח אירופה, אשר חיפשו לימוד תורה ברמה גבוהה בסביבה שלווה הרחק מהסחות הדעת העירוניות.</p>
-
-                        <h2>פרויקט קמפוס 1938</h2>
-                        <p>ככל שגדל מספר התלמידים, לא היה די בווילות השכורות המקוריות. בשנת 1936 השיגה הישיבה היתר בנייה להקמת קמפוס גדול וקבוע בהייד, שנועד להכיל את מספר התלמידים והצוות ההולך וגדל. בשנת 1938 נערך טקס הנחת אבן פינה היסטורי בהייד, שנחגג על ידי מנהיגים רבניים וחברי הקהילה מכל רחבי בלגיה.</p>
-                        <p>עם זאת, ההסלמה המהירה של המתיחות שלפני המלחמה והפלישה הגרמנית לבלגיה במאי 1940 עצרו את הבנייה לצמיתות. במהלך הכיבוש הנאצי נאלצה הישיבה להיסגר, ותלמידיה וצוותה פוזרו; רבים גורשו או הצטרפו למחתרת, וכמה מהם נספו בשואה.</p>
-
-                        <h2>הקמה מחדש לאחר המלחמה</h2>
-                        <p>לאחר שחרור בלגיה, החלו מיד מאמצים להחיות את המוסד ההיסטורי. הישיבה הוקמה מחדש באופן זמני בעיר השכנה קפילן (Kapellen), שם קלטה ניצולים ופליטים. בשנת 1961 עברה הישיבה למשכן קבע ברובע וילריק (Wilrijk) שבאנטוורפן (כ<a href="yeshivat-wilrijk.html">ישיבת וילריק</a>), שם היא ממשיכה לפרוח עד היום כעמוד תווך מרכזי של חיי הדת של יהודי אנטוורפן, תוך שימור מורשת המוסד המקורי שנוסד בהייד.</p>
-
-                        <h2>החיים בישיבה: עדותו של דוד זוסקינד</h2>
-                        <p>דוד זוסקינד, שלימים הפך למייסד המרכז הקהילתי החילוני היהודי (CCLJ) בבריסל, היה תלמיד בישיבת היידה בצעירותו. בעדותו הוא מתאר את חיי היומיום, האווירה והסביבה הלימודית בישיבה בהיידה לפני המלחמה.</p>
-                        <div class="video-container" style="margin: 2.5rem 0; text-align: center;">
-                            <iframe width="770" height="434" src="https://www.youtube.com/embed/872geO5OfH8" title="David Susskind @ yeshivah of Heide (Nl/Fr)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="max-width: 100%; aspect-ratio: 16/9; border: 1px solid var(--color-slate); box-shadow: 0 4px 6px rgba(0,0,0,0.3); border-radius: 4px;"></iframe>
-                        </div>
-                    </section>
-
-                    <!-- Gallery Section -->
-                    <section style="margin-top: 4rem;">
-                        <h2 style="font-size: 2rem; color: var(--color-gold); margin-bottom: 1rem;">ארכיון הקהילה</h2>
-                        <div class="synagogue-grid" style="grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));">
-                            <!-- Gallery Item 1 -->
-                            <div class="card">
-                                <div class="card-image" style="height: 250px;">
-                                    <img src="../../images/1938. yeshiva heide.PNG" class="lightbox-trigger" alt="הנחת אבן פינה ישיבת הייד 1938" data-caption="ישיבת הייד 1938">
-                                </div>
-                            </div>
-                            <!-- Gallery Item 2 -->
-                            <div class="card">
-                                <div class="card-image" style="height: 250px;">
-                                    <img src="../../images/rabbi-shraga-feivel-shapiro.png" class="lightbox-trigger" alt="הרב שרגא פייבל שפירא" data-caption="הרב שרגא פייבל שפירא, מייסד ישיבת עץ חיים בהייד.">
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-                </article>
-
-                <!-- Sidebar -->
-                <aside class="wiki-sidebar">
-                    <h3 class="sidebar-title">מבט מהיר</h3>
-
-                    <div class="data-point">
-                        <span class="data-label">שנת הקמה</span>
-                        <span class="data-value">1929</span>
-                    </div>
-
-                    <div class="data-point">
-                        <span class="data-label">מייסד</span>
-                        <span class="data-value">הרב שרגא פייבל שפירא</span>
-                    </div>
-
-                    <div class="data-point">
-                        <span class="data-label">מיקום מקורי</span>
-                        <span class="data-value">הייד, קלמטהוט, בלגיה</span>
-                    </div>
-
-                    <div class="data-point">
-                        <span class="data-label">מצב נוכחי</span>
-                        <span class="data-value">פעיל (הועתק לווילריק ב-1961)</span>
-                    </div>
-
-                    <div class="data-point">
-                        <span class="data-label">תקופה היסטורית</span>
-                        <span class="data-value">תקופת בין המלחמות ומלחמת העולם השנייה</span>
-                    </div>
-                </aside>
-            </div>
         </main>
-
-        <footer class="main-footer">
-            <div class="container">
-                <p>&copy; 2026 הארכיון ההיסטורי היהודי של אנטוורפן. כל הזכויות שמורות.</p>
-            </div>
-        </footer>
+        <footer class="main-footer"><div class="container"><p>&copy; 2026 הארכיון ההיסטורי היהודי של אנטוורפן. כל הזכויות שמורות.</p></div></footer>
     </div>
     <script src="../../js/lightbox.js"></script>
     <script src="../../js/scroll-top.js"></script>
-    <script src="../../js/accordion.js"></script>
 </body>
-
 </html>
